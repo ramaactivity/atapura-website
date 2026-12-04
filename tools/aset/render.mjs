@@ -1,12 +1,12 @@
 // Ekspor aset marketplace (website DECISIONS 059): tiap slide 1080 × 1080 dipotret Chrome headless lalu diubah ke JPG
-// (sips bawaan macOS) di public/unduh/marketplace/<id>/<no>-<nama>.jpg. Pakai: npm run aset-marketplace
+// (sips bawaan macOS) di public/unduh/marketplace/<id>/<no>-<nama>.jpg, plus thumbnail 320 px di <id>/kecil/. Pakai: npm run aset-marketplace
 // (= astro build + skrip ini). Butuh Google Chrome (CHROME=... untuk path lain). Gagal keras bila ada berkas > 1 MB
 // (batas Blibli) atau Chrome tidak menghasilkan gambar.
 import { execFile } from 'node:child_process';
 import { mkdir, readFile, rm, stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
-import { dirname, extname, join, resolve } from 'node:path';
+import { basename, dirname, extname, join, resolve } from 'node:path';
 import { promisify } from 'node:util';
 
 const jalan = promisify(execFile);
@@ -44,6 +44,10 @@ try {
     await jalan('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', png, '--out', jpg]);
     const ukuran = (await stat(jpg)).size;
     if (ukuran > 1_000_000) throw new Error(`${berkas} ${Math.round(ukuran / 1024)} KB > 1 MB (batas Blibli)`);
+    // Versi kecil 320 px (±25 KB) untuk thumbnail di Ops; yang diunduh & diunggah tetap JPG 1080 px di atas.
+    const kecil = join(dirname(jpg), 'kecil', basename(jpg));
+    await mkdir(dirname(kecil), { recursive: true });
+    await jalan('sips', ['-Z', '320', '-s', 'format', 'jpeg', '-s', 'formatOptions', '72', jpg, '--out', kecil]);
     n++;
   }
   console.log(`Aset marketplace: ${n} gambar di public/unduh/marketplace`);
