@@ -7,15 +7,20 @@
 import '../../../../styles/global.css';
 import { Image } from 'astro:assets';
 import Logo from '../../../../components/Logo.astro';
-import { aksesorisListing, coverListing, halamanWarna, penerapanListing, produkListing, semuaSlide } from '../../../../data/aset';
+import { aksesorisListing, coverListing, halamanWarna, penerapanListing, produkListing, type Slide, semuaSlide, semuaVarian, type WarnaVarian } from '../../../../data/aset';
+import type { Listing } from '../../../../data/listing';
 import { harga } from '../../../../data/harga';
 import { NOTE_CHAT } from '../../../../data/listing';
 import { fotoWarna, sampulProduk, warnaSeri } from '../../../../data/produk';
 
 export function getStaticPaths() {
-  return semuaSlide.map(({ l, s }) => ({ params: { id: l.id, no: String(s.no) }, props: { l, s } }));
+  return [
+    ...semuaSlide.map(({ l, s }) => ({ params: { id: l.id, no: String(s.no) }, props: { l, s, w: null } })),
+    // Gambar variasi warna (Ops DECISIONS 279): /internal/aset-marketplace/<id>/w01 → .../<id>/warna/01-<nama>.jpg.
+    ...semuaVarian.map(({ l, w }) => ({ params: { id: l.id, no: `w${String(w.no).padStart(2, '0')}` }, props: { l, s: { kunci: 'varian', no: 0, nama: `warna-${w.no}` }, w } })),
+  ];
 }
-const { l, s } = Astro.props;
+const { l, s, w } = Astro.props as { l: Listing; s: Slide | { kunci: 'varian'; no: number; nama: string }; w: WarnaVarian | null };
 
 const p = produkListing(l);
 const a = aksesorisListing(l);
@@ -83,7 +88,7 @@ const barisSpek = genteng
     ].filter((x): x is { label: string; nilai: string } => Boolean(x.nilai)).slice(0, 4)
   : (a?.spek ?? []).slice(0, 4);
 
-const warna = s.kunci === 'warna' ? halamanWarna(l)[s.bagian ?? 0] : null;
+const warna = s.kunci === 'warna' ? halamanWarna(l)[(s as Slide).bagian ?? 0] : null;
 const tinggiUbin = warna?.baris === 3 ? 100 : 164;
 
 const penerapan = genteng ? penerapanListing(l) : [];
@@ -120,7 +125,17 @@ const syarat = [
       </header>
 
       <section class="sl-kartu">
-        {s.kunci === 'cover' ? (
+        {w ? (
+          <>
+            <p class="sl-kat">{l.nama}</p>
+            <h1 class="sl-judul" style={`--judul: ${w.nama.length <= 16 ? 64 : 56}px`}>{w.nama}</h1>
+            <div class="sl-varian">
+              {w.foto ? <Image src={w.foto} alt="" widths={[1000]} sizes="888px" loading="eager" decoding="sync" /> : <span style={w.hex ? `background:${w.hex}` : undefined} />}
+            </div>
+            <p class="sl-varian-kode">{w.kode ? `Kode warna ${w.kode}` : 'Pilih warna ini di varian'}</p>
+            <p class="sl-catatan">Warna di layar bisa sedikit berbeda dari aslinya.</p>
+          </>
+        ) : s.kunci === 'cover' ? (
           <>
             <p class="sl-kat">{kategori}</p>
             <h1 class="sl-judul" style={`--judul: ${ukuranJudul}px`}>{l.nama}</h1>
@@ -302,6 +317,10 @@ const syarat = [
   .sl-tabel dd { display: flex; align-items: center; padding: 8px 28px; font-family: var(--font-merek); font-size: 34px; font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; font-variant-numeric: tabular-nums lining-nums; }
 
   /* Etalase warna: grid 3 kolom rata atas-bawah (komentar Rama 20 Nov). */
+  /* Gambar variasi warna: satu ubin besar (motif wajib besar, memori Rama). */
+  .sl-varian { margin-top: 40px !important; flex: 1; min-height: 0; }
+  .sl-varian img, .sl-varian span { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 20px; background: var(--color-garis); }
+  .sl-varian-kode { margin-top: 24px !important; font-size: 34px; line-height: 1.2; text-align: center; color: var(--color-lumut); }
   .sl-ubin { list-style: none; padding: 0; margin-top: 40px !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
   .sl-ubin li { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
   .sl-ubin img, .sl-ubin-hex { display: block; width: 100%; height: var(--tinggi-ubin); object-fit: cover; border-radius: 14px; background: var(--color-garis); }

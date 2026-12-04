@@ -4,7 +4,7 @@
 // ketentuan; tambahan bila ada datanya: etalase warna (genteng) dan hitung kebutuhan (genteng per m²). Maks 9 gambar.
 // Infografis disusun dari data (angka & teks pasti benar), bukan digenerate AI. Ekspor: `npm run aset-marketplace`.
 import { aksesoris } from './aksesoris';
-import { type Listing, listing } from './listing';
+import { type Listing, listing, pilihanWarna } from './listing';
 import { fotoWarna, produk, warnaSeri } from './produk';
 
 export type Slide = {
@@ -116,3 +116,25 @@ export function slideListing(l: Listing): Slide[] {
 
 export const semuaSlide = listing.flatMap((l) => slideListing(l).map((s) => ({ l, s })));
 export const berkasSlide = (l: Listing, s: Slide) => `/unduh/marketplace/${l.id}/${s.no}-${s.nama}.jpg`;
+
+/**
+ * Gambar variasi warna (Ops DECISIONS 279): Shopee meminta satu gambar per pilihan variasi dan menampilkannya besar saat
+ * pembeli memilih warna. Satu slide 1080² per warna (ubin besar + nama + kode), urutan & teks pilihan sama dengan varian
+ * listing (`Nama (KODE)`), nomor di depan nama berkas supaya warna bernama sama di motif lain tidak bertabrakan.
+ */
+export type WarnaVarian = { no: number; pilihan: string; nama: string; kode?: string; hex?: string; foto?: ImageMetadata; berkas: string };
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export function warnaVarian(l: Listing): WarnaVarian[] {
+  const p = produkListing(l);
+  if (!p || l.ref.jenis !== 'seri') return [];
+  return pilihanWarna(p, p.seri.length ? l.ref.seri : null).map((x, i) => ({
+    no: i + 1,
+    pilihan: x.pilihan,
+    nama: x.nama,
+    kode: x.w.kode,
+    hex: x.w.hex,
+    foto: fotoWarna(x.tekstur, x.w.nama),
+    berkas: `/unduh/marketplace/${l.id}/warna/${String(i + 1).padStart(2, '0')}-${slug(x.nama)}.jpg`,
+  }));
+}
+export const semuaVarian = listing.flatMap((l) => warnaVarian(l).map((w) => ({ l, w })));

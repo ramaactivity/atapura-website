@@ -1,6 +1,6 @@
 // Ekspor aset marketplace (website DECISIONS 059): tiap slide 1080 × 1080 dipotret Chrome headless lalu diubah ke JPG
 // (sips bawaan macOS) di public/unduh/marketplace/<id>/<no>-<nama>.jpg, plus thumbnail 320 px di <id>/kecil/. Pakai: npm run aset-marketplace
-// (= astro build + skrip ini). Butuh Google Chrome (CHROME=... untuk path lain). Gagal keras bila ada berkas > 1 MB
+// (= astro build + skrip ini). HANYA=/warna/ npm run aset-marketplace = gambar variasi warna saja. Butuh Google Chrome (CHROME=... untuk path lain). Gagal keras bila ada berkas > 1 MB
 // (batas Blibli) atau Chrome tidak menghasilkan gambar.
 import { execFile } from 'node:child_process';
 import { mkdir, readFile, rm, stat } from 'node:fs/promises';
@@ -32,9 +32,12 @@ const sementara = join(tmpdir(), `aset-marketplace-${process.pid}`);
 await mkdir(sementara, { recursive: true });
 
 try {
-  const daftar = JSON.parse(await readFile(join(dist, 'internal/aset-marketplace/daftar.json'), 'utf8'));
+  // HANYA=/warna/ → potret ulang sebagian saja (mis. gambar variasi warna) tanpa menyentuh berkas lain.
+  const hanya = process.env.HANYA;
+  const daftar = JSON.parse(await readFile(join(dist, 'internal/aset-marketplace/daftar.json'), 'utf8')).filter((x) => !hanya || x.berkas.includes(hanya));
   // Folder lama dibersihkan supaya slide yang sudah tidak ada (mis. data berubah) tidak tertinggal.
-  await rm(join(publik, 'unduh/marketplace'), { recursive: true, force: true });
+  if (!hanya) await rm(join(publik, 'unduh/marketplace'), { recursive: true, force: true });
+  else for (const d of new Set(daftar.map((x) => dirname(x.berkas)))) await rm(join(publik, d), { recursive: true, force: true });
   let n = 0;
   for (const { halaman, berkas } of daftar) {
     const png = join(sementara, `${n}.png`);

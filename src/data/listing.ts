@@ -68,6 +68,22 @@ export const NOTE_LAMAN = [
 /** Note wajib di tiap deskripsi (Bang Yusuf 20 Nov): ditaruh di paragraf kedua supaya terlihat di pratinjau deskripsi. */
 export const NOTE_CHAT = 'Chat admin dulu untuk ketersediaan stok dan pengiriman.';
 
+/**
+ * Pilihan variasi warna satu listing: "Nama (KODE)". Seri bermotif banyak (Tegola Eco Roof, Top Shingles) punya warna bernama
+ * sama di motif berbeda, padahal marketplace menolak nama pilihan kembar → nama motif disisipkan ("Mixed Red Traditional (013)").
+ * Dipakai teks varian listing DAN gambar variasi (aset.ts), supaya keduanya selalu cocok (Ops DECISIONS 279).
+ */
+export function pilihanWarna(p: Produk, namaSeri: string | null) {
+  const grup = warnaSeri(p, namaSeri);
+  const semua = grup.flatMap((g) => g.daftar.map((w) => ({ w, g })));
+  const kembar = (nama: string) => semua.filter((x) => x.w.nama === nama).length > 1;
+  return semua.map(({ w, g }) => {
+    const motif = kembar(w.nama) ? g.judul.replace(namaSeri ?? '', '').trim() : '';
+    const nama = motif ? `${w.nama} ${motif}` : w.nama;
+    return { pilihan: w.kode ? `${nama} (${w.kode})` : nama, nama, w, tekstur: g.tekstur };
+  });
+}
+
 const rapikan = (baris: (string | false | null | undefined)[]) =>
   baris
     .filter((x): x is string => typeof x === 'string')
@@ -97,7 +113,9 @@ function listingGenteng(p: Produk, s: Produk['seri'][number]): Listing {
   const garansi = p.terverifikasi ? nilai(s.spek, 'Garansi', 'Garansi pabrik') ?? nilai(p.fakta, 'Garansi produk') : undefined;
   const thGaransi = garansi?.match(/(\d+)\s*tahun/)?.[1];
   const kemiringan = nilai(p.fakta, 'Kemiringan');
-  const warna = warnaSeri(p, p.seri.length ? s.nama : null).flatMap((g) => g.daftar.map((w) => (w.kode ? `${w.nama} (${w.kode})` : w.nama)));
+  const warna = pilihanWarna(p, p.seri.length ? s.nama : null).map((w) => w.pilihan);
+  const panjang = warna.filter((w) => w.length > 20);
+  if (panjang.length) cek.push(`${panjang.length} nama pilihan warna lebih dari 20 karakter (nama motif disisipkan karena warna kembar antar motif). Bila marketplace menolak, singkat nama motifnya.`);
   const contohBundel = m2 ? Math.ceil((100 * (1 + harga.susut)) / m2) : null;
 
   // Dijual per m² di marketplace (Bang Yusuf 20 Nov); isi bundel ditulis supaya pembeli tahu kelipatan pesanannya.

@@ -1182,3 +1182,13 @@ panduan pasang ada di laman resmi, cari "Atapura" di Google, nomor admin ada di 
 nomor yang dieja), atau kata WA/WhatsApp, karena itu yang paling mudah tertangkap penyaring. Isi hanya menyebut yang memang
 ada di website (/hitung, halaman produk, /panduan, /kontak); tidak mengklaim portofolio proyek. Deskripsi terpanjang 1.758
 karakter (batas 3.000). Listing yang sudah tayang perlu ditempel ulang dari Ops → Harga marketplace.
+
+## 120 · 4 Desember 2026 · Gambar variasi warna marketplace + pilihan warna tanpa nama kembar (Ops DECISIONS 279)
+Rama mengunggah ke Shopee/TikTok Shop: tiap pilihan variasi warna butuh gambar sendiri (TikTok "Add image" per option) dan
+diisi satu per satu. Ekspor aset kini juga memotret satu slide 1080² per warna (`/internal/aset-marketplace/<id>/wNN` →
+`public/unduh/marketplace/<id>/warna/NN-<nama>.jpg` + `kecil/`): bingkai slide yang sama, ubin contoh warna besar, nama, dan
+kode warna. 141 gambar untuk 15 listing genteng. `kit.json` membawa `varianGambar` (pilihan → gambar), urutan & teks sama persis
+dengan `varian.pilihan` karena keduanya memakai `pilihanWarna()`. Temuan: Tegola Eco Roof & Top Shingles punya warna bernama sama
+di motif berbeda (marketplace menolak pilihan kembar) → nama motif disisipkan ("Mixed Red Traditional (013)"); pilihan > 20
+karakter ditandai "Perlu dicek" karena batas panjang tiap marketplace belum terverifikasi. `HANYA=/warna/ npm run
+aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan dulu).
