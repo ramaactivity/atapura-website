@@ -4,6 +4,9 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { bisnis, waLink } from '../data/bisnis';
 import '../styles/halaman.css';
+import ikonInstagram from '../assets/ikon/instagram.svg?raw';
+import ikonTiktok from '../assets/ikon/tiktok.svg?raw';
+import ikonThreads from '../assets/ikon/threads.svg?raw';
 
 // Kontak (DECISIONS 075): nama, alamat, telepon sama persis dengan footer, JSON-LD, dan Google Business Profile (NAP).
 const situs = new URL('/', Astro.site).href;
@@ -12,6 +15,10 @@ const wa = bisnis.whatsapp;
 const waTampil = wa ? `+62 ${wa.slice(2, 5)}-${wa.slice(5, 9)}-${wa.slice(9)}` : null;
 const alamatPenuh = `${a.jalan}, ${a.kelurahan}, ${a.kecamatan}, ${a.kota}, ${a.provinsi} ${a.kodePos}`;
 const peta = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(alamatPenuh)}`;
+// Akun sosial yang sudah ada (url terisi di bisnis.ts); nama akun sama di semua platform (@atapura.id, 4 Des 2026).
+const ikonSosmed: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads };
+const sosmed = bisnis.sosial.filter((x) => x.url && ikonSosmed[x.id]);
+const akun = sosmed[0] ? '@' + new URL(sosmed[0].url!).pathname.replaceAll('/', '').replace(/^@/, '') : null;
 const siapkan = [
   { b: 'Luas atap atau foto atap', s: 'Belum tahu luasnya? Hitung AKAL bisa memperkirakannya dari luas lantai teratas.' },
   { b: 'Lokasi', s: 'Kota atau kabupaten. Di Jabodetabek survey gratis; di luar itu ongkos kirim dan transport tukang dihitung bersama.' },
@@ -68,6 +75,20 @@ const schema = [
         </div>
       </div>
 
+      {akun && (
+        <div class="hl-kartu kt-sosmed">
+          <div>
+            <p class="hl-kartu-label">Media sosial</p>
+            <p class="hl-kartu-isi">{akun}</p>
+          </div>
+          <ul class="kt-sosmed-daftar">
+            {sosmed.map((x) => (
+              <li><a class="hl-tautan" href={x.url!} target="_blank" rel="noopener"><span class="kt-ikon" set:html={ikonSosmed[x.id]} />{x.nama}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       <section class="hl-sek" style="margin-top: clamp(2.5rem, 5vw, 4rem)" aria-labelledby="judul-siapkan">
         <h2 id="judul-siapkan" class="hl-h2">Supaya jawabannya cepat, <span class="hl-redup">siapkan tiga hal ini.</span></h2>
         <div>
@@ -82,3 +103,17 @@ const schema = [
   </main>
   <Footer />
 </Base>
+
+<style>
+  .kt-sosmed { margin-top: 0.75rem; }
+  .kt-sosmed-daftar { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+  .kt-sosmed-daftar .hl-tautan { gap: 0.5rem; margin-top: 0; }
+  .kt-ikon { display: inline-flex; }
+  .kt-ikon :global(svg) { width: 18px; height: 18px; }
+  @media (min-width: 48rem) {
+    .kt-sosmed { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  }
+  @media (max-width: 47.99rem) {
+    .kt-sosmed { margin: 0 calc(8px - var(--gutter)) 8px; }
+  }
+</style>

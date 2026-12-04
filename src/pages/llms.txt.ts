@@ -18,18 +18,18 @@ ${bisnis.nama} adalah aplikator sekaligus agen atap bitumen (genteng aspal, sira
 
 - Merek atap: ${bisnis.merek.join(', ')}
 - Juga: ${TAMPIL_PLAFON ? 'plafon PVC (Shunda, Javafon) dan ' : ''}rangka atap baja ringan (Taso, Hi-Steel, K-Steel)${TAMPIL_PLAFON ? ', masing-masing' : ''} dengan jasa pasang
-- Area layanan (${bisnis.area.length} kota & kabupaten): ${bisnis.area.join(', ')}
-- Survey: gratis, sebelum harga final
+- Area layanan: seluruh Jabodetabek hingga luar Pulau Jawa (${bisnis.area.join(', ')}, dan luar Jabodetabek dengan ongkos kirim & akomodasi dihitung bersama admin)
+- Survey: gratis di Jabodetabek, sebelum harga final
 - Garansi: garansi pemasangan tertulis dari Atapura, terpisah dari garansi pabrik tiap merek
-- Harga: ${harga.contoh ? 'daftar harga resmi belum diterbitkan; gunakan kalkulator di beranda untuk estimasi' : `rentang per m² berlaku sejak ${harga.berlakuSejak}`}
-- Kontak: ${bisnis.email}
+- Harga: ${harga.contoh ? 'daftar harga resmi belum diterbitkan; gunakan kalkulator di /hitung untuk estimasi' : `rentang harga terpasang per m² di ${url('/produk')}, estimasi per luas atap di ${url('/hitung')}`}
+- Kontak: WhatsApp ${bisnis.whatsapp ? '+' + bisnis.whatsapp : '-'}, email ${bisnis.email}${bisnis.sosmed.length ? `\n- Media sosial resmi: ${bisnis.sosmed.join(', ')}` : ''}
 - Alamat: ${alamatLengkap}
 
 ## Halaman utama
 
 - [Beranda](${url('/')}): ringkasan layanan pasang atap bitumen, nilai AKAL, cara kerja, perbandingan merek, estimasi cepat per merek, area layanan, tanya jawab
 - [Tentang Atapura](${url('/tentang')}): identitas usaha, badan usaha dan statusnya, pendiri, alamat, area survey gratis, pengalaman tim pemasang, merek yang dipasang
-- [Kontak](${url('/kontak')}): WhatsApp, email, alamat, yang perlu disiapkan sebelum menghubungi
+- [Kontak](${url('/kontak')}): WhatsApp, email, alamat, media sosial, yang perlu disiapkan sebelum menghubungi
 - [Untuk perusahaan](${url('/perusahaan')}): dokumen yang diterima pengadaan dan proyek, legalitas dan termin apa adanya, cara meminta penawaran resmi
 - [Cara kerja](${url('/cara-kerja')}): enam tahap dari survey gratis sampai pelunasan, Standar Pasang AKAL lima lapis${TAMPIL_FOTO_PROGRES ? ' yang difoto sebelum tertutup, format Rapor Proyek' : ''}
 - [Bayar & garansi](${url('/garansi')}): material lunas sebelum dikirim, jasa pasang bertahap, garansi pemasangan tertulis terpisah dari garansi pabrik, yang ditanggung dan tidak, cara klaim lewat WhatsApp
