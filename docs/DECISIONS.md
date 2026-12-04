@@ -1172,3 +1172,13 @@ bukan artikel baru.
 - ⏳ Tautan masuk ke 3 artikel terjadwal dipasang setelah tayang (link ke halaman yang belum tayang = 404): dari `jasa-ganti-atap-rumah`
   (baris genteng beton → ganti-genteng-beton), `cara-pasang` & `lima-lapis` (→ kesalahan-pemasangan), `perbandingan-merek` &
   `berat` (→ cara-memilih-atap-bitumen). Catatan lain: `branding.astro` masih "8,5–13 kg/m²" (halaman merek internal).
+
+## 119 · 4 Desember 2026 · Deskripsi marketplace mengarah halus ke laman resmi (Rama)
+Rama: deskripsi marketplace diarahkan supaya pembeli mengunjungi website atau menghubungi admin WA yang ada di website,
+"soft tanpa melanggar aturan", boleh disamarkan. Risiko yang disampaikan: Shopee memblokir produk + poin penalti untuk
+deskripsi yang memuat kontak/link/arahan transaksi di luar platform; Tokopedia/TikTok Shop serupa. Dipilih bentuk paling
+halus: blok penutup `NOTE_LAMAN` di semua 25 deskripsi ("KENAL ATAPURA LEBIH DEKAT": kalkulator biaya, warna tiap merek,
+panduan pasang ada di laman resmi, cari "Atapura" di Google, nomor admin ada di sana). Tanpa alamat situs, nomor (termasuk
+nomor yang dieja), atau kata WA/WhatsApp, karena itu yang paling mudah tertangkap penyaring. Isi hanya menyebut yang memang
+ada di website (/hitung, halaman produk, /panduan, /kontak); tidak mengklaim portofolio proyek. Deskripsi terpanjang 1.758
+karakter (batas 3.000). Listing yang sudah tayang perlu ditempel ulang dari Ops → Harga marketplace.

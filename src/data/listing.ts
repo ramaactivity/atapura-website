@@ -2,7 +2,7 @@
 // dimensi kirim, dan keyword per produk — semua DITURUNKAN dari produk.ts, aksesoris.ts, harga.ts (angka dari Atapura Ops),
 // bisnis.ts. Jangan ketik spesifikasi di sini. Harga tayang tidak di sini: ada di Ops → Harga marketplace (satu sumber).
 // Aturan isi: tanpa klaim tak bersumber, tanpa batas wilayah, tanpa nomor/link luar platform (dilarang di deskripsi
-// marketplace). Angka yang belum pasti masuk `cek` (ditampilkan "Perlu dicek"), tidak ditebak.
+// marketplace; arahan ke laman resmi hanya lewat NOTE_LAMAN: cari nama, tanpa alamat/nomor). Angka yang belum pasti masuk `cek` (ditampilkan "Perlu dicek"), tidak ditebak.
 import { aksesoris } from './aksesoris';
 import { bisnis } from './bisnis';
 import { harga, seriGenteng } from './harga';
@@ -55,6 +55,15 @@ const penutupPasang = () =>
     'BUTUH PEMASANGAN?',
     `Atapura juga aplikator atap bitumen: survey dan ukur dulu, lalu penawaran tertulis.${garansiPasang ? ` Pemasangan oleh tim Atapura bergaransi tertulis ${garansiPasang} tahun.` : ''} Chat kami untuk jadwal survey.`,
   ].join('\n');
+
+/**
+ * Penutup tiap deskripsi (Rama 4 Des): mengenalkan laman resmi secara halus. Sengaja TANPA alamat situs, nomor, atau kata
+ * "WA/WhatsApp" (yang itu disaring & dihukum marketplace); pembeli diminta mencari nama Atapura, nomor admin ada di situs.
+ */
+export const NOTE_LAMAN = [
+  'KENAL ATAPURA LEBIH DEKAT',
+  'Mau hitung perkiraan biaya atap, lihat warna tiap merek, atau baca panduan pasang dulu? Semuanya ada di laman resmi kami, cari saja "Atapura" di Google. Nomor admin untuk tanya survey juga ada di sana.',
+].join('\n');
 
 /** Note wajib di tiap deskripsi (Bang Yusuf 20 Nov): ditaruh di paragraf kedua supaya terlihat di pratinjau deskripsi. */
 export const NOTE_CHAT = 'Chat admin dulu untuk ketersediaan stok dan pengiriman.';
@@ -124,6 +133,8 @@ function listingGenteng(p: Produk, s: Produk['seri'][number]): Listing {
     garansi ? `Garansi pabrik ${garansi}, mengikuti syarat dokumen garansi pabrik.` : null,
     '',
     penutupPasang(),
+    '',
+    NOTE_LAMAN,
   ]);
 
   const merek = p.nama;
@@ -198,6 +209,8 @@ function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
     'Bagian dari sistem atap genteng aspal (bitumen): papan alas, lapis kedap, paku, dan flashing yang dipasang bersama genteng. Genteng aspal dan aksesoris lain tersedia di toko kami.',
     '',
     penutupPasang(),
+    '',
+    NOTE_LAMAN,
   ]);
   return {
     id: `aksesoris-${a.slug}`,
@@ -241,6 +254,8 @@ function listingJasa(): Listing {
       `Harga di listing ini per m² jasa pasang. Biaya total tergantung luas, bentuk atap, dan merek yang dipilih; sebagai gambaran, atap terpasang lengkap mulai sekitar Rp${a / 1000} ribu sampai Rp${b / 1000} ribu per m².`,
       '',
       'Chat kami dulu sebelum checkout supaya jadwal survey bisa diatur.',
+      '',
+      NOTE_LAMAN,
     ]),
     varian: null,
     atribut: [{ label: 'Jenis layanan', nilai: 'Pemasangan atap genteng aspal' }, garansiPasang ? { label: 'Garansi pemasangan', nilai: `${garansiPasang} tahun, tertulis` } : null].filter((x): x is { label: string; nilai: string } => x !== null),
