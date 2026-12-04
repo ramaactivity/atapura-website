@@ -84,11 +84,11 @@ export const bisnis = {
   kataJabodetabek: ['jakarta', 'bogor', 'depok', 'tangerang', 'bekasi', 'tangsel', 'cibubur', 'bintaro', 'serpong', 'cikarang', 'cibinong', 'ciputat', 'pamulang', 'cileungsi', 'jaksel', 'jaktim', 'jakbar', 'jakut', 'jakpus', 'bsd',
     // Kawasan Bogor yang sering ditulis tanpa 'Bogor'; Cicurug (Kab. Sukabumi) dilayani seperti Bogor (Rama 25 Nov 2026).
     'sentul', 'citeureup', 'ciawi', 'cisarua', 'puncak', 'rancamaya', 'tajur', 'cicurug'],
-  sosmed: ['https://www.instagram.com/atapura.id/', 'https://www.threads.com/@atapura.id'] as string[], // URL profil resmi untuk JSON-LD sameAs (Instagram dibuat Rama 4 Des 2026)
+  sosmed: ['https://www.instagram.com/atapura.id/', 'https://www.threads.com/@atapura.id', 'https://www.tiktok.com/@atapura.id'] as string[], // URL profil resmi untuk JSON-LD sameAs (Instagram dibuat Rama 4 Des 2026)
   // Ikon sosial di footer. url null = akun belum ada: ikon tampil redup tanpa tautan ("segera").
   sosial: [
     { id: 'instagram', nama: 'Instagram', url: 'https://www.instagram.com/atapura.id/' },
-    { id: 'tiktok', nama: 'TikTok', url: null },
+    { id: 'tiktok', nama: 'TikTok', url: 'https://www.tiktok.com/@atapura.id' },
     { id: 'threads', nama: 'Threads', url: 'https://www.threads.com/@atapura.id' },
     { id: 'x', nama: 'X (Twitter)', url: null },
     { id: 'shopee', nama: 'Shopee', url: null },
