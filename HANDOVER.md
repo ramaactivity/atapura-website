@@ -27,7 +27,7 @@
   langkah, Merek & harga, Area, Tanya jawab, Penutup dirapikan; beranda −29% (laptop) / −31% (HP). ✅ 091: tipografi isi ala Notion (spasi huruf 0, baris 1,55, label bagian kapital) + tanya jawab bervisual (tabel harga, batang termin, kartu garansi, sudut kemiringan, angka lama kerja); ✅ 092: satu huruf **Inter** (logo ikut dibangun ulang) + skala tipografi Notion (judul 600, isi 16/1,5) di seluruh situs; Ops dikabari untuk menyamakan logo & huruf halaman klien/PDF. ✅ 093: janji foto progres/foto tiap lapis/Rapor Proyek disembunyikan lewat saklar `TAMPIL_FOTO_PROGRES` (nyalakan lagi bila sudah dijalankan & ada di Ops). ✅ 094: bilah atas menempel (kaca 56 px), takik AKAL sejajar, judul 600 / judul kartu 500. ✅ 095: ajakan penutup baru, tabel "Catatan atap tiap daerah" (field `sorot`/`sorotJenis` di koleksi area), klaim 3 langkah. ✅ 096: jarak antarbagian ±90 px (beranda laptop 8.218 px). ✅ 097: Lighthouse HP live beranda 96–99/100/100/100, halaman lain 98–100 semua kategori. ✅ 098: tanggal harga tidak tampil di halaman publik (kecuali sumber artikel); "13 kota" → "seluruh Jabodetabek" di semua halaman. ✅ 099: gambar pratinjau tautan baru (`tools/og/beranda.html` → `public/og/beranda.jpg`), meta description beranda sesuai hero. Cek 25 Nov 02:15: 0 tautan internal rusak, 0 JSON-LD rusak di 199 halaman. ⏳ Berikutnya (butuh Rama): ulasan asli setelah proyek pertama (celah terbesar beranda); beranda laptop 8.218 px vs target ±7.000.
   ⏳ Sisa audit di luar kode: Google Business Profile, direktori, ulasan,
   proyek pertama + Rapor asli. Isi NIB/NPWP di bisnis.ts
-  begitu akta PT terbit (otomatis tampil di /tentang & /perusahaan). ✅ Cek 25 Nov: 41/41 artikel lolos cek.mjs (temuan lama
+  begitu akta PT terbit, lalu nyalakan `TAMPIL_LEGALITAS = true` (disembunyikan 5 Des, Rama: "belum ready"; DECISIONS 121). ✅ Cek 25 Nov: 41/41 artikel lolos cek.mjs (temuan lama
   TKDN/tabel/jawaban sudah beres). ✅ Audit tautan internal artikel (permintaan Rama 23 Nov): tiap artikel tayang punya ≥3 tautan
   keluar; 5 artikel yang cuma punya 1 tautan masuk (AHSP, ruko-kafe-kos, rumah tidak panas, sekolah-masjid-gereja, asbes) kini 2.
   Artikel Desember yang belum tayang (0 tautan masuk) ditautkan begitu tayang.
@@ -60,9 +60,10 @@
   IndexNow dikirim. ⏳ Rama: Minta pengindeksan GSC untuk 2 artikel baru (kuota 26 Nov habis). ⏳ Tanya Rama: garansi rangka baja ringan yang kami pasang? perancah disewa siapa?
   bongkar asbes kami kerjakan sendiri?
 - ✅ 26 Nov (lanjutan): 3 artikel terjadwal 1/4/8 Des (ganti genteng beton, 12 kesalahan pemasangan, cara memilih atap bitumen),
-  2 topik kalender dibuang, berat Eco Roof dibetulkan 9,4 kg/m² (DECISIONS 118). ⏳ Pasang tautan masuk ke ketiganya setelah tayang.
+  2 topik kalender dibuang, berat Eco Roof dibetulkan 9,4 kg/m² (DECISIONS 118). ✅ 5 Des: tautan masuk genteng beton (1 Des) & 12 kesalahan (4 Des) masing-masing 2 dari artikel live (DECISIONS 122). ⏳ cara-memilih-atap-bitumen setelah tayang 8 Des.
 - ✅ Instagram **@atapura.id** dibuat Rama 4 Des 2026 (akun Bisnis; @atapura sudah dipakai orang): ikon footer + JSON-LD `sameAs` di `bisnis.ts`. Postingan pertama 5 Des 2026: https://www.instagram.com/p/DgkO23flsBZ/. Threads & TikTok juga @atapura.id; ketiganya di footer, kartu "Media sosial" /kontak, dan llms.txt. Foto profil = `public/brand/avatar-profil-1080.png`. YouTube belum.
 - ⏳ RENCANA (akun sudah ada): reel pendek dari tiap artikel — reel Instagram = sumber kutipan AI Overview nomor 1 (29× dari 28 kata kunci, riset 25 Nov). Naskah: angka bersumber, teks di layar, caption = jawaban singkat; rekaman proyek asli. Artikel dulu (Rama 25 Nov).
+- ✅ 5 Des: beranda menyebut "Bogor" di judul, deskripsi, dan label H1 (DECISIONS 122); menu aktif = pill, foto paralaks tanpa celah (121). ⏳ Pantau GSC "atap bitumen bogor": beranda vs /area/kota-bogor.
 - ⏳ Butuh Rama: Google Business Profile (panduan di chat 25 Nov, nomor 0896-1138-4767), ulasan.
 - ⏳ Berikutnya: koleksi `/proyek` (studi kasus dari Rapor Ops) begitu ada proyek pertama di Bogor; etalase marketplace
   berlokasi Bogor; direktori lokal dengan NAP identik.
