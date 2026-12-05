@@ -69,7 +69,7 @@
 - ✅ Instagram **@atapura.id** dibuat Rama 4 Des 2026 (akun Bisnis; @atapura sudah dipakai orang): ikon footer + JSON-LD `sameAs` di `bisnis.ts`. Postingan pertama 5 Des 2026: https://www.instagram.com/p/DgkO23flsBZ/. Threads & TikTok juga @atapura.id; ketiganya di footer, kartu "Media sosial" /kontak, dan llms.txt. Foto profil = `public/brand/avatar-profil-1080.png`. YouTube belum.
 - ⏳ RENCANA (akun sudah ada): reel pendek dari tiap artikel — reel Instagram = sumber kutipan AI Overview nomor 1 (29× dari 28 kata kunci, riset 25 Nov). Naskah: angka bersumber, teks di layar, caption = jawaban singkat; rekaman proyek asli. Artikel dulu (Rama 25 Nov).
 - ✅ 5 Des: beranda menyebut "Bogor" di judul, deskripsi, dan label H1 (DECISIONS 122); menu aktif = pill, foto paralaks tanpa celah (121). ⏳ Pantau GSC "atap bitumen bogor": beranda vs /area/kota-bogor.
-- ⏳ Butuh Rama: Google Business Profile (panduan di chat 25 Nov, nomor 0896-1138-4767), ulasan.
+- ⏳ Butuh Rama: Google Business Profile — isian siap tempel + syarat video verifikasi di `docs/gbp-isian.md` (5 Des); Rama perlu putuskan jam buka & alamat tampil/sembunyi. Ulasan menyusul.
 - ⏳ Berikutnya: koleksi `/proyek` (studi kasus dari Rapor Ops) begitu ada proyek pertama di Bogor; etalase marketplace
   berlokasi Bogor; direktori lokal dengan NAP identik.
 
