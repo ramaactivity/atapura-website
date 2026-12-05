@@ -34,6 +34,11 @@
 
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
+## Terbaru (5 Desember 2026) — audit SEO & GEO
+- `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;
+  0/27 di 10 besar, sumber AI = Instagram/YouTube/TikTok/marketplace; 64% kunjungan 30 hari = tim sendiri (23–25 Nov) + ±38 bot,
+  8 klik WA semua hari uji. Penyebab: domain 12 hari, tanpa GBP/ulasan/tautan/proyek asli; teknis sehat. Urutan langkah di bagian 4.
+
 ## Terbaru (25 November 2026) — kejar Dokter Atap di Bogor (DECISIONS 101)
 - Riset SERP "atap bitumen bogor": `docs/riset/serp-atap-bitumen-bogor-2026-11-25.md`. Dokter Atap = pesaing utama (Bang Yusuf
   dulu hanya sales di sana, bukan pemilik). Atapura belum masuk 8 besar (domain dibuka 23 Nov).
