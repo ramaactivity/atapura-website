@@ -86,7 +86,7 @@ Pola yang terlihat (long-tail mulai masuk 10 besar, kata kunci utama masih di po
 - Alamat di situs = Cisarua (Kab. Bogor). Bila GBP dibuat sebagai usaha area layanan (alamat disembunyikan), wilayah layanan Jabodetabek tetap bisa dicantumkan.
 
 ### AI (ChatGPT, Gemini, Perplexity, AI Overview)
-- AI mengutip yang **sudah sering disebut di banyak tempat**. Nama Atapura belum disebut di mana pun selain situsnya sendiri (IG baru dibuat 4 Des,
+- AI mengutip yang **sudah sering disebut di banyak tempat**. Nama Atapura belum disebut di mana pun selain situsnya sendiri (IG dibuat 4 Des, postingan pertama 5 Des https://www.instagram.com/p/DgkO23flsBZ/,
   YouTube belum ada, marketplace belum tayang, ulasan belum ada).
 - AI Overview Indonesia untuk topik atap mengutip Instagram 18× dari 25 kueri. Reel pendek berisi jawaban + angka adalah format yang paling sering dikutip.
 - ChatGPT mencari lewat Bing. Bing Webmaster sudah diimpor 23 Nov, tapi indeks Bing tidak bisa dicek otomatis dari sini (pencarian Bing memblokir alat); perlu dilihat langsung di Bing Webmaster.
