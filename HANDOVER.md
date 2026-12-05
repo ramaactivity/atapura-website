@@ -40,6 +40,8 @@
   8 klik WA semua hari uji. Penyebab: domain 12 hari, tanpa GBP/ulasan/tautan/proyek asli; teknis sehat. Urutan langkah di bagian 4.
 - Bing 5 Des (tangkapan Rama): hanya 1 URL terindeks, sitemap belum terdaftar di Bing, 0 kutipan AI. ✅ Rama 5 Des: sitemap-index + sitemap-0 (81 URL, Success) terdaftar di Bing dan 81 URL dikirim lewat
   Submit URLs/Request indexing. ⏳ Cek Site Explorer Bing ±12 Des: Indexed harus naik dari 1.
+  ✅ 5 Des: 81 URL dikirim lewat API Bing (`npm run bing`, kunci `BING_WEBMASTER_KEY` di .env.local; `-- --cek` = laporan status saja;
+  jatah ±100/hari). Saat itu Bing baru merayapi beranda (26 Nov). Pakai `npm run bing -- /panduan/<slug>` tiap artikel baru tayang.
   `scripts/indexnow.mjs` kini hanya mengirim URL berubah (lastmod ≤ 3 hari, atau URL sebagai argumen; `--semua` untuk seluruh situs).
 
 ## Terbaru (25 November 2026) — kejar Dokter Atap di Bogor (DECISIONS 101)

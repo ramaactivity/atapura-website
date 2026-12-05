@@ -15,7 +15,8 @@
     "aset-marketplace": "astro build && node tools/aset/render.mjs",
     "tarik-ops": "node scripts/tarik-ops.mjs",
     "artikel-ops": "node scripts/artikel-ops.mjs",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "bing": "node scripts/bing-kirim.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.1",
