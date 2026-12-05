@@ -1192,3 +1192,12 @@ dengan `varian.pilihan` karena keduanya memakai `pilihanWarna()`. Temuan: Tegola
 di motif berbeda (marketplace menolak pilihan kembar) → nama motif disisipkan ("Mixed Red Traditional (013)"); pilihan > 20
 karakter ditandai "Perlu dicek" karena batas panjang tiap marketplace belum terverifikasi. `HANYA=/warna/ npm run
 aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan dulu).
+
+## 121 · 5 Desember 2026 · Legalitas disembunyikan, penanda menu aktif jadi pill, foto paralaks tidak bercelah
+- Rama: bagian "Legalitas dan pembayaran, apa adanya." di /perusahaan "belum ready, hide dulu". Saklar baru
+  `TAMPIL_LEGALITAS = false` di `src/data/bisnis.ts` menyembunyikan bagian itu, kalimat "NIB dan NPWP menyusul" di /tentang,
+  dan frasa "legalitas dan termin apa adanya" di llms.txt. Nyalakan lagi setelah akta PT, NIB, dan NPWP terbit.
+- Rama: penanda halaman aktif di menu atas "cuma titik kurang bagus" → pill lembut warna teks (11%; sorot 6%), jadi terbaca
+  baik di atas foto hero maupun di kepala putih. Jarak antartautan tetap (gap 1.75rem → 0.25rem + padding 0.75rem).
+- Rama: foto kotak penutup beranda "terpotong di tepian". Penyebab: skrip paralaks menggeser foto ±7 px tanpa sisa gambar,
+  latar hijau tua terlihat sebagai garis. Foto hero & penutup diperbesar 4% (`scale: 1.04`) pada kueri yang sama dengan skrip.

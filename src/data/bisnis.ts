@@ -11,6 +11,9 @@ export const TAMPIL_PLAFON = false as boolean;
 // benar-benar dijalankan di lapangan dan tercatat di Ops. true = tampil lagi di /garansi, /cara-kerja, /perusahaan, /tentang,
 // llms.txt, dan langkah klaim "Laporan". Kalimat di artikel diubah langsung (versi lama di git, commit sebelum 093).
 export const TAMPIL_FOTO_PROGRES = false as boolean;
+// Bagian "Legalitas dan pembayaran, apa adanya" di /perusahaan + kalimat "NIB dan NPWP menyusul" di /tentang & llms.txt
+// disembunyikan (Rama 5 Des 2026: "belum ready"). Nyalakan lagi (true) setelah akta PT, NIB, dan NPWP terbit.
+export const TAMPIL_LEGALITAS = false as boolean;
 
 export const bisnis = {
   // KONSEP: situs ini konsep untuk diajukan ke partner (2 Nov 2026). Termin, garansi, dan harga mengikuti

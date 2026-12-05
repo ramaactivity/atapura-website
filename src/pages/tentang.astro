@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { bisnis, TAMPIL_FOTO_PROGRES } from '../data/bisnis';
+import { bisnis, TAMPIL_FOTO_PROGRES, TAMPIL_LEGALITAS } from '../data/bisnis';
 import { merekTermurah as merek } from '../data/produk';
 import { kisaranRupiah } from '../data/harga';
 import '../styles/halaman.css';
@@ -48,7 +48,7 @@ const schema = [
       <section class="hl-sek" aria-labelledby="judul-identitas">
         <div>
           <h2 id="judul-identitas" class="hl-h2">Siapa <span class="hl-redup">di balik Atapura.</span></h2>
-          <p class="hl-teks" style="margin-top: 1rem">Atapura didirikan oleh {daftar(bisnis.pendiri)} dan berkantor di {a.kelurahan}, {a.kota}. Nomor NIB dan NPWP kami cantumkan setelah akta PT terbit.</p>
+          <p class="hl-teks" style="margin-top: 1rem">Atapura didirikan oleh {daftar(bisnis.pendiri)} dan berkantor di {a.kelurahan}, {a.kota}.{TAMPIL_LEGALITAS && ' Nomor NIB dan NPWP kami cantumkan setelah akta PT terbit.'}</p>
         </div>
         <div class="hl-slip">
           <dl>

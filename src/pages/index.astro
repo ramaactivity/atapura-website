@@ -1029,6 +1029,11 @@ const faqSchema = {
     /* Foto melebur ke hijau tua di sisi kiri. */
     .ajak-foto { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 35%); mask-image: linear-gradient(90deg, transparent 0%, #000 35%); }
   }
+  /* Foto hero & penutup digeser skrip mengikuti kursor (maks ±8 px); diperbesar 4% supaya tepinya tidak ikut tertarik
+     dan latar hijau tua terlihat sebagai garis di pinggir (Rama 5 Des 2026). Kueri sama dengan skrip. */
+  @media (min-width: 64rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    :global(.hero-foto), .ajak-foto :global(img) { scale: 1.04; }
+  }
 
   /* WA melayang (HP saja) */
   .wa-apung {

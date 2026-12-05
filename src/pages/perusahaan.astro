@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { bisnis, waLink, TAMPIL_FOTO_PROGRES } from '../data/bisnis';
+import { bisnis, waLink, TAMPIL_FOTO_PROGRES, TAMPIL_LEGALITAS } from '../data/bisnis';
 import '../styles/halaman.css';
 
 // Untuk pengadaan & proyek (DECISIONS 075): yang diterima pembeli kantoran, apa adanya. Tidak menjanjikan kontrak (037),
@@ -47,7 +47,7 @@ const schema = [{
         <ul class="hl-daftar">{terima.map((x) => <li><b>{x.b}</b><span>{x.s}</span></li>)}</ul>
       </section>
 
-      <section class="hl-sek" aria-labelledby="judul-legal">
+      {TAMPIL_LEGALITAS && <section class="hl-sek" aria-labelledby="judul-legal">
         <div>
           <h2 id="judul-legal" class="hl-h2">Legalitas dan pembayaran, <span class="hl-redup">apa adanya.</span></h2>
           <p class="hl-teks" style="margin-top: 1rem">Kami tulis yang sudah ada dan yang menyusul, supaya Anda bisa memutuskan dengan lengkap.</p>
@@ -62,7 +62,7 @@ const schema = [{
             <div><dt>TKDN</dt><span class="hl-titik" aria-hidden="true"></span><dd>Cek per produk<small>di <a href="https://tkdn.kemenperin.go.id/" target="_blank" rel="noopener">inventaris resmi Kemenperin</a></small></dd></div>
           </dl>
         </div>
-      </section>
+      </section>}
 
       <section class="hl-sek" aria-labelledby="judul-minta">
         <h2 id="judul-minta" class="hl-h2">Minta penawaran <span class="hl-redup">resmi.</span></h2>

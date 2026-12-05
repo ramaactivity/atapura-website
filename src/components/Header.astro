@@ -184,13 +184,12 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
   }
   @media (prefers-reduced-motion: reduce) { .kepala, .kepala-isi { transition: none; } }
   .merek-kata { display: inline-flex; align-items: center; min-height: 44px; color: inherit; filter: drop-shadow(0 1px 8px rgb(0 0 0 / 0.3)); }
-  .kepala-nav { display: none; gap: 1.75rem; margin-left: auto; font-size: var(--fs-15); }
-  .kepala-nav a { color: inherit; text-decoration: none; padding-block: 0.6rem; opacity: 0.8; transition: opacity 200ms; white-space: nowrap; }
-  .kepala-nav a:hover { opacity: 1; }
-  /* Halaman aktif: teks penuh + titik kecil di bawahnya (acuan Novus/Logamax). */
-  .kepala-nav a { position: relative; }
-  .kepala-nav a[aria-current='page'] { opacity: 1; font-weight: 500; }
-  .kepala-nav a[aria-current='page']::after { content: ''; position: absolute; left: 50%; bottom: 0.1rem; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: currentColor; }
+  .kepala-nav { display: none; gap: 0.25rem; margin-left: auto; font-size: var(--fs-15); }
+  .kepala-nav a { color: inherit; text-decoration: none; padding: 0.5rem 0.75rem; border-radius: 999px; opacity: 0.8; transition: opacity 200ms, background-color 200ms; white-space: nowrap; }
+  .kepala-nav a:hover { opacity: 1; background: color-mix(in srgb, currentColor 6%, transparent); }
+  /* Halaman aktif: teks penuh di atas pill lembut warna teks (putih tipis di atas foto hero, hijau tua tipis di kepala putih).
+     Dulu titik 4 px di bawah teks — Rama 5 Des 2026: "cuma titik kurang bagus". */
+  .kepala-nav a[aria-current='page'] { opacity: 1; font-weight: 500; background: color-mix(in srgb, currentColor 11%, transparent); }
   .lembar-daftar a[aria-current='page'] { color: var(--color-pinus); font-weight: 600; }
   .kepala-wa { margin-left: auto; white-space: nowrap; min-height: 44px; padding-inline: 1.2rem; font-size: var(--fs-15); background: var(--color-pinus); color: var(--color-putih); }
   .kepala-wa:hover { background: var(--color-pinus-2); }
