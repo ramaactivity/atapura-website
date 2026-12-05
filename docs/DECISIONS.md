@@ -1201,3 +1201,13 @@ aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan
   baik di atas foto hero maupun di kepala putih. Jarak antartautan tetap (gap 1.75rem → 0.25rem + padding 0.75rem).
 - Rama: foto kotak penutup beranda "terpotong di tepian". Penyebab: skrip paralaks menggeser foto ±7 px tanpa sisa gambar,
   latar hijau tua terlihat sebagai garis. Foto hero & penutup diperbesar 4% (`scale: 1.04`) pada kueri yang sama dengan skrip.
+
+## 122 · 5 Desember 2026 · Beranda menyebut Bogor + tautan masuk artikel 1 & 4 Desember
+- Rama: "di halaman beranda perlu ada kata bogor biar kalau orang nyari atap bitumen bogor kita muncul". Kantor di Cisarua,
+  Kabupaten Bogor; "Bogor" sudah 21× di beranda tetapi hanya di tabel daerah. Kini juga di judul ("Jasa Pasang Atap Bitumen
+  Bogor & Jabodetabek | Atapura", 54 karakter; "Hitung Biaya" pindah ke deskripsi), deskripsi meta (155 karakter), dan label di dalam
+  H1 ("Spesialis jasa pasang genteng aspal · Bogor & Jabodetabek"; HP patah sebelum daerah, bukan di tengah "genteng aspal").
+  Halaman Kota Bogor tetap halaman sasaran khusus (DECISIONS 101); beranda kini ikut bersaing untuk kueri yang sama, Google
+  memilih yang paling cocok. Pantau di GSC kueri "atap bitumen bogor": halaman mana yang muncul.
+- Tautan masuk: ganti-genteng-beton-ke-bitumen (tayang 1 Des, 0 → 2: jasa-ganti-atap-rumah, atap-bitumen-vs-genteng-beton),
+  kesalahan-pemasangan-atap-bitumen (tayang 4 Des, 0 live → 2: atap-bocor-penyebab, underlayer). cara-memilih (8 Des) menyusul.

@@ -52,7 +52,7 @@ Sebaiknya Anda tidak naik ke atap sendiri, apalagi saat hujan atau permukaan mas
 
 **Cukup ditambal** bila bocornya satu titik, terlihat jelas sebabnya (retak kecil, sambungan talang lepas), dan lapisan di bawahnya masih kering.
 
-**Perlu dibongkar sebagian** bila bocor muncul lagi di tempat yang sama setelah ditambal, papan atau kayu di bawahnya lapuk, atau banyak titik bocor sekaligus. Pada atap bitumen, lembar yang rusak bisa diganti per lembar tanpa membongkar seluruh atap.
+**Perlu dibongkar sebagian** bila bocor muncul lagi di tempat yang sama setelah ditambal, papan atau kayu di bawahnya lapuk, atau banyak titik bocor sekaligus. Pada atap bitumen, lembar yang rusak bisa diganti per lembar tanpa membongkar seluruh atap. Bocor berulang pada atap yang masih baru patut dicurigai berasal dari cara pasangnya; tandanya dari bawah atap ada di [12 kesalahan pemasangan atap bitumen](/panduan/kesalahan-pemasangan-atap-bitumen).
 
 Atap yang dirawat sesuai [jadwal perawatan sederhana](/panduan/atap-bitumen-tahan-berapa-lama) jarang sampai ke tahap ini.
 

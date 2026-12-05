@@ -182,8 +182,8 @@ const faqSchema = {
 ---
 
 <Base
-  title="Jasa Pasang Atap Bitumen Jabodetabek, Hitung Biaya | Atapura"
-  description="Spesialis jasa pasang atap bitumen (genteng aspal) Maxxi, CTI, Javabitumen, Tegola, dan Victory di Jabodetabek. Material lengkap, jasa pasang tuntas."
+  title="Jasa Pasang Atap Bitumen Bogor & Jabodetabek | Atapura"
+  description="Jasa pasang atap bitumen (genteng aspal) di Bogor dan seluruh Jabodetabek: Maxxi, CTI, Javabitumen, Tegola, Victory. Material lengkap, hitung biaya online."
   schema={[faqSchema]}
 >
   <Header />
@@ -193,7 +193,7 @@ const faqSchema = {
       <div class="hero-cahaya" aria-hidden="true"></div>
       <div class="wrap hero-isi">
         <h1 id="judul" class="hero-judul">
-          <span class="hero-h1-sub">Spesialis jasa pasang genteng aspal · Jabodetabek</span>
+          <span class="hero-h1-sub"><span>Spesialis jasa pasang genteng aspal<span class="hero-titik"> · </span><span class="hero-area">Bogor &amp; Jabodetabek</span></span></span>
           <span class="baris"><span>Atap bitumen,</span></span>
           <span class="baris hero-redup"><span>harga masuk <b class="hero-akal">akal.</b></span></span>
         </h1>
@@ -1071,6 +1071,9 @@ const faqSchema = {
       font-size: var(--fs-13); font-weight: 500; line-height: 1.35; letter-spacing: 0; color: rgb(255 255 255 / 0.82); text-wrap: balance;
     }
     .hero-h1-sub::before { content: ''; flex: none; margin-top: 0.68em; width: 22px; height: 1px; border-radius: 0; background: var(--color-tunas); }
+    /* HP: tidak muat satu baris → patah tepat sebelum daerah, bukan di tengah "genteng aspal". */
+    .hero-titik { display: none; }
+    .hero-area { display: block; }
     .hero-sub { display: none; } /* HP: cukup label, judul, satu tombol (permintaan Rama); kalimatnya tetap di desktop */
     .hero-aksi { margin-top: 1.75rem; display: grid; gap: 0.25rem; }
     .hero-aksi .pill { min-height: 50px; font-size: var(--fs-16); }

@@ -113,7 +113,7 @@ Soal izin, PP 16/2021 menggolongkan penggantian bagian bangunan agar tetap laik 
 | Atap lama | Yang perlu diperhatikan |
 |---|---|
 | Asbes | WHO menyatakan semua jenis asbes karsinogenik dan menyebut pekerja pembongkaran bangunan berasbes berisiko terpapar; serat paling mudah terlepas saat lembaran dipotong, pecah, atau dibongkar. Sampaikan saat survey supaya cara pembongkarannya dibahas sebelum penawaran; pertanyaan yang perlu diajukan ada di [ganti atap asbes](/panduan/ganti-atap-asbes) |
-| Genteng beton, tanah liat, atau keramik | Berat, tetapi rangkanya sering masih layak. Selisih beban dengan genteng aspal dibahas di [atap bitumen vs genteng keramik](/panduan/atap-bitumen-vs-genteng-keramik-tanah-liat) |
+| Genteng beton, tanah liat, atau keramik | Berat, tetapi rangkanya sering masih layak. Bagian yang dipakai lagi dan yang dibongkar ada di [ganti genteng beton ke atap bitumen](/panduan/ganti-genteng-beton-ke-bitumen). Selisih beban dengan genteng aspal dibahas di [atap bitumen vs genteng keramik](/panduan/atap-bitumen-vs-genteng-keramik-tanah-liat) |
 
 ## Yang tidak kami kerjakan
 
