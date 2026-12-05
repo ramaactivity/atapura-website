@@ -89,7 +89,11 @@ Pola yang terlihat (long-tail mulai masuk 10 besar, kata kunci utama masih di po
 - AI mengutip yang **sudah sering disebut di banyak tempat**. Nama Atapura belum disebut di mana pun selain situsnya sendiri (IG dibuat 4 Des, postingan pertama 5 Des https://www.instagram.com/p/DgkO23flsBZ/,
   YouTube belum ada, marketplace belum tayang, ulasan belum ada).
 - AI Overview Indonesia untuk topik atap mengutip Instagram 18× dari 25 kueri. Reel pendek berisi jawaban + angka adalah format yang paling sering dikutip.
-- ChatGPT mencari lewat Bing. Bing Webmaster sudah diimpor 23 Nov, tapi indeks Bing tidak bisa dicek otomatis dari sini (pencarian Bing memblokir alat); perlu dilihat langsung di Bing Webmaster.
+- **Bing (sumber ChatGPT search & Copilot) hampir kosong** — tangkapan Bing Webmaster dari Rama 5 Des: hanya **1 URL terindeks** (beranda,
+  ditemukan 25 Nov, dirayapi 26 Nov), 0 tayang, 0 klik, 0 kutipan AI (AI Performance), 0 backlink, dan **sitemap belum terdaftar**
+  ("Known sitemaps –"; impor dari Search Console tidak membawa sitemap). IndexNow tercatat 1,4 ribu kiriman untuk situs 81 URL karena
+  `npm run indexnow` dulu mengirim semua URL tiap dijalankan; Bing meminta hanya URL yang berubah. Skrip dibetulkan 5 Des (default: URL
+  ber-lastmod ≤ 3 hari). Inspeksi `http://atapura.com` "redirect" itu normal (diarahkan ke https); yang perlu diinspeksi `https://atapura.com/`.
 - llms.txt dan robots.txt sudah benar (semua bot AI boleh masuk). Itu syarat, bukan pendorong.
 
 ### Calon klien (E-E-A-T: pengalaman, keahlian, kepercayaan)
@@ -117,6 +121,7 @@ Pola yang terlihat (long-tail mulai masuk 10 besar, kata kunci utama masih di po
 | 3 | **Reel IG/TikTok + YouTube Shorts dari artikel** (jawaban singkat + angka bersumber, caption = jawaban) | Instagram = sumber AI Overview nomor 1 (18/25), YouTube 9, TikTok 4 | Claude naskah, Rama rekam |
 | 4 | **Listing Tokopedia/Shopee tayang** (kit sudah siap di /internal/kit-marketplace) | Marketplace menguasai 3 besar "atap bitumen", "harga per m2", "underlayer"; juga sumber AI | Rama |
 | 5 | **Tautan & sebutan dari luar**: direktori lokal dengan NAP identik, minta distributor/merek (Maxxi, CTI, Tegola) mencantumkan Atapura sebagai aplikator, profil di marketplace jasa (sejasa dll.) | Membangun kepercayaan domain dan sebutan merek untuk AI | Rama, Claude siapkan daftar & teks |
+| 1b | **Daftarkan sitemap di Bing Webmaster** (`https://atapura.com/sitemap-index.xml`) + Request indexing halaman utama | Bing baru kenal 1 dari 81 halaman; ChatGPT search & Copilot membaca indeks Bing | Rama (5 menit) |
 | 6 | **Bersihkan angka dashboard Ops**: buang kunjungan tim sendiri dan kota pusat data, catat klik WA uji terpisah | Supaya keputusan berdasarkan angka asli | Claude (kode Ops) |
 | 7 | **Penulis bernama** di artikel (orang asli + pengalaman) dan halaman profilnya | Sinyal pengalaman/keahlian | Keputusan Rama (aturan: situs hanya menyebut nama Rama, tanpa nama Yusuf) |
 | 8 | **Rem jumlah artikel baru, perdalam yang sudah di posisi 3–10** (tambah foto asli, data proyek begitu ada) | Long-tail sudah mendekat; volume baru tidak menambah kepercayaan | Claude |

@@ -38,6 +38,8 @@
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;
   0/27 di 10 besar, sumber AI = Instagram/YouTube/TikTok/marketplace; 64% kunjungan 30 hari = tim sendiri (23–25 Nov) + ±38 bot,
   8 klik WA semua hari uji. Penyebab: domain 12 hari, tanpa GBP/ulasan/tautan/proyek asli; teknis sehat. Urutan langkah di bagian 4.
+- Bing 5 Des (tangkapan Rama): hanya 1 URL terindeks, sitemap belum terdaftar di Bing, 0 kutipan AI. ⏳ Rama: Submit sitemap di Bing Webmaster.
+  `scripts/indexnow.mjs` kini hanya mengirim URL berubah (lastmod ≤ 3 hari, atau URL sebagai argumen; `--semua` untuk seluruh situs).
 
 ## Terbaru (25 November 2026) — kejar Dokter Atap di Bogor (DECISIONS 101)
 - Riset SERP "atap bitumen bogor": `docs/riset/serp-atap-bitumen-bogor-2026-11-25.md`. Dokter Atap = pesaing utama (Bang Yusuf
