@@ -1286,3 +1286,13 @@ Rama: "lanjut, kerjain sesuai rekomendasi lu" atas `docs/riset/audit-fitts-mille
   dan "Di luar harga terpasang atap" (foil + rangka). Menyimpang dari usulan audit yang menaruh foil di lapis kedap: foil
   pemantul panas, bukan kedap air, dan bersama rangka memang tidak termasuk harga terpasang. Nama butir jadi h3.
 
+
+## 127 · 6 Desember 2026 · Paku & skrup di marketplace dijual per pcs, bukan per pak
+
+- Bang Gilang & Bang Yusuf (lewat Rama, screenshot meja unggah Ops): "minta diganti jadi per pcs bukan pak". Listing paku & skrup
+  kini satuan pcs (dari harga Ops), judul "… per pcs" tanpa [ISI], baris spesifikasi "Dijual per pcs, bisa pesan sesuai jumlah
+  yang dibutuhkan", slide cover "Dijual per pcs" dan syarat "Harga per pcs" (dipotret ulang `HANYA=/aksesoris-paku/` &
+  `/aksesoris-skrup/`).
+- "Perlu dicek" baru: biaya per pesanan marketplace lebih besar dari harga satu pcs (Ops menghitung rugi per pcs), jadi isi
+  minimal pembelian di form marketplace. Keputusan harga tetap di pemilik.
+- Ops DECISIONS 286.

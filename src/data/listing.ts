@@ -191,8 +191,8 @@ const JUDUL_AKSESORIS: Record<string, (s: { label: string; nilai: string }[]) =>
   membrane: () => ['Membrane Torching Bitumen 1 x 10 m Waterproofing Dak Beton Atap Landai Talang', 'Membrane Torching Bitumen 1 x 10 m'],
   'flashing-u': () => ['Flashing U Zincalume 0,35 mm 120 cm Penutup Tepi Atap Genteng Aspal Bitumen', 'Flashing U Zincalume 120 cm Atap Bitumen'],
   'flashing-z': () => ['Flashing Z Zincalume 0,35 mm 120 cm Wall Flashing Atap ke Dinding Genteng Aspal', 'Flashing Z Zincalume 120 cm Wall Flashing'],
-  paku: () => ['Paku Bitumen Kepala Lebar Roofing Nail untuk Genteng Aspal Shingle Isi [ISI] pcs', 'Paku Bitumen Roofing Nail Isi [ISI] pcs'],
-  skrup: () => ['Skrup Multiplek GRC 1 Inci untuk Papan Alas Atap Bitumen Isi [ISI] pcs', 'Skrup Papan Alas Atap Isi [ISI] pcs'],
+  paku: () => ['Paku Bitumen Kepala Lebar Roofing Nail untuk Genteng Aspal Shingle per pcs', 'Paku Bitumen Roofing Nail per pcs'],
+  skrup: () => ['Skrup Multiplek GRC 1 Inci untuk Papan Alas Atap Genteng Aspal Bitumen per pcs', 'Skrup Papan Alas Atap Bitumen per pcs'],
   'aluminium-foil': () => ['Aluminium Foil 1 x 30 m Insulasi Peredam Panas Atap Single Double', 'Aluminium Foil 1 x 30 m Insulasi Panas Atap'],
 };
 const KEYWORD_AKSESORIS: Record<string, string[]> = {
@@ -208,9 +208,10 @@ const KEYWORD_AKSESORIS: Record<string, string[]> = {
 };
 
 function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
-  const perPak = a.slug === 'paku' || a.slug === 'skrup';
+  // Paku & skrup dijual per pcs, bukan per pak (Bang Gilang & Bang Yusuf lewat Rama, 6 Des; Ops DECISIONS 286).
+  const perPcs = a.slug === 'paku' || a.slug === 'skrup';
   const cek: string[] = [];
-  if (perPak) cek.push('Tentukan isi per pak (mis. 100 pcs) lalu ganti [ISI] di judul. Dijual per pcs, harga tayang tidak wajar karena biaya per pesanan.');
+  if (perPcs) cek.push('Dijual per pcs: biaya per pesanan marketplace lebih besar dari harga satu pcs, jadi isi minimal pembelian di form marketplace supaya satu pesanan tidak rugi.');
   if (!a.harga) cek.push('Harga belum ada di Atapura Ops — isi daftar harga dulu.');
   cek.push('Berat & dimensi paket belum tercatat — timbang dan ukur satu kemasan.');
   const [utama, cadangan] = JUDUL_AKSESORIS[a.slug](a.spek);
@@ -221,7 +222,7 @@ function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
     '',
     'SPESIFIKASI',
     ...a.spek.map((k) => `• ${k.label}: ${k.nilai}`),
-    perPak ? '• Isi per pak: [ISI] pcs' : null,
+    perPcs ? '• Dijual per pcs, bisa pesan sesuai jumlah yang dibutuhkan.' : null,
     '',
     'DIPAKAI UNTUK',
     'Bagian dari sistem atap genteng aspal (bitumen): papan alas, lapis kedap, paku, dan flashing yang dipasang bersama genteng. Genteng aspal dan aksesoris lain tersedia di toko kami.',
@@ -234,7 +235,7 @@ function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
     id: `aksesoris-${a.slug}`,
     kelompok: 'aksesoris',
     nama: a.nama,
-    satuan: perPak ? 'pak' : (a.harga?.satuan ?? 'pcs'),
+    satuan: a.harga?.satuan ?? 'pcs',
     judul: pasJudul(utama, cadangan),
     judulPendek: cadangan.slice(0, 70),
     deskripsi,
