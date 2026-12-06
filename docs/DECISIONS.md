@@ -1350,3 +1350,15 @@ Masukan Bang Gilang lewat Rama ("tiap model masalahnya beda harga", lengkapi yan
   Master kini punya kode/SKU.
 - Jasa pasang punya 3 slide: cover foto tukang (magnific/tukang-1x1), alur pemasangan (`ALUR_JASA`, sama dengan deskripsi),
   syarat khusus jasa.
+
+## 130 · 6 Desember 2026 · Harga "Genteng saja" per seri diambil dari Ops; harga Tegola & Legend ikut koreksi Bang Yusuf
+
+- Bang Yusuf mengoreksi harga di Ops (6 Des): Tegola Premium Rectangular 465,5 rb, Traditional 494 rb, Mosaik 455 rb,
+  Gothik 440 rb, Top Shingles 395/425 rb, Eco Roof 349,5/366,5/388,5 rb, Master 550 rb; Victory Legend 300 rb (dulu 270 rb).
+- Baris "Genteng saja" di `produk.ts` dulu teks manual dan basi. Sekarang `gentengSaja()` membaca `seriGenteng` (ops.json),
+  jadi koreksi di Ops cukup diikuti `npm run tarik-ops` + deploy.
+- Terpasang Tegola mengikuti rumusnya sendiri (hitungEstimasi spek standar Premium Rectangular, dibulatkan 10 rb):
+  772–822 rb → **770–820 rb/m²** (dulu 700–750). Victory terpasang 500–550 rb tetap (angka sheet vendor, bukan rumus).
+- Lima artikel harga ikut diperbarui ke daftar harga 6 Desember 2026 (merek lain tidak berubah): perbandingan merek,
+  atap bitumen adalah, harga per m², ukuran & harga per lembar, atap gazebo. Tabel perbandingan kini memuat Victory
+  Legend dan harga Tegola Master.

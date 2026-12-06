@@ -1,10 +1,10 @@
 ---
 judul: 'Harga atap bitumen per m² 2026: genteng saja vs terpasang'
 ringkasan: 'Genteng aspal Rp145–155 ribu/m², terpasang Rp380–450 ribu/m² untuk Maxxi, Javabitumen, CTI; Victory dan Tegola lebih tinggi. Isi angkanya di Jabodetabek.'
-jawaban: 'Di Jabodetabek, genteng aspal Maxxi, Javabitumen, dan CTI berkisar Rp145–155 ribu per m². Terpasang lengkap dengan alas multiplek, lapis kedap air, flashing, dan jasa pasang, kisarannya Rp380–450 ribu per m². Victory terpasang Rp500–550 ribu dan Tegola Rp700–750 ribu per m². Rangka baru dihitung terpisah.'
+jawaban: 'Di Jabodetabek, genteng aspal Maxxi, Javabitumen, dan CTI berkisar Rp145–155 ribu per m². Terpasang lengkap dengan alas multiplek, lapis kedap air, flashing, dan jasa pasang, kisarannya Rp380–450 ribu per m². Victory terpasang Rp500–550 ribu dan Tegola Rp770–820 ribu per m². Rangka baru dihitung terpisah.'
 kategori: 'Biaya'
 terbit: 2026-11-03
-diperbarui: 2026-11-22
+diperbarui: 2026-12-06
 sampul: '../../../assets/gambar/magnific/rumah-cluster.jpg'
 sampulAlt: 'Ilustrasi deretan rumah cluster beratap genteng aspal'
 faq:
@@ -17,7 +17,7 @@ faq:
   - q: 'Bagaimana dengan lokasi di luar Jabodetabek?'
     a: 'Harga dihitung langsung bersama admin karena ada akomodasi tukang dan pengiriman material.'
 sumber:
-  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 20 November 2026'
+  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 6 Desember 2026'
 ---
 
 Anda sudah tanya harga genteng aspal (sebutan lain [atap bitumen](/panduan/atap-bitumen-adalah), [sirap aspal, atau shingle](/panduan/atap-bitumen-genteng-aspal-sirap-shingle)) ke toko, lalu kaget saat penawaran pasangnya hampir tiga kali lipat. Selisih itu wajar, asalkan Anda tahu isinya.
@@ -32,11 +32,11 @@ Kalau Anda membandingkan dengan harga per lembar atau per pack di toko, konversi
 | Maxxi | Rp145 rb/m² | Rp380–430 rb/m² |
 | Javabitumen | Rp145 rb/m² | Rp380–430 rb/m² |
 | Victory | Rp200–220 rb/m² | Rp500–550 rb/m² |
-| Tegola | Rp420 rb/m² | Rp700–750 rb/m² |
+| Tegola | Rp440–494 rb/m² | Rp770–820 rb/m² |
 
-*Spek standar: alas multiplek 12 mm, underlayer self-adhesive, flashing, paku dan skrup, jasa pasang. Di atas rangka yang sudah ada. Victory: Rp200 ribu seri Standar, Rp220 ribu seri Two Tone. Tegola: harga seri Premium; seri lain berbeda, tanyakan lewat WhatsApp.
+*Spek standar: alas multiplek 12 mm, underlayer self-adhesive, flashing, paku dan skrup, jasa pasang. Di atas rangka yang sudah ada. Victory: Rp200 ribu seri Standar, Rp220 ribu seri Two Tone. Tegola: harga seri Premium (terpasang mengacu ke Premium Rectangular); seri lain berbeda, tanyakan lewat WhatsApp.
 
-Contoh: atap rumah 100 m² dengan CTI berarti sekitar **Rp40–45 juta** terpasang. Dengan Maxxi atau Javabitumen, sekitar **Rp38–43 juta**. Victory sekitar **Rp50–55 juta**, Tegola sekitar **Rp70–75 juta**.
+Contoh: atap rumah 100 m² dengan CTI berarti sekitar **Rp40–45 juta** terpasang. Dengan Maxxi atau Javabitumen, sekitar **Rp38–43 juta**. Victory sekitar **Rp50–55 juta**, Tegola sekitar **Rp77–82 juta**.
 
 ## Apa saja yang ada di harga terpasang?
 

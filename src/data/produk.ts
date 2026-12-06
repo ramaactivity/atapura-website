@@ -3,7 +3,7 @@
 // dipakai setelah dicocokkan dan tidak pernah disebut sebagai sumber publik. Tanpa klaim TKDN/produk lokal.
 // Harga hanya dari harga.ts (Bang Yusuf); merek tanpa harga tampil "Tanya admin".
 import type { ImageMetadata } from 'astro';
-import { harga, rentangRangka, type Merek } from './harga';
+import { harga, rentangRangka, seriGenteng, type Merek } from './harga';
 import { TAMPIL_PLAFON, waLink } from './bisnis';
 import cti1 from '../../assets/gambar/magnific/penerapan-cti-ct3-gazebo-3x2.jpg';
 import maxxi1 from '../../assets/gambar/magnific/penerapan-maxxi-promaxxi-rumah-3x2.jpg';
@@ -90,6 +90,14 @@ export interface Produk {
 
 /** "Rp150–230 ribu per m²" dari rentang rupiah. */
 const rbPerM2 = ([a, b]: readonly [number, number]) => `Rp${a / 1000}–${b / 1000} ribu per m²`;
+
+/** "Genteng saja" langsung dari harga Ops per seri (Bang Yusuf koreksi di Ops → situs ikut saat tarik-ops). */
+const rb = (n: number) => (n / 1000).toLocaleString('id-ID');
+const gentengSaja = (m: Merek, ...seri: string[]) => {
+  const h = seri.map((s) => seriGenteng[m]![s]!.genteng);
+  const [a, b] = [Math.min(...h), Math.max(...h)];
+  return `Rp${a === b ? rb(a) : `${rb(a)}–${rb(b)}`} ribu per m²`;
+};
 
 const hargaTerpasang = (m: Merek) => {
   const [a, b] = harga.merek[m].terpasang;
@@ -250,7 +258,7 @@ const semuaProduk: Produk[] = [
       { label: 'Terpasang, Jabodetabek', nilai: hargaTerpasang('Tegola') },
     ],
     // Eco Roof & Top Shingles (Rama 19 Nov 2026, DECISIONS 052): spek dicocokkan dengan katalog distributor; harga
-    // SEMENTARA = ±10% di bawah brosur Dokter Atap 2025 (pola yang sama dengan Premium), dikoreksi Bang Yusuf.
+    // "Genteng saja" diambil dari Ops (dikoreksi Bang Yusuf 6 Des 2026).
     seri: [
       {
         nama: 'Eco Roof',
@@ -263,8 +271,8 @@ const semuaProduk: Produk[] = [
           { label: 'Isi per bundel', nilai: '2,32 m² (Hexagonal 2,30 m²)' },
           { label: 'Garansi pabrik', nilai: '20 tahun' },
           { label: 'Kemiringan atap', nilai: 'Mulai 19° (34%) dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp315–350 ribu per m²' },
-          { label: 'Per motif', nilai: 'Rectangular ±Rp315 rb · Traditional ±Rp330 rb · Hexagonal ±Rp350 rb' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Eco Roof Rectangular', 'Eco Roof Traditional', 'Eco Roof Hexagonal') },
+          { label: 'Per motif', nilai: (['Rectangular', 'Traditional', 'Hexagonal'] as const).map((x) => `${x} Rp${rb(seriGenteng.Tegola![`Eco Roof ${x}`]!.genteng)} rb`).join(' · ') },
         ],
         // Ukuran & isi per motif dari spek seri di atas (katalog distributor) dan Ops; berat TDS hanya untuk Rectangular.
         motif: [
@@ -284,7 +292,7 @@ const semuaProduk: Produk[] = [
           { label: 'Isi per bundel', nilai: '3,5 m²' },
           { label: 'Garansi pabrik', nilai: '30 tahun' },
           { label: 'Kemiringan atap', nilai: 'Mulai 19° (34%) dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp360 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Top Shingles Rectangular', 'Top Shingles Traditional') },
         ],
         // Traditional: manual pasang Tegola (distributor Ceko) memberi satu data untuk seri Top Shingle (100 × 34 cm, 9,4 kg/m²,
         // 3,5 m²/bal) dan potongan Traditional sama dengan Premium Traditional → spek seri berlaku untuk kedua motif.
@@ -302,7 +310,7 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±10,7 kg/m²' },
           { label: 'Isi per bundel', nilai: '21 lembar (3,05 m²)' },
           { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Premium Rectangular') },
         ],
       },
       {
@@ -314,7 +322,7 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±10,7 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,05 m²' },
           { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Premium Traditional') },
         ],
       },
       {
@@ -326,7 +334,7 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±9,0 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,45 m²' },
           { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Premium Mosaik') },
         ],
       },
       {
@@ -338,7 +346,7 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±9,0 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,45 m²' },
           { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Premium Gothik') },
         ],
       },
       {
@@ -351,7 +359,7 @@ const semuaProduk: Produk[] = [
           { label: 'Isi per bundel', nilai: '2 m²' },
           { label: 'Paku per lembar', nilai: '4 (6 untuk kemiringan 60–85°)' },
           { label: 'Kemiringan atap', nilai: 'Mulai 19° dengan paku biasa' },
-          { label: 'Genteng saja', nilai: '±Rp550 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Tegola', 'Master') },
         ],
       },
     ],
@@ -442,7 +450,7 @@ const semuaProduk: Produk[] = [
         ringkas: 'Model 3-tab dengan satu warna rata. Tampilan rapi dan bersih untuk rumah tinggal.',
         spek: [
           { label: 'Isi per bundel', nilai: '21 lembar (3 m²)' },
-          { label: 'Genteng saja', nilai: 'Rp200 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Victory', 'Standar') },
         ],
       },
       {
@@ -451,7 +459,7 @@ const semuaProduk: Produk[] = [
         ringkas: 'Model 3-tab dengan perpaduan dua nada warna di tiap lidah, sehingga atap tampak lebih berdimensi.',
         spek: [
           { label: 'Isi per bundel', nilai: '21 lembar (3 m²)' },
-          { label: 'Genteng saja', nilai: 'Rp220 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Victory', 'Two Tone') },
         ],
       },
       {
@@ -466,7 +474,7 @@ const semuaProduk: Produk[] = [
           { label: 'Isi per bundel', nilai: '16 lembar (2,3 m²)' },
           { label: 'Ukuran per lembar', nilai: '975 × 325 mm' },
           { label: 'Potongan', nilai: 'Laminated, dua lapis' },
-          { label: 'Genteng saja', nilai: 'Rp270 ribu per m²' },
+          { label: 'Genteng saja', nilai: gentengSaja('Victory', 'Legend') },
         ],
       },
     ],

@@ -1,10 +1,10 @@
 ---
 judul: 'Atap bitumen adalah: pengertian, jenis, harga, cara pasang'
 ringkasan: 'Atap bitumen adalah penutup atap berbahan aspal yang diperkuat serat dan dilapisi butiran batu. Jenis, harga per m² 2026, kelebihan, kekurangan, cara pasang.'
-jawaban: 'Atap bitumen adalah penutup atap berbahan aspal (bitumen) yang diperkuat serat dan dilapisi butiran batu atau mineral. Untuk rumah, bentuk yang paling umum adalah genteng aspal (shingle): lembaran tipis berinti serat kaca, 8,7–12,3 kg per m², yang dipaku bersusun di atas papan alas. Di Jabodetabek, harga terpasang Atapura untuk Maxxi, Javabitumen, dan CTI Rp380–450 ribu per m² (20 November 2026), belum termasuk rangka baru.'
+jawaban: 'Atap bitumen adalah penutup atap berbahan aspal (bitumen) yang diperkuat serat dan dilapisi butiran batu atau mineral. Untuk rumah, bentuk yang paling umum adalah genteng aspal (shingle): lembaran tipis berinti serat kaca, 8,7–12,3 kg per m², yang dipaku bersusun di atas papan alas. Di Jabodetabek, harga terpasang Atapura untuk Maxxi, Javabitumen, dan CTI Rp380–450 ribu per m² (6 Desember 2026), belum termasuk rangka baru.'
 kategori: 'Dasar'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-06
 sampul: '../../../assets/gambar/magnific/artikel-atap-bitumen-adalah-3x2.jpg'
 sampulAlt: 'Ilustrasi foto udara perumahan di Jakarta saat senja: satu rumah dua lantai beratap genteng aspal abu arang di antara atap genteng tanah liat oranye'
 faq:
@@ -13,7 +13,7 @@ faq:
   - q: 'Apakah genteng bitumen sama dengan genteng aspal?'
     a: 'Ya. Genteng bitumen, genteng aspal, atap aspal, sirap aspal, dan asphalt shingle adalah sebutan untuk produk yang sama: lembaran beraspal berbutir batu yang dipasang bersusun. Istilah "atap bitumen" lebih luas karena juga mencakup lembaran gelombang dan membran.'
   - q: 'Berapa harga atap bitumen per m²?'
-    a: 'Di Jabodetabek, harga Atapura untuk genteng aspal Maxxi, Javabitumen, dan CTI Rp145–155 ribu per m² untuk gentengnya saja. Terpasang lengkap dengan papan alas, lapis kedap air, flashing, dan jasa pasang Rp380–450 ribu per m², Victory Rp500–550 ribu, dan Tegola Rp700–750 ribu (harga 20 November 2026). Rangka baru dihitung terpisah.'
+    a: 'Di Jabodetabek, harga Atapura untuk genteng aspal Maxxi, Javabitumen, dan CTI Rp145–155 ribu per m² untuk gentengnya saja. Terpasang lengkap dengan papan alas, lapis kedap air, flashing, dan jasa pasang Rp380–450 ribu per m², Victory Rp500–550 ribu, dan Tegola Rp770–820 ribu (harga 6 Desember 2026). Rangka baru dihitung terpisah.'
   - q: 'Apa kekurangan atap bitumen?'
     a: 'Butuh papan alas dan lapis kedap air sebagai biaya tambahan, hanya bisa dipasang mulai kemiringan 10–15° tergantung merek, hasilnya sangat bergantung pada ketelitian pemasang, dan permukaannya menyerap panas, makin gelap makin banyak.'
   - q: 'Atap bitumen apakah panas?'
@@ -38,7 +38,7 @@ sumber:
   - nama: 'Port of Seattle, SEA-SIPP Technical Report Appendix C (2025), memuat ulang tabel umur InterNACHI dan NAHB (genteng aspal 20–30 tahun, iklim panas memangkas umurnya)'
     url: 'https://www.portseattle.org/sites/default/files/2025-02/SEA-SIPP%20Technical%20Report%20Appendix%20C%20Life%20Expectancy%20of%20Building%20Materials.pdf'
   - nama: 'Spesifikasi distributor genteng keramik: 39–46 kg/m² (dicek 25 November 2026)'
-  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 20 November 2026'
+  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 6 Desember 2026'
 ---
 
 Atap bitumen adalah penutup atap berbahan aspal (bitumen) yang diperkuat serat dan dilapisi butiran batu berwarna. Di rumah-rumah Indonesia, yang dimaksud biasanya genteng aspal: lembaran tipis yang dipasang bersusun seperti sisik di atas papan alas. Di bawah ini: bahan dan jenisnya, harga per m² 2026, kelebihan dan kekurangannya, cara pasangnya, dan kapan atap bitumen tidak cocok.
@@ -69,15 +69,15 @@ Genteng aspal sendiri dibedakan menurut potongannya: 3-tab yang rata, laminasi d
 
 ## Harga atap bitumen 2026
 
-Harga atap bitumen terpasang dari Atapura di Jabodetabek berkisar Rp380–750 ribu per m² tergantung merek, dan Rp145–420 ribu per m² untuk gentengnya saja.
+Harga atap bitumen terpasang dari Atapura di Jabodetabek berkisar Rp380–820 ribu per m² tergantung merek, dan Rp145–494 ribu per m² untuk gentengnya saja.
 
 | Merek | Genteng saja per m² | Terpasang per m² |
 |---|---|---|
 | Maxxi, Javabitumen, CTI | Rp145–155 ribu | Rp380–450 ribu |
 | Victory | Rp200–220 ribu | Rp500–550 ribu |
-| Tegola (seri Premium) | Rp420 ribu | Rp700–750 ribu |
+| Tegola (seri Premium) | Rp440–494 ribu | Rp770–820 ribu |
 
-Harga berlaku sejak 20 November 2026. Harga terpasang sudah termasuk papan alas, lapis kedap air, flashing (pelat penutup tepi papan dan pertemuan atap dengan dinding), dan jasa pasang, tetapi belum termasuk rangka baru. Contoh: atap 100 m² dengan Maxxi atau Javabitumen sekitar Rp38–43 juta terpasang, dengan CTI sekitar Rp40–45 juta. Rinciannya di [harga atap bitumen per m²](/panduan/harga-atap-bitumen-per-m2), per ukuran rumah di [biaya atap rumah per ukuran](/panduan/biaya-atap-rumah-per-ukuran), dan untuk luas atap Anda pakai [kalkulator atap bitumen](/hitung).
+Harga berlaku sejak 6 Desember 2026. Harga terpasang sudah termasuk papan alas, lapis kedap air, flashing (pelat penutup tepi papan dan pertemuan atap dengan dinding), dan jasa pasang, tetapi belum termasuk rangka baru. Contoh: atap 100 m² dengan Maxxi atau Javabitumen sekitar Rp38–43 juta terpasang, dengan CTI sekitar Rp40–45 juta. Rinciannya di [harga atap bitumen per m²](/panduan/harga-atap-bitumen-per-m2), per ukuran rumah di [biaya atap rumah per ukuran](/panduan/biaya-atap-rumah-per-ukuran), dan untuk luas atap Anda pakai [kalkulator atap bitumen](/hitung).
 
 Survey di Jabodetabek tanpa biaya, dan pemasangan Atapura bergaransi tertulis 5 tahun.
 

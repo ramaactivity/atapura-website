@@ -37,7 +37,7 @@
     "GT-TEGOLA": {
       "nama": "Tegola Premium Rectangular",
       "satuan": "m²",
-      "harga": 420000,
+      "harga": 465500,
       "hargaMaks": null,
       "isiKemasan": 3.05,
       "cakupan": 1
@@ -69,7 +69,7 @@
     "GT-VICTORY-LEGEND": {
       "nama": "Victory Legend",
       "satuan": "m²",
-      "harga": 270000,
+      "harga": 300000,
       "hargaMaks": null,
       "isiKemasan": 2.3,
       "cakupan": 1
@@ -85,7 +85,7 @@
     "GT-TEGOLA-PREM-TRAD": {
       "nama": "Tegola Premium Traditional",
       "satuan": "m²",
-      "harga": 420000,
+      "harga": 494000,
       "hargaMaks": null,
       "isiKemasan": 3.05,
       "cakupan": 1
@@ -93,7 +93,7 @@
     "GT-TEGOLA-PREM-MOSAIK": {
       "nama": "Tegola Premium Mosaik",
       "satuan": "m²",
-      "harga": 420000,
+      "harga": 455000,
       "hargaMaks": null,
       "isiKemasan": 3.45,
       "cakupan": 1
@@ -101,7 +101,7 @@
     "GT-TEGOLA-PREM-GOTHIK": {
       "nama": "Tegola Premium Gothik",
       "satuan": "m²",
-      "harga": 420000,
+      "harga": 440000,
       "hargaMaks": null,
       "isiKemasan": 3.45,
       "cakupan": 1
@@ -109,7 +109,7 @@
     "GT-TEGOLA-TOP": {
       "nama": "Tegola Top Shingles Rectangular",
       "satuan": "m²",
-      "harga": 360000,
+      "harga": 395000,
       "hargaMaks": null,
       "isiKemasan": 3.5,
       "cakupan": 1
@@ -117,7 +117,7 @@
     "GT-TEGOLA-TOP-TRAD": {
       "nama": "Tegola Top Shingles Traditional",
       "satuan": "m²",
-      "harga": 360000,
+      "harga": 425000,
       "hargaMaks": null,
       "isiKemasan": 3.5,
       "cakupan": 1
@@ -125,7 +125,7 @@
     "GT-TEGOLA-ECO-RECT": {
       "nama": "Tegola Eco Roof Rectangular",
       "satuan": "m²",
-      "harga": 315000,
+      "harga": 349500,
       "hargaMaks": null,
       "isiKemasan": 2.32,
       "cakupan": 1
@@ -133,7 +133,7 @@
     "GT-TEGOLA-ECO-TRAD": {
       "nama": "Tegola Eco Roof Traditional",
       "satuan": "m²",
-      "harga": 330000,
+      "harga": 366500,
       "hargaMaks": null,
       "isiKemasan": 2.32,
       "cakupan": 1
@@ -141,7 +141,7 @@
     "GT-TEGOLA-ECO-HEX": {
       "nama": "Tegola Eco Roof Hexagonal",
       "satuan": "m²",
-      "harga": 350000,
+      "harga": 388500,
       "hargaMaks": null,
       "isiKemasan": 2.3,
       "cakupan": 1

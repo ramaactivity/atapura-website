@@ -4,7 +4,7 @@ ringkasan: 'Data pabrik Maxxi, CTI, Tegola, Victory, dan Javabitumen berdampinga
 jawaban: 'Tidak ada satu merek atap bitumen terbaik untuk semua rumah. Pilihannya tergantung anggaran, tampilan, kemiringan atap, dan garansi yang Anda cari. Maxxi dan Javabitumen paling hemat, CTI punya tiga bentuk potongan dan bisa dipasang mulai 10°, Victory menawarkan 3-tab dua nada, dan Tegola memberi garansi pabrik terpanjang, hingga 40 tahun bertahap.'
 kategori: 'Perbandingan'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-06
 sampul: '../../../assets/gambar/magnific/artikel-perbandingan-merek-3x2.jpg'
 sampulAlt: 'Ilustrasi tekstur empat seri genteng aspal: CTI CT6, Maxxi Promaxxi, Tegola Premium Mosaik, dan Victory Two Tone'
 faq:
@@ -31,7 +31,7 @@ sumber:
     url: 'https://tegolacanadese.com/'
   - nama: 'Tegola Canadese, halaman garansi'
     url: 'https://tegolacanadese.com/en/garanzia/'
-  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 20 November 2026'
+  - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 6 Desember 2026'
 ---
 <!-- cek-izinkan: terbaik -->
 
@@ -104,7 +104,7 @@ Garansi pabrik menanggung cacat produk dan diklaim ke pabrik masing-masing merek
 
 ## Harga per m² di Jabodetabek
 
-Harga Atapura per 20 November 2026, Jabodetabek:
+Harga Atapura per 6 Desember 2026, Jabodetabek:
 
 | Merek atau seri | Genteng saja | Terpasang* |
 |---|---|---|
@@ -113,10 +113,11 @@ Harga Atapura per 20 November 2026, Jabodetabek:
 | CTI (CT3, CT5, CT6) | Rp155 rb/m² | Rp400–450 rb/m² |
 | Victory Standar | Rp200 rb/m² | Rp500–550 rb/m² |
 | Victory Two Tone | Rp220 rb/m² | Dihitung per seri |
-| Tegola Eco Roof | Rp315–350 rb/m² | Dihitung per seri |
-| Tegola Top Shingles | Rp360 rb/m² | Dihitung per seri |
-| Tegola Premium | Rp420 rb/m² | Rp700–750 rb/m² |
-| Tegola Master | Tanya admin | Tanya admin |
+| Victory Legend | Rp300 rb/m² | Dihitung per seri |
+| Tegola Eco Roof | Rp349,5–388,5 rb/m² | Dihitung per seri |
+| Tegola Top Shingles | Rp395–425 rb/m² | Dihitung per seri |
+| Tegola Premium | Rp440–494 rb/m² | Rp770–820 rb/m² |
+| Tegola Master | Rp550 rb/m² | Dihitung per seri |
 
 *Spek standar: alas multiplek 12 mm, underlayer, flashing, paku dan skrup, jasa pasang, dan ongkos kirim material di Jabodetabek, di atas rangka yang sudah ada. Angka terpasang Tegola mengacu ke Premium Rectangular. Isi komponen harga ini dijelaskan di [harga atap bitumen per m²](/panduan/harga-atap-bitumen-per-m2).
 

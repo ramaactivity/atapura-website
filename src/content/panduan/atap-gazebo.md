@@ -4,7 +4,7 @@ ringkasan: 'Bahan atap gazebo dari genteng aspal, tanah liat, sirap kayu, sampai
 jawaban: 'Atap gazebo yang bagus mengikuti bentuk dan kekuatan rangkanya. Untuk gazebo limas atau segi delapan berangka ramping, genteng aspal di atas papan multiplek paling mudah dibentuk dan beratnya hanya 8,7–12,3 kg per m². Genteng tanah liat dan beton lebih panjang umurnya tetapi butuh rangka kuat, dan genteng keramik butuh sudut minimal 25–30°. Atap gazebo 3 × 3 m dengan teritis 50 cm dan sudut 30° luasnya sekitar 18,5 m².'
 kategori: 'Dasar'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-06
 sampul: '../../../assets/gambar/magnific/artikel-gazebo-3x2.jpg'
 sampulAlt: 'Ilustrasi kolong atap gazebo limas dilihat dari bawah: empat jurai kayu bertemu di tiang puncak, kasau sejajar, papan multiplek dicat putih gading, lampu rotan, dan tepi tipis genteng aspal di pinggir atap'
 faq:
@@ -13,7 +13,7 @@ faq:
   - q: 'Atap apa yang paling tahan lama untuk gazebo?'
     a: 'Menurut tabel umur bangunan Amerika Serikat, genteng tanah liat, keramik, dan beton: lebih dari 50 tahun menurut NAHB dan 100 tahun lebih menurut InterNACHI, walau tabel Fannie Mae memberi 40 tahun. Genteng aspal tercatat 20–30 tahun dan bergaransi pabrik 25–30 tahun untuk Maxxi dan CTI. Untuk gazebo, kekuatan rangka ikut menentukan pilihan.'
   - q: 'Atap gazebo yang bagus merek apa?'
-    a: 'Untuk genteng aspal, harga terpasang di Jabodetabek: Maxxi, Javabitumen, dan CTI Rp380–450 ribu per m², Victory Rp500–550 ribu, Tegola Rp700–750 ribu (harga 20 November 2026, untuk atap rumah). Bedanya ada di garansi pabrik, bentuk potongan, dan warna. Perbandingannya ada di artikel perbandingan merek atap bitumen.'
+    a: 'Untuk genteng aspal, harga terpasang di Jabodetabek: Maxxi, Javabitumen, dan CTI Rp380–450 ribu per m², Victory Rp500–550 ribu, Tegola Rp770–820 ribu (harga 6 Desember 2026, untuk atap rumah). Bedanya ada di garansi pabrik, bentuk potongan, dan warna. Perbandingannya ada di artikel perbandingan merek atap bitumen.'
   - q: 'Berapa luas atap gazebo 3 × 3 meter?'
     a: 'Sekitar 18,5 m² kalau teritisnya 50 cm di tiap sisi dan sudut atapnya 30°. Hitungannya: denah ditambah teritis menjadi 4 × 4 m = 16 m², lalu dibagi cos 30° (0,866). Pada sudut 45° luasnya menjadi sekitar 22,6 m².'
   - q: 'Apakah rangka gazebo boleh baja ringan?'

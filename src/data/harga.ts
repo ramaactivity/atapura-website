@@ -28,7 +28,7 @@ const genteng = (kode: string) => {
 //   estimasi kasar terpasang per m²: CTI 400–450 rb, Maxxi & Javabitumen 380–430 rb (spek standar).
 //   rangka baja ringan: sejak 18 Nov 2026 per merek (Bang Yusuf via Rama), lihat `rangka` di bawah.
 // Victory (sheet Vendor, 20 Nov 2026; sebelumnya Rama 5 Nov: 220/260 rb): genteng Standar 200 rb, Two Tone 220 rb,
-//   Legend 270 rb per m² (Legend baru di Ops); terpasang 500–550 rb per m²
+//   Legend 270 rb per m² (Legend baru di Ops; 6 Des dikoreksi Bang Yusuf jadi 300 rb); terpasang 500–550 rb per m²
 //   (spek pendukung sama dengan merek lain). Kalkulator publik memakai harga Standar; kalkulator internal per seri (seriGenteng).
 // Material pendukung = harga satuan toko dokteratap.co.id. Jasa dikalibrasi supaya spek standar
 // (multiplek, underlayer, flashing U) jatuh di rentang terpasang Bang Yusuf — dijaga harga.test.ts.
@@ -48,7 +48,8 @@ export const harga = {
     Victory: { kelas: 'Atas', ...genteng('GT-VICTORY'), terpasang: [500_000, 550_000], garansiPabrik: 'Menunggu dokumen resmi' },
     // SEMENTARA (riset pasar 18 Nov, docs/riset/harga-tegola.md; dikoreksi Bang Yusuf Kamis 19 Nov): genteng = median 5 toko
     // Premium Rectangular (3,05 m²/bundel TDS); terpasang dari rumus hitungEstimasi spek standar, dibulatkan 10 rb.
-    Tegola: { kelas: 'Premium', ...genteng('GT-TEGOLA'), terpasang: [700_000, 750_000], garansiPabrik: 'Terbatas terdaftar hingga 40 tahun, bertahap' },
+    // 6 Des 2026: Bang Yusuf koreksi genteng 420 → 465,5 rb di Ops → rumus 772–822 rb → 770–820 rb (dulu 700–750).
+    Tegola: { kelas: 'Premium', ...genteng('GT-TEGOLA'), terpasang: [770_000, 820_000], garansiPabrik: 'Terbatas terdaftar hingga 40 tahun, bertahap' },
   },
   alas: {
     'Multiplek 12 mm': { harga: v('AL-MULTIPLEK-12').harga, m2: v('AL-MULTIPLEK-12').cakupan, satuan: 'lembar' },
