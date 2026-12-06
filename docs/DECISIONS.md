@@ -1331,3 +1331,22 @@ Top Shingles) memuat beberapa motif yang di Ops punya harga & SKU sendiri, jadi 
 - Foto Top Shingles Traditional dibuat di Magnific dari referensi brosur warna (motif sisik), dicek diperbesar.
 - Listing lama `tegola-eco-roof` & `tegola-top-shingles` hilang dari kit; setelan kirim/tayang di Ops disalin ke id baru
   (Ops DECISIONS 288). Listing Eco Roof yang sudah tayang di marketplace perlu diganti dengan tiga listing baru.
+
+## 129 · 6 Desember 2026 · Varian aksesoris berharga beda, Victory Legend, Tegola Master, dan slide jasa pasang
+Masukan Bang Gilang lewat Rama ("tiap model masalahnya beda harga", lengkapi yang kurang). Rama: "masukin jadi varian",
+"anggap aja acc langsung keluarin skunya, untuk harga nanti Bang Yusuf koreksi manual".
+- `VARIAN_AKSESORIS` di listing.ts: multiplek (9 / 12 mm), underlayer (self adhesive / non woven), membrane (polos / berpasir),
+  aluminium foil (Single (satu sisi) / Double (dua sisi)). Tiap pilihan membawa kode varian Ops → kit.json `varianKode` → meja
+  unggah Ops menampilkan harga & SKU per pilihan (Ops DECISIONS 294). Listing underlayer & multiplek berganti judul, nama, dan
+  spek sendiri (spek halaman aksesoris publik tidak berubah). Slide aksesoris membaca `l.atribut`, bukan `a.spek`.
+- Gambar per pilihan (slide variasi, `FOTO_VARIAN` di aset.ts): foto aksesoris yang sudah ada; membrane berpasir & foil single/double
+  diedit di Magnific dari foto yang ada (dicek diperbesar); non woven = foto Bang Yusuf dengan orang di latar dihapus.
+  "Single" di foil = satu sisi (bukan "shingle"); nama pilihan diberi keterangan supaya tidak tertukar.
+- Victory Legend (seri ke-3): foto seri laminated dibuat di Magnific dari foto Victory Standar + Promaxxi, 5 contoh warna dengan
+  tools/warna/warnai.py. Isi 2,3 m²/bundel = Ops; ukuran 975 × 325 mm, laminated, 16 lembar dan 5 warna dari halaman penjual
+  pihak ketiga (dicatat di komentar produk.ts, tidak disebut publik, DECISIONS 038–039). Garansi tidak ditulis (penjual menulis
+  25 dan 30 tahun). Harga 270 rb dari Ops.
+- Tegola Master & Victory Legend masuk `seriGenteng` + `KODE_WAJIB` (harga Master diaktifkan di Ops 6 Des), jadi listing
+  Master kini punya kode/SKU.
+- Jasa pasang punya 3 slide: cover foto tukang (magnific/tukang-1x1), alur pemasangan (`ALUR_JASA`, sama dengan deskripsi),
+  syarat khusus jasa.

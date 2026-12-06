@@ -110,12 +110,13 @@ export type Merek = keyof typeof harga.merek;
 
 // Seri yang harga atau isi bundelnya beda dari varian merek (varian per seri di Ops, DECISIONS Ops 134–135). Dipakai kalkulator
 // internal supaya jumlah bundel benar (CT6 & Promaxxi 2,32 m², Tegola Mosaik/Gothik 3,45 m²). Merek tanpa entri = satu varian.
-// Tegola Master belum ada: harganya masih draf di Ops (tidak ikut katalog publik).
+// Tegola Master & Victory Legend: harga diaktifkan di Ops 6 Des (Rama: acc, Bang Yusuf koreksi manual).
 export const seriGenteng: Partial<Record<Merek, Record<string, ReturnType<typeof genteng>>>> = {
   CTI: { CT3: genteng('GT-CTI'), CT5: genteng('GT-CTI'), CT6: genteng('GT-CTI-CT6') },
   Maxxi: { Maxxiroof: genteng('GT-MAXXI'), Promaxxi: genteng('GT-MAXXI-PROMAXXI') },
   Tegola: {
     'Premium Rectangular': genteng('GT-TEGOLA'),
+    Master: genteng('GT-TEGOLA-MASTER'),
     'Premium Traditional': genteng('GT-TEGOLA-PREM-TRAD'),
     'Premium Mosaik': genteng('GT-TEGOLA-PREM-MOSAIK'),
     'Premium Gothik': genteng('GT-TEGOLA-PREM-GOTHIK'),
@@ -125,7 +126,7 @@ export const seriGenteng: Partial<Record<Merek, Record<string, ReturnType<typeof
     'Eco Roof Traditional': genteng('GT-TEGOLA-ECO-TRAD'),
     'Eco Roof Hexagonal': genteng('GT-TEGOLA-ECO-HEX'),
   },
-  Victory: { Standar: genteng('GT-VICTORY'), 'Two Tone': genteng('GT-VICTORY-2T') },
+  Victory: { Standar: genteng('GT-VICTORY'), 'Two Tone': genteng('GT-VICTORY-2T'), Legend: genteng('GT-VICTORY-LEGEND') },
 };
 export type Alas = keyof typeof harga.alas;
 export type LapisKedap = keyof typeof harga.lapisKedap;

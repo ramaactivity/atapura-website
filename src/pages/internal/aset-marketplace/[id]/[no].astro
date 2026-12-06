@@ -10,7 +10,9 @@ import Logo from '../../../../components/Logo.astro';
 import { aksesorisListing, coverListing, halamanWarna, penerapanListing, produkListing, type Slide, semuaSlide, semuaVarian, type WarnaVarian } from '../../../../data/aset';
 import type { Listing } from '../../../../data/listing';
 import { harga } from '../../../../data/harga';
-import { NOTE_CHAT } from '../../../../data/listing';
+import { ALUR_JASA, NOTE_CHAT, VARIAN_AKSESORIS } from '../../../../data/listing';
+import { bisnis } from '../../../../data/bisnis';
+import fotoTukang from '../../../../../assets/gambar/magnific/artikel-tukang-pasang-3x2.jpg';
 import { fotoWarna, sampulProduk, seriJual, warnaSeri } from '../../../../data/produk';
 
 export function getStaticPaths() {
@@ -25,6 +27,8 @@ const { l, s, w } = Astro.props as { l: Listing; s: Slide | { kunci: 'varian'; n
 const p = produkListing(l);
 const a = aksesorisListing(l);
 const genteng = l.ref.jenis === 'seri';
+const jasa = l.ref.jenis === 'jasa';
+const garansiPasang = bisnis.garansiPemasanganTahun;
 const seri = p ? (seriJual(p).find((x) => x.nama === (l.ref as { seri: string | null }).seri) ?? { nama: p.nama, ringkas: p.ringkas, spek: [], foto: undefined }) : null;
 const nilai = (label: string) => l.atribut.find((x) => x.label === label)?.nilai;
 const spekSeri = (label: string) => seri?.spek.find((x) => x.label === label)?.nilai;
@@ -35,8 +39,11 @@ const ringkas = (t: string) => {
   const satu = t.split(/(?<=\.)\s/)[0].replace(/\.$/, '');
   return (satu.length > 70 ? satu.split(',')[0] : satu) + '.';
 };
-const deskripsi = genteng ? ringkas(seri!.ringkas) : ringkas(a!.fungsi);
-const kategori = genteng ? 'Genteng aspal' : 'Aksesoris atap bitumen';
+// Listing aksesoris berpilihan (VARIAN_AKSESORIS) punya fungsi & spek sendiri; atribut listing = spek yang tayang.
+const fungsi = a ? (VARIAN_AKSESORIS[a.slug]?.fungsi ?? a.fungsi) : '';
+const spekAks = l.atribut.filter((x) => x.label !== 'Kondisi');
+const deskripsi = genteng ? ringkas(seri!.ringkas) : fungsi ? ringkas(fungsi) : '';
+const kategori = genteng ? 'Genteng aspal' : jasa ? 'Jasa pemasangan' : 'Aksesoris atap bitumen';
 const ukuranJudul = l.nama.length <= 16 ? 64 : l.nama.length <= 22 ? 56 : 48;
 
 // Angka genteng.
@@ -51,9 +58,9 @@ const garansi = nilai('Garansi')?.replace(' (pabrik)', '').replace(/\s*dari pabr
 
 // Strip pil cover: angka penting (muat ±32 karakter) + satuan jual. Aksesoris tanpa harga di Ops jatuh ke satuan "pcs" di
 // kit listing; di gambar diambil dari spesifikasi ("1 × 30 m per roll" → roll) supaya tidak menulis satuan yang salah.
-const satuanSpek = a?.spek.map((x) => x.nilai.match(/per (roll|batang|lembar|pak)\b/)?.[1]).find(Boolean);
+const satuanSpek = spekAks.map((x) => x.nilai.match(/per (roll|batang|lembar|pak)\b/)?.[1]).find(Boolean);
 const satuanJual = genteng ? 'm²' : a?.harga ? l.satuan : (satuanSpek ?? l.satuan);
-const kandidatPil = genteng ? [isiBundel ? `${isiBundel}/bundel` : null, garansi ? `Garansi pabrik ${garansi.replace(' tahun', ' th')}` : null] : (a?.spek.map((x) => x.nilai) ?? []);
+const kandidatPil = jasa ? ['Survey & ukur', garansiPasang ? `Garansi pasang ${garansiPasang} th` : null] : genteng ? [isiBundel ? `${isiBundel}/bundel` : null, garansi ? `Garansi pabrik ${garansi.replace(' tahun', ' th')}` : null] : spekAks.map((x) => x.nilai);
 const pil: string[] = [];
 for (const v of kandidatPil) if (v && v.length <= 24 && [...pil, v].join('').length <= 32 && pil.length < 3) pil.push(v);
 
@@ -87,7 +94,7 @@ const barisSpek = genteng
       { label: 'Berat', nilai: spekSeri('Berat') },
       ...(ukurLembar ? [] : [{ label: 'Ukuran per lembar', nilai: spekSeri('Ukuran per lembar') }]),
     ].filter((x): x is { label: string; nilai: string } => Boolean(x.nilai)).slice(0, 4)
-  : (a?.spek ?? []).slice(0, 4);
+  : spekAks.slice(0, 4);
 
 const warna = s.kunci === 'warna' ? halamanWarna(l)[(s as Slide).bagian ?? 0] : null;
 const tinggiUbin = warna?.baris === 3 ? 100 : 164;
@@ -101,10 +108,13 @@ const syarat = [
     ? m2
       ? `Harga per m². Dikirim per bundel isi ${isiBundel}, pesanan dibulatkan ke kelipatan ${isiBundel}.`
       : 'Harga per m². Dikirim per bundel.'
-    : `Harga per ${satuanJual}.`,
+    : jasa
+      ? 'Harga per m² jasa pasang. Biaya total ditentukan setelah survey dan ukur di lokasi.'
+      : `Harga per ${satuanJual}.`,
   genteng && l.varian ? 'Warna di layar bisa sedikit berbeda dari aslinya.' : null,
   garansi ? `Garansi pabrik ${garansi}, mengikuti syarat dokumen garansi pabrik.` : null,
-  'Papan alas, underlayer, paku bitumen, dan flashing tersedia terpisah di toko kami.',
+  jasa ? 'Genteng, papan alas, dan lapis kedap dihitung terpisah di penawaran tertulis.' : 'Papan alas, underlayer, paku bitumen, dan flashing tersedia terpisah di toko kami.',
+  jasa && garansiPasang ? `Pemasangan bergaransi tertulis ${garansiPasang} tahun.` : null,
 ].filter((x): x is string => Boolean(x));
 ---
 
@@ -130,17 +140,19 @@ const syarat = [
           <>
             <p class="sl-kat">{l.nama}</p>
             <h1 class="sl-judul" style={`--judul: ${w.nama.length <= 16 ? 64 : 56}px`}>{w.nama}</h1>
-            <div class="sl-varian">
+            <div class:list={['sl-varian', { 'sl-varian-produk': w.produk }]}>
               {w.foto ? <Image src={w.foto} alt="" widths={[1000]} sizes="888px" loading="eager" decoding="sync" /> : <span style={w.hex ? `background:${w.hex}` : undefined} />}
             </div>
-            <p class="sl-varian-kode">{w.kode ? `Kode warna ${w.kode}` : 'Pilih warna ini di varian'}</p>
-            <p class="sl-catatan">Warna di layar bisa sedikit berbeda dari aslinya.</p>
+            <p class="sl-varian-kode">{w.kode ? `Kode warna ${w.kode}` : w.produk ? `Pilih “${w.nama}” di varian` : 'Pilih warna ini di varian'}</p>
+            {w.produk ? null : <p class="sl-catatan">Warna di layar bisa sedikit berbeda dari aslinya.</p>}
           </>
         ) : s.kunci === 'cover' ? (
           <>
             <p class="sl-kat">{kategori}</p>
             <h1 class="sl-judul" style={`--judul: ${ukuranJudul}px`}>{l.nama}</h1>
-            {fotoCoverGenteng ? (
+            {jasa ? (
+              <div class="sl-tekstur sl-foto-jasa"><Image src={fotoTukang} alt="" widths={[1000]} sizes="888px" loading="eager" decoding="sync" /></div>
+            ) : fotoCoverGenteng ? (
               <div class="sl-foto-cover"><Image src={fotoCoverGenteng} alt="" widths={[1000]} sizes="1000px" loading="eager" decoding="sync" /></div>
             ) : genteng && teksturGenteng ? (
               <div class="sl-tekstur"><Image src={teksturGenteng} alt="" widths={[1000]} sizes="888px" loading="eager" decoding="sync" /></div>
@@ -224,7 +236,7 @@ const syarat = [
             ) : a?.foto ? (
               <>
                 <div class="sl-pakai-satu"><Image src={a.foto.src} alt="" widths={[1600]} sizes="888px" loading="eager" decoding="sync" /></div>
-                <p class="sl-pakai-teks">{a.fungsi}</p>
+                <p class="sl-pakai-teks">{fungsi}</p>
               </>
             ) : null}
           </>
@@ -243,6 +255,17 @@ const syarat = [
               <p><span>{contohBundel} bundel</span><b>{fmt(pesanM2)} m²</b></p>
             </div>
             <p class="sl-catatan">Atap limasan butuh potongan lebih banyak.</p>
+          </>
+        ) : s.kunci === 'alur' ? (
+          <>
+            <p class="sl-kat">{l.nama}</p>
+            <h1 class="sl-judul">Alur pemasangan</h1>
+            <ol class="sl-syarat">
+              {ALUR_JASA.map((x, i) => (
+                <li><span>{i + 1}</span><p>{x}</p></li>
+              ))}
+            </ol>
+            <p class="sl-tutup">Chat admin untuk jadwal survey.</p>
           </>
         ) : s.kunci === 'syarat' ? (
           <>
@@ -283,6 +306,8 @@ const syarat = [
   /* Cover */
   .sl-foto-cover { flex: 1; min-height: 0; margin: 8px -56px 24px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .sl-foto-cover img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  /* Rama 6 Des: foto jasa melebar selebar kartu, bukan kotak; tukang di tengah potongan. */
+  .sl-foto-jasa img { object-position: 50% 62%; }
   .sl-wujud img { transform: scale(1.1); mix-blend-mode: multiply; filter: brightness(1.05) contrast(1.03); }
   .sl-tekstur { flex: 1; min-height: 0; margin: 40px 0 32px; border-radius: 20px; overflow: hidden; }
   .sl-tekstur img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -321,6 +346,7 @@ const syarat = [
   /* Gambar variasi warna: satu ubin besar (motif wajib besar, memori Rama). */
   .sl-varian { margin-top: 40px !important; flex: 1; min-height: 0; }
   .sl-varian img, .sl-varian span { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 20px; background: var(--color-garis); }
+  .sl-varian-produk img { object-fit: contain; background: #fff; }
   .sl-varian-kode { margin-top: 24px !important; font-size: 34px; line-height: 1.2; text-align: center; color: var(--color-lumut); }
   .sl-ubin { list-style: none; padding: 0; margin-top: 40px !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
   .sl-ubin li { min-width: 0; display: flex; flex-direction: column; gap: 12px; }

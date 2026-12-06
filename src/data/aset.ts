@@ -9,7 +9,7 @@ import { fotoWarna, produk, warnaSeri } from './produk';
 
 export type Slide = {
   no: number;
-  kunci: 'cover' | 'spek' | 'warna' | 'penerapan' | 'hitung' | 'syarat';
+  kunci: 'cover' | 'spek' | 'warna' | 'penerapan' | 'hitung' | 'syarat' | 'alur';
   nama: string;
   /** Slide warna: indeks halaman di `halamanWarna(l)`. */
   bagian?: number;
@@ -96,7 +96,13 @@ export function halamanWarna(l: Listing, sisaSlot = MAKS_SLIDE): HalamanWarna[] 
 }
 
 export function slideListing(l: Listing): Slide[] {
-  if (l.ref.jenis === 'jasa') return [];
+  // Jasa pasang (Bang Gilang 6 Des: listing jasa belum punya gambar): cover foto tukang, alur pemasangan, syarat.
+  if (l.ref.jenis === 'jasa')
+    return [
+      { kunci: 'cover', nama: 'cover', no: 1 },
+      { kunci: 'alur', nama: 'alur-pemasangan', no: 2 },
+      { kunci: 'syarat', nama: 'syarat-ketentuan', no: 3 },
+    ];
   const a = aksesorisListing(l);
   const genteng = l.ref.jenis === 'seri';
   const adaPenerapan = genteng ? penerapanListing(l).length > 0 : Boolean(a?.foto);
@@ -123,9 +129,37 @@ export const berkasSlide = (l: Listing, s: Slide) => `/unduh/marketplace/${l.id}
  * pembeli memilih warna. Satu slide 1080² per warna (ubin besar + nama + kode), urutan & teks pilihan sama dengan varian
  * listing (`Nama (KODE)`), nomor di depan nama berkas supaya warna bernama sama di motif lain tidak bertabrakan.
  */
-export type WarnaVarian = { no: number; pilihan: string; nama: string; kode?: string; hex?: string; foto?: ImageMetadata; berkas: string };
+export type WarnaVarian = { no: number; pilihan: string; nama: string; kode?: string; hex?: string; foto?: ImageMetadata; berkas: string; /** Foto barang (aksesoris), bukan contoh warna. */ produk?: boolean };
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/**
+ * Foto per pilihan variasi aksesoris (Bang Gilang 6 Des: gambar variasi membrane & foil belum ada). Kunci "slug/pilihan" →
+ * berkas di assets/gambar/produk. Foto varian baru: membrane berpasir & foil single/double digenerate di Magnific dari foto
+ * aksesoris yang sudah ada; underlayer non woven = foto dari Bang Yusuf (orang di latar dihapus).
+ */
+const FOTO_VARIAN: Record<string, string> = {
+  'multiplek/9 mm': 'aksesoris-multiplek-1x1',
+  'multiplek/12 mm': 'aksesoris-multiplek-1x1',
+  'underlayer/Self adhesive': 'aksesoris-underlayer-1x1',
+  'underlayer/Non woven': 'varian-underlayer-non-woven',
+  'membrane/Polos': 'aksesoris-membrane-1x1',
+  'membrane/Berpasir (sanded)': 'varian-membrane-sanded',
+  'aluminium-foil/Single (satu sisi)': 'varian-foil-single',
+  'aluminium-foil/Double (dua sisi)': 'varian-foil-double',
+};
+const fotoProduk = import.meta.glob<{ default: ImageMetadata }>('../../assets/gambar/produk/{aksesoris,varian}-*.jpg', { eager: true });
+
 export function warnaVarian(l: Listing): WarnaVarian[] {
+  if (l.ref.jenis === 'aksesoris' && l.varian) {
+    const slugAks = l.ref.slug;
+    return l.varian.pilihan.map((pilihan, i) => ({
+      no: i + 1,
+      pilihan,
+      nama: pilihan,
+      foto: fotoProduk[`../../assets/gambar/produk/${FOTO_VARIAN[`${slugAks}/${pilihan}`]}.jpg`]?.default,
+      produk: true,
+      berkas: `/unduh/marketplace/${l.id}/warna/${String(i + 1).padStart(2, '0')}-${slug(pilihan)}.jpg`,
+    }));
+  }
   const p = produkListing(l);
   if (!p || l.ref.jenis !== 'seri') return [];
   return pilihanWarna(p, p.seri.length ? l.ref.seri : null).map((x, i) => ({

@@ -1,6 +1,6 @@
 {
-  "versi": "JABODETABEK-20261120",
-  "berlakuSejak": "2026-11-20",
+  "versi": "JABODETABEK-20261206",
+  "berlakuSejak": "2026-12-06",
   "varian": {
     "GT-JAVABITUMEN": {
       "nama": "Javabitumen",
@@ -64,6 +64,22 @@
       "harga": 220000,
       "hargaMaks": null,
       "isiKemasan": 3,
+      "cakupan": 1
+    },
+    "GT-VICTORY-LEGEND": {
+      "nama": "Victory Legend",
+      "satuan": "m²",
+      "harga": 270000,
+      "hargaMaks": null,
+      "isiKemasan": 2.3,
+      "cakupan": 1
+    },
+    "GT-TEGOLA-MASTER": {
+      "nama": "Tegola Master",
+      "satuan": "m²",
+      "harga": 550000,
+      "hargaMaks": null,
+      "isiKemasan": 2,
       "cakupan": 1
     },
     "GT-TEGOLA-PREM-TRAD": {

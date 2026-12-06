@@ -423,15 +423,15 @@ const semuaProduk: Produk[] = [
     lini: 'atap',
     nama: 'Victory',
     harga: 'Victory',
-    judul: 'Atap bitumen Victory: Standar dan Two Tone',
-    ringkas: 'Genteng aspal 3-tab Victory dalam dua seri: Standar satu warna dan Two Tone dua nada. Garansi pabrik menunggu dokumen resmi.',
+    judul: 'Atap bitumen Victory: Standar, Two Tone, dan Legend',
+    ringkas: 'Genteng aspal Victory dalam tiga seri: Standar satu warna dan Two Tone dua nada (3-tab), serta Legend dua lapis (laminated). Garansi pabrik menunggu dokumen resmi.',
     tentang: [
-      'Victory adalah genteng aspal model 3-tab. Satu bundel berisi 21 lembar untuk 3 m² atap.',
-      'Seri Standar berwarna rata, seri Two Tone memadukan dua nada warna di tiap lidah sehingga atap tampak berbayang. Spesifikasi teknis dan syarat garansi pabrik kami tulis setelah dokumen resmi dari pemasok masuk.',
+      'Seri Standar dan Two Tone adalah genteng aspal model 3-tab. Satu bundel berisi 21 lembar untuk 3 m² atap.',
+      'Seri Standar berwarna rata, seri Two Tone memadukan dua nada warna di tiap lidah sehingga atap tampak berbayang. Seri Legend dibuat dua lapis (laminated) sehingga lebih tebal dan bertekstur; satu bundel 16 lembar untuk 2,3 m². Spesifikasi teknis dan syarat garansi pabrik kami tulis setelah dokumen resmi dari pemasok masuk.',
     ],
     fakta: [
-      { label: 'Jenis', nilai: '3-tab, seri Standar dan Two Tone' },
-      { label: 'Isi per bundel', nilai: '21 lembar (3 m²)' },
+      { label: 'Jenis', nilai: '3-tab (Standar, Two Tone) dan laminated (Legend)' },
+      { label: 'Isi per bundel', nilai: '21 lembar (3 m²), Legend 16 lembar (2,3 m²)' },
       { label: 'Terpasang, Jabodetabek', nilai: hargaTerpasang('Victory') },
       { label: 'Garansi pabrik', nilai: 'Menunggu dokumen resmi' },
     ],
@@ -454,10 +454,26 @@ const semuaProduk: Produk[] = [
           { label: 'Genteng saja', nilai: 'Rp220 ribu per m²' },
         ],
       },
+      {
+        // Bang Gilang 6 Des: Legend belum ada bahan listing. Isi bundel 2,3 m² = Ops (GT-VICTORY-LEGEND). Ukuran 975 × 325 mm
+        // (= ukuran Standar di dua penjual lain), laminated, 16 lembar: jualgentengbitumen.com (Citra Roofindo). 5 warna cocok di
+        // dua penjual (Citra Roofindo, guenteng.com). Pihak ketiga → tidak disebut di sumber publik (DECISIONS 038–039).
+        // Garansi tidak ditulis: penjual yang sama menulis 25 dan 30 tahun.
+        nama: 'Legend',
+        foto: seriFoto('victory-legend'),
+        ringkas: 'Model dua lapis (laminated) dengan lidah persegi tak beraturan dan bayangan di antaranya, sehingga atap tampak tebal dan bertekstur.',
+        spek: [
+          { label: 'Isi per bundel', nilai: '16 lembar (2,3 m²)' },
+          { label: 'Ukuran per lembar', nilai: '975 × 325 mm' },
+          { label: 'Potongan', nilai: 'Laminated, dua lapis' },
+          { label: 'Genteng saja', nilai: 'Rp270 ribu per m²' },
+        ],
+      },
     ],
     warna: [
       { tekstur: 'victory-standar', judul: 'Standar', daftar: [{ nama: 'Cedar', hex: '#A8622E' }, { nama: 'Black', hex: '#2A2A2C' }, { nama: 'Dark Brown', hex: '#3A2E2A' }, { nama: 'Green', hex: '#2E5A3A' }, { nama: 'Grey', hex: '#555A60' }, { nama: 'Red', hex: '#B0332A' }] },
       { tekstur: 'victory-two-tone', judul: 'Two Tone', catatan: 'Ketersediaan warna kami pastikan ke pemasok saat survey.', daftar: [{ nama: 'Garnet Red', hex: '#8E2A24' }, { nama: 'Sapphire Blue', hex: '#2F7E9A' }, { nama: 'Shadow Black', hex: '#2E3034' }, { nama: 'Sienna Brown', hex: '#8A5530' }, { nama: 'Hickory Brown', hex: '#4E3A30' }, { nama: 'Antique Grey', hex: '#4E5E5A' }] },
+      { tekstur: 'victory-legend', judul: 'Legend', catatan: 'Ketersediaan warna kami pastikan ke pemasok saat survey.', daftar: [{ nama: 'Shadow Black', hex: '#2E3034' }, { nama: 'Antique Grey', hex: '#4E5E5A' }, { nama: 'Hickory Brown', hex: '#4E3A30' }, { nama: 'Garnet Red', hex: '#8E2A24' }, { nama: 'Natural Green', hex: '#3E5A3A' }] },
     ],
     aksesori: [],
     penerapan: [

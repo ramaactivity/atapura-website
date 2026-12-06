@@ -34,6 +34,8 @@ export type Listing = {
   judulPendek: string;
   deskripsi: string;
   varian: { judul: string; pilihan: string[] } | null;
+  /** Aksesoris yang harganya beda per pilihan: pilihan → kode varian Ops (SKU & harga per pilihan di meja unggah Ops). */
+  varianKode?: Record<string, string>;
   atribut: { label: string; nilai: string }[];
   kirim: { berat: string | null; dimensi: string | null };
   keyword: string[];
@@ -187,9 +189,9 @@ function listingGenteng(p: Produk, s: Produk['seri'][number]): Listing {
 
 // ── Aksesoris: judul disusun per barang (spesifikasi utama di depan) ───────────────────────────────────────────
 const JUDUL_AKSESORIS: Record<string, (s: { label: string; nilai: string }[]) => string[]> = {
-  multiplek: () => ['Multiplek 12 mm 122 x 244 cm Papan Alas Atap Genteng Aspal Bitumen', 'Multiplek 12 mm 122 x 244 cm Alas Atap Bitumen'],
+  multiplek: () => ['Multiplek 9 mm 12 mm 122 x 244 cm Papan Alas Atap Genteng Aspal Bitumen', 'Multiplek 9 mm 12 mm 122 x 244 cm Alas Atap Bitumen'],
   grc: () => ['GRC Board 9 mm 120 x 240 cm Papan Semen Alas Atap Genteng Aspal Bitumen', 'GRC Board 9 mm Alas Atap Bitumen'],
-  underlayer: () => ['Underlayer Self Adhesive 1 x 10 m Lapisan Kedap Bawah Genteng Aspal Bitumen', 'Underlayer Self Adhesive 1 x 10 m Atap Bitumen'],
+  underlayer: () => ['Underlayer Atap 1 x 10 m Self Adhesive dan Non Woven Lapisan Bawah Genteng Aspal Bitumen', 'Underlayer Self Adhesive dan Non Woven 1 x 10 m'],
   membrane: () => ['Membrane Torching Bitumen 1 x 10 m Waterproofing Dak Beton Atap Landai Talang', 'Membrane Torching Bitumen 1 x 10 m'],
   'flashing-u': () => ['Flashing U Zincalume 0,35 mm 120 cm Penutup Tepi Atap Genteng Aspal Bitumen', 'Flashing U Zincalume 120 cm Atap Bitumen'],
   'flashing-z': () => ['Flashing Z Zincalume 0,35 mm 120 cm Wall Flashing Atap ke Dinding Genteng Aspal', 'Flashing Z Zincalume 120 cm Wall Flashing'],
@@ -198,9 +200,9 @@ const JUDUL_AKSESORIS: Record<string, (s: { label: string; nilai: string }[]) =>
   'aluminium-foil': () => ['Aluminium Foil 1 x 30 m Insulasi Peredam Panas Atap Single Double', 'Aluminium Foil 1 x 30 m Insulasi Panas Atap'],
 };
 const KEYWORD_AKSESORIS: Record<string, string[]> = {
-  multiplek: ['multiplek 12 mm', 'triplek atap', 'alas genteng aspal', 'papan alas atap bitumen'],
+  multiplek: ['multiplek 12 mm', 'multiplek 9 mm', 'triplek atap', 'alas genteng aspal', 'papan alas atap bitumen'],
   grc: ['grc board 9 mm', 'papan semen', 'alas atap bitumen', 'grc atap'],
-  underlayer: ['underlayer atap', 'underlayment bitumen', 'lapisan bawah genteng aspal', 'waterproofing atap'],
+  underlayer: ['underlayer atap', 'underlayer non woven', 'underlayment bitumen', 'lapisan bawah genteng aspal', 'waterproofing atap'],
   membrane: ['membrane torching', 'waterproofing dak', 'membran bakar', 'anti bocor dak beton'],
   'flashing-u': ['flashing u', 'list atap', 'penutup tepi atap', 'flashing genteng aspal'],
   'flashing-z': ['flashing z', 'wall flashing', 'talang dinding', 'flashing genteng aspal'],
@@ -209,21 +211,55 @@ const KEYWORD_AKSESORIS: Record<string, string[]> = {
   'aluminium-foil': ['aluminium foil atap', 'peredam panas atap', 'insulasi atap', 'alumunium foil'],
 };
 
+/**
+ * Aksesoris dengan pilihan yang harganya beda (Bang Gilang lewat Rama, 6 Des: "tiap model masalahnya beda harga"): tiap pilihan
+ * membawa kode varian Ops sendiri → kit.json `varianKode` → SKU & harga per pilihan di meja unggah Ops. `spek`/`fungsi`/`nama`
+ * menggantikan isi halaman aksesoris (yang hanya menyebut satu jenis) untuk listing & slide marketplace.
+ */
+export const VARIAN_AKSESORIS: Record<string, { judul: string; pilihan: [string, string][]; nama?: string; fungsi?: string; spek?: { label: string; nilai: string }[] }> = {
+  multiplek: {
+    judul: 'Tebal',
+    pilihan: [['9 mm', 'AL-MULTIPLEK-9'], ['12 mm', 'AL-MULTIPLEK-12']],
+    spek: [
+      { label: 'Ukuran', nilai: '122 × 244 cm per lembar' },
+      { label: 'Tebal', nilai: '9 mm atau 12 mm' },
+      { label: 'Bahan', nilai: 'Kayu lapis meranti campur' },
+    ],
+  },
+  underlayer: {
+    judul: 'Jenis',
+    pilihan: [['Self adhesive', 'LK-UNDERLAYER'], ['Non woven', 'LK-UNDERLAYER-NW']],
+    nama: 'Underlayer',
+    fungsi: 'Lapis kedap air di atas papan alas, di bawah genteng aspal, supaya air yang lolos dari sela genteng tidak sampai ke papan.',
+    spek: [
+      { label: 'Ukuran', nilai: '1 × 10 m per roll' },
+      { label: 'Self adhesive', nilai: 'Fiberglass + bitumen, berperekat' },
+      { label: 'Non woven', nilai: 'Permukaan kain non woven' },
+    ],
+  },
+  membrane: { judul: 'Permukaan', pilihan: [['Polos', 'LK-MEMBRANE'], ['Berpasir (sanded)', 'LK-MEMBRANE-SANDED']] },
+  'aluminium-foil': { judul: 'Jenis', pilihan: [['Single (satu sisi)', 'FOIL-SINGLE'], ['Double (dua sisi)', 'FOIL-DOUBLE']] },
+};
+
 function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
+  const va = VARIAN_AKSESORIS[a.slug];
+  const spek = va?.spek ?? a.spek;
+  const pilihan = va?.pilihan.map(([nama]) => nama) ?? [];
   // Paku & skrup dijual per pcs, bukan per pak (Bang Gilang & Bang Yusuf lewat Rama, 6 Des; Ops DECISIONS 286).
   const perPcs = a.slug === 'paku' || a.slug === 'skrup';
   const cek: string[] = [];
   if (perPcs) cek.push('Dijual per pcs: biaya per pesanan marketplace lebih besar dari harga satu pcs, jadi isi minimal pembelian di form marketplace supaya satu pesanan tidak rugi.');
-  if (!a.harga) cek.push('Harga belum ada di Atapura Ops — isi daftar harga dulu.');
+  if (!a.harga && !va) cek.push('Harga belum ada di Atapura Ops — isi daftar harga dulu.');
   cek.push('Berat & dimensi paket belum tercatat — timbang dan ukur satu kemasan.');
   const [utama, cadangan] = JUDUL_AKSESORIS[a.slug](a.spek);
   const deskripsi = rapikan([
-    `${a.nama}. ${a.fungsi}`,
+    `${va?.nama ?? a.nama}. ${va?.fungsi ?? a.fungsi}`,
     '',
     NOTE_CHAT,
     '',
     'SPESIFIKASI',
-    ...a.spek.map((k) => `• ${k.label}: ${k.nilai}`),
+    ...spek.map((k) => `• ${k.label}: ${k.nilai}`),
+    va ? `• Pilihan ${va.judul.toLowerCase()}: ${pilihan.join(', ')}. Pilih di varian, harga mengikuti pilihan.` : null,
     perPcs ? '• Dijual per pcs, bisa pesan sesuai jumlah yang dibutuhkan.' : null,
     '',
     'DIPAKAI UNTUK',
@@ -236,14 +272,15 @@ function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
   return {
     id: `aksesoris-${a.slug}`,
     kelompok: 'aksesoris',
-    nama: a.nama,
-    satuan: a.harga?.satuan ?? 'pcs',
+    nama: va?.nama ?? a.nama,
+    satuan: a.harga?.satuan ?? spek.map((x) => x.nilai.match(/per (roll|batang|lembar|pak)\b/)?.[1]).find(Boolean) ?? 'pcs',
     judul: pasJudul(utama, cadangan),
     judulPendek: cadangan.slice(0, 70),
     deskripsi,
-    varian: a.slug === 'aluminium-foil' ? { judul: 'Jenis', pilihan: ['Single', 'Double'] } : a.slug === 'membrane' ? { judul: 'Permukaan', pilihan: ['Polos', 'Berpasir (sanded)'] } : null,
-    atribut: [...a.spek.filter((k) => k.label !== 'Kebutuhan'), { label: 'Kondisi', nilai: 'Baru' }],
-    kirim: { berat: null, dimensi: nilai(a.spek, 'Ukuran', 'Panjang') ?? null },
+    varian: va ? { judul: va.judul, pilihan } : null,
+    varianKode: va ? Object.fromEntries(va.pilihan) : undefined,
+    atribut: [...spek.filter((k) => k.label !== 'Kebutuhan'), { label: 'Kondisi', nilai: 'Baru' }],
+    kirim: { berat: null, dimensi: nilai(spek, 'Ukuran', 'Panjang') ?? null },
     keyword: KEYWORD_AKSESORIS[a.slug] ?? [],
     cek,
     ref: { jenis: 'aksesoris', slug: a.slug },
@@ -251,6 +288,14 @@ function listingAksesoris(a: (typeof aksesoris)[number]): Listing {
 }
 
 // ── Jasa pasang (opsional): listing layanan per m² ───────────────────────────────────────────────────────────────
+/** Alur jasa pasang: dipakai deskripsi listing DAN slide "Alur pemasangan" (aset marketplace). */
+export const ALUR_JASA = [
+  'Survey dan ukur atap di lokasi.',
+  'Penawaran tertulis: pilihan merek genteng, papan alas, lapis kedap, dan biaya pasang.',
+  'Pemasangan dan foto per tahap.',
+  `Serah terima${garansiPasang ? ` dengan garansi pemasangan tertulis ${garansiPasang} tahun` : ''}.`,
+];
+
 function listingJasa(): Listing {
   const [a, b] = [harga.merek.Maxxi.terpasang[0], harga.merek.Tegola.terpasang[1]];
   return {
@@ -266,10 +311,7 @@ function listingJasa(): Listing {
       NOTE_CHAT,
       '',
       'ALUR',
-      '1. Survey dan ukur atap di lokasi.',
-      '2. Penawaran tertulis: pilihan merek genteng, papan alas, lapis kedap, dan biaya pasang.',
-      '3. Pemasangan dan foto per tahap.',
-      `4. Serah terima${garansiPasang ? ` dengan garansi pemasangan tertulis ${garansiPasang} tahun` : ''}.`,
+      ...ALUR_JASA.map((x, i) => `${i + 1}. ${x}`),
       '',
       'HARGA',
       `Harga di listing ini per m² jasa pasang. Biaya total tergantung luas, bentuk atap, dan merek yang dipilih; sebagai gambaran, atap terpasang lengkap mulai sekitar Rp${a / 1000} ribu sampai Rp${b / 1000} ribu per m².`,
