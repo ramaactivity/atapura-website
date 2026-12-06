@@ -9,8 +9,10 @@ cetak ulang. Halaman sumbernya `src/pages/internal/pricelist.astro`, bisa diliha
 npm run pricelist
 ```
 
-Hasilnya `docs/pricelist/pricelist-atapura.pdf`, 17 halaman, ±13 MB. File PDF tidak di-commit (lihat `.gitignore`), cukup
-dicetak ulang kapan saja. Perintah ini butuh Google Chrome di Mac.
+Hasilnya `public/unduh/pricelist-atapura.pdf` (±13 MB), yang diunduh lewat tombol **Unduh PDF** di `/internal/pricelist`.
+File ini di-commit supaya ikut tayang (sama dengan product-knowledge, DECISIONS 127): setelah harga/produk berubah,
+jalankan perintah di atas lalu commit PDF-nya. Tombol **Cetak versi terbaru** memakai cetak browser (Simpan sebagai PDF)
+dan selalu sesuai data terkini, jadi tetap aman walau PDF belum dicetak ulang. Perintah ini butuh Google Chrome di Mac.
 
 ## Mengubah isi
 

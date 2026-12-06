@@ -283,6 +283,14 @@ const IK = {
 
 <Base title="Pricelist Atapura" description="Daftar harga atap bitumen, rangka baja ringan, dan aksesoris Atapura." noindex>
 <main class="buku">
+  <!-- Bilah alat (tidak ikut tercetak). PDF di /unduh dicetak ulang dengan npm run pricelist; "Cetak versi terbaru"
+       memakai cetak browser → Simpan sebagai PDF, selalu sesuai harga terkini (DECISIONS 127). -->
+  <nav class="alat" aria-label="Alat pricelist">
+    <a class="alat-balik" href="/internal">Alat internal</a>
+    <span class="alat-tgl">Harga berlaku sejak {tanggal}</span>
+    <a class="pill pill-tunas" href="/unduh/pricelist-atapura.pdf" download>Unduh PDF</a>
+    <button type="button" class="pill pill-garis" data-cetak>Cetak versi terbaru</button>
+  </nav>
 
   <!-- 1. Sampul: satu foto bertakik, judul di langit, pil di takik -->
   <section class="hal s1">
@@ -549,13 +557,22 @@ const IK = {
 </main>
 </Base>
 
+<script>
+  document.querySelector('[data-cetak]')?.addEventListener('click', () => window.print());
+</script>
+
 <style>
   @page { size: A4; margin: 0; }
   :global(html), :global(body) { background: #d8ddd7; }
   :global(body) { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   @media print { :global(html), :global(body) { background: var(--color-pinus); } }
-  .buku { display: grid; gap: 8mm; justify-content: center; padding: 8mm 0; --embun: #f2f4f1; --pinus: #10231e; --lumut: #4c5e55; --garis: #d9ded8; --krem: #eef0ea; }
-  @media print { .buku { display: block; padding: 0; } }
+  .buku { display: grid; gap: 8mm; justify-content: safe center; /* safe: di HP halaman A4 bisa digeser dari tepi kiri */ padding: 8mm 0; --embun: #f2f4f1; --pinus: #10231e; --lumut: #4c5e55; --garis: #d9ded8; --krem: #eef0ea; }
+  @media print { .buku { display: block; padding: 0; } .alat { display: none !important; } }
+  .alat { width: 210mm; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.75rem; font-family: var(--font-sans); }
+  .alat-balik { margin-right: auto; color: var(--pinus); font-weight: 500; }
+  .alat-tgl { color: var(--lumut); font-size: var(--fs-14); }
+  .alat .pill-garis { color: var(--pinus); }
+  @media (max-width: 47.99rem) { .alat { width: calc(100vw - 2rem); margin-inline: 1rem; } }
 
   .hal { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: var(--embun); color: var(--pinus); font-family: var(--font-sans); font-size: 11.5pt; line-height: 1.4; }
   .hal + .hal { break-before: page; }

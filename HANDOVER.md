@@ -49,6 +49,8 @@
   Prioritas 2 = penutup artikel, tanda setelah kirim WA, format nomor & satuan harga, baris merek halaman kota, kelompok
   aksesoris. ✅ Dikerjakan 6 Des (DECISIONS 126). Huruf besar (/Produk) ditangani skrip di 404.astro, bukan vercel.json.
   Aturan satuan: `kisaranRupiah(r, d, true)` = "ribu/juta" untuk kalimat & pesan WA; tanpa `true` hanya untuk tabel/angka besar.
+- /internal/pricelist punya tombol Unduh PDF + Cetak versi terbaru (DECISIONS 127). Setelah harga berubah: `npm run pricelist`,
+  lalu commit `public/unduh/pricelist-atapura.pdf`.
 
 ## Terbaru (5 Desember 2026) — audit SEO & GEO
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;

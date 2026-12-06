@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "pricelist": "astro build && node tools/pricelist/render.mjs",
+    "pricelist": "astro build && node tools/pricelist/render.mjs public/unduh/pricelist-atapura.pdf",
     "preview": "astro preview",
     "astro": "astro",
     "cheatsheet": "astro build && node tools/pricelist/render.mjs public/unduh/product-knowledge-atapura.pdf /internal/product-knowledge",

@@ -1296,3 +1296,17 @@ Rama: "lanjut, kerjain sesuai rekomendasi lu" atas `docs/riset/audit-fitts-mille
 - "Perlu dicek" baru: biaya per pesanan marketplace lebih besar dari harga satu pcs (Ops menghitung rugi per pcs), jadi isi
   minimal pembelian di form marketplace. Keputusan harga tetap di pemilik.
 - Ops DECISIONS 286.
+
+## 127 · 6 Desember 2026 · Tombol Unduh PDF di /internal/pricelist
+
+Rama (tangkapan layar /internal/pricelist): "gak ada tombol download". PDF pricelist selama ini hanya di Mac
+(`docs/pricelist/`, tidak di-commit), jadi tim tidak bisa mengambilnya dari situs.
+- `npm run pricelist` kini menulis ke `public/unduh/pricelist-atapura.pdf` dan PDF-nya di-commit, mengikuti
+  product-knowledge (`public/unduh/product-knowledge-atapura.pdf`). Ongkosnya ±13 MB per versi di riwayat git; diterima
+  karena pricelist jarang dicetak ulang.
+- Bilah di atas halaman (tidak ikut tercetak): Alat internal · Harga berlaku sejak … · Unduh PDF · Cetak versi terbaru
+  (`window.print()`, selalu sesuai data terkini bila PDF belum dicetak ulang).
+- `.buku` memakai `justify-content: safe center`: di HP halaman A4 (lebih lebar dari layar) dulu terpotong di kiri dan
+  tidak bisa digeser.
+- PDF dicetak ulang hari ini, jadi nomor ikut bentuk baru 0896-1138-4767 (DECISIONS 126).
+
