@@ -3,7 +3,7 @@ nama: 'Kota Bekasi'
 cakupan:
   - { nama: 'Kota Bekasi', jenis: 'City' }
 wilayah: 'Jabodetabek'
-urut: 7
+urut: 8
 judul: 'Jasa pasang atap bitumen di Kota Bekasi'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: '±1.950–2.580 mm hujan setahun (2025)'

@@ -1240,3 +1240,19 @@ aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan
 - Tombol di kerangka artikel "Buka Hitung AKAL" → "Hitung biaya (AKAL)": kata umum dulu, nama merek kalkulator menyusul.
   Tautan "Hitung AKAL" di dalam isi artikel dibiarkan (konteks kalimat sudah menjelaskan).
 - Belum: kotak cari artikel (tunggu ±80 artikel).
+
+## 125 · 6 Desember 2026 · Audit Hick's Law dikerjakan: buang pilihan kembar, beri petunjuk, urutan tertebak
+- Rama: "lanjut, kerjain sesuai rekomendasi lu" atas `docs/riset/audit-hick-law-2026-12-06.md`.
+- Menu HP: "Hitung biaya" (tombol hijau di bawah daftar sudah ke /hitung) dan "Pilih merek" (tercakup "Produk & layanan")
+  dihapus. 14 → 12 pilihan termasuk tombol & Tutup; seluruh lembar kini muat di layar 844 px.
+- Kalkulator: tiap chip merek diberi kelas harga (`harga.merek[m].kelas`: Ekonomis/Menengah/Atas/Premium) supaya 5 merek
+  tidak tampak setara bagi orang yang belum kenal merek. Prop `ket` opsional di `Pilihan`; plafon & seri internal tidak berubah.
+- Footer: buang tautan kembar (/hitung 2×, /perusahaan 2×, WhatsApp & email sebagai ikon). "Pasang atap baru"/"Ganti atap lama"
+  dulu sama-sama ke /#layanan; kini kolom Layanan dibaca dari `layanan` di `src/data/produk.ts` (tujuan sama dengan kartu).
+- Area: `urut` mengikuti singkatan JaBoDeTaBek (Jakarta, Kota/Kab. Bogor, Depok, Kota/Kab. Tangerang, Tangsel, Kota/Kab. Bekasi),
+  kawasan Sentul & Rancamaya di akhir. Menyimpang dari usulan audit (kawasan di bawah Bogor): beranda hanya menampilkan 6
+  daerah pertama, dan menaruh kawasan di depan akan menyembunyikan seluruh Tangerang & Bekasi. Bogor tetap urutan kedua.
+- Panduan: kategori Proyek (1) + Usaha (2) → "Proyek & usaha" (chip 8 → 7; id `kategori-proyek-usaha`, slug kategori kini
+  `[^a-z0-9]+` → `-` di indeks & remah). Kelompok "Mulai dari sini" di atas: atap-bitumen-adalah → perbandingan-merek →
+  biaya-atap-rumah-per-ukuran (urut perjalanan keputusan; dua terakhir teratas impresi GSC 20 Nov–5 Des, 26 & 18). Tidak
+  diberi label "terpopuler": datanya baru dua minggu. Ganti manual di `MULAI` (src/pages/panduan/index.astro).

@@ -5,7 +5,7 @@ nama: 'Sentul'
 cakupan:
   - { nama: 'Babakan Madang, Kabupaten Bogor', jenis: 'AdministrativeArea' }
 wilayah: 'Jabodetabek'
-urut: 3.5
+urut: 9.5
 judul: 'Pasang atap bitumen Sentul Bogor: harga, izin estate, dan survey'
 sorot: 'Atap & warnanya ikut pedoman desain cluster'
 sorotJenis: 'aturan'

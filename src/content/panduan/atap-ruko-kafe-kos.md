@@ -2,7 +2,7 @@
 judul: 'Atap ruko, kafe, dan kos: ganti atap tanpa lama berhenti usaha'
 ringkasan: 'Yang perlu dipikirkan pemilik ruko, kafe, dan kos saat mengganti atap: kerja per bagian, suara hujan, pertemuan dinding, dan atap yang dilihat pelanggan.'
 jawaban: 'Untuk tempat usaha, yang paling mahal sering bukan atapnya, tetapi hari tutup. Atap bitumen bisa dipasang per bagian dengan sekitar 30–45 m² per hari, sehingga ruang yang tidak dikerjakan tetap bisa dipakai. Genteng aspal dipasang di atas papan alas sehingga suara hujan teredam, cocok untuk kafe dan kamar kos. Ruko yang menempel ke bangunan sebelah butuh flashing yang rapi di setiap pertemuan dinding.'
-kategori: 'Usaha'
+kategori: 'Proyek & usaha'
 terbit: 2026-11-03
 diperbarui: 2026-11-03
 sampul: '../../../assets/gambar/magnific/segmen-kafe-3x2.jpg'

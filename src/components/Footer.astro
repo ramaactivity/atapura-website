@@ -3,6 +3,7 @@
 // baris identitas, lalu baris legal. Latar gradasi gelap (pilihan Rama).
 import { getCollection } from 'astro:content';
 import { alamatLengkap, bisnis, waLink } from '../data/bisnis';
+import { layanan } from '../data/produk';
 import Logo from './Logo.astro';
 import ikonInstagram from '../assets/ikon/instagram.svg?raw';
 import ikonTiktok from '../assets/ikon/tiktok.svg?raw';
@@ -10,8 +11,6 @@ import ikonThreads from '../assets/ikon/threads.svg?raw';
 import ikonX from '../assets/ikon/x.svg?raw';
 import ikonShopee from '../assets/ikon/shopee.svg?raw';
 import ikonTokopedia from '../assets/ikon/tokopedia.svg?raw';
-import ikonWhatsapp from '../assets/ikon/whatsapp.svg?raw';
-import ikonEmail from '../assets/ikon/email.svg?raw';
 
 interface Props {
   /** Bahasa footer: 'en' untuk halaman /en (ekspat). */
@@ -22,9 +21,9 @@ const en = lang === 'en';
 const waPesan = en ? 'Hi Atapura, I have a question about an asphalt shingle roof.' : 'Halo Atapura, saya mau tanya soal atap bitumen.';
 
 const ikon: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads, x: ikonX, shopee: ikonShopee, tokopedia: ikonTokopedia };
+// Baris ikon = media sosial saja. WhatsApp & email sudah di kolom Kontak (juga kolomEn), tidak diulang sebagai ikon
+// (Hick's Law, DECISIONS 125).
 const sosial = [
-  { nama: 'WhatsApp', url: waLink(waPesan), svg: ikonWhatsapp, luar: true },
-  { nama: 'Email', url: `mailto:${bisnis.email}`, svg: ikonEmail, luar: false },
   ...bisnis.sosial.map((x) => ({ nama: x.nama, url: x.url, svg: ikon[x.id], luar: true })),
 ];
 
@@ -44,17 +43,13 @@ const kolomId: Kolom = [
     judul: 'Layanan',
     tautan: [
       { label: 'Produk & layanan', href: '/produk' },
-      { label: 'Pasang atap baru', href: '/#layanan' },
-      { label: 'Ganti atap lama', href: '/#layanan' },
-      { label: 'Rangka baja ringan', href: '/produk/rangka-baja-ringan' },
-      { label: 'Beli material saja', href: '/produk#judul-atap' },
-      { label: 'Proyek perusahaan', href: '/perusahaan' },
+      // Tujuan sama dengan kartu layanan (satu sumber); "Jasa pasang saja" = tautan WA, sudah ada di kolom Kontak.
+      ...layanan.filter((l) => !l.href.startsWith('http')).map((l) => ({ label: l.nama, href: l.href })),
     ],
   },
   {
     judul: 'Biaya & garansi',
     tautan: [
-      { label: 'Hitung biaya', href: '/hitung' },
       { label: 'Pilih merek', href: '/#merek' },
       { label: 'Termin pembayaran', href: '/garansi#bayar' },
       { label: `Garansi ${bisnis.garansiPemasanganTahun} tahun`, href: '/garansi' },
@@ -119,11 +114,11 @@ const kolom = en ? kolomEn : kolomId;
       ) : (
         <p class="kaki-legal kaki-legal-pt">{bisnis.namaLegal} ({bisnis.statusLegal}).<br />Didirikan oleh {bisnis.pendiri.join(' dan ')}. Melayani seluruh Jabodetabek hingga luar Pulau Jawa.<br />{alamatLengkap}</p>
       )}
-      <ul class="kaki-sosial" aria-label={en ? 'Contact and social media' : 'Kontak dan media sosial'}>
+      <ul class="kaki-sosial" aria-label={en ? 'Social media' : 'Media sosial'}>
         {sosial.filter((x) => x.url).map((x) => (
           <li>
             {/* Akun yang belum ada tidak ditampilkan (audit 23 Nov: ikon "segera hadir" melemahkan kepercayaan). */}
-            <a href={x.url!} aria-label={x.nama} title={x.nama} {...(x.luar ? { target: '_blank', rel: 'noopener' } : {})} data-wa={x.nama === 'WhatsApp' ? 'footer' : undefined} set:html={x.svg} />
+            <a href={x.url!} aria-label={x.nama} title={x.nama} {...(x.luar ? { target: '_blank', rel: 'noopener' } : {})} set:html={x.svg} />
           </li>
         ))}
       </ul>

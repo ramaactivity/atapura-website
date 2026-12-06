@@ -2,7 +2,7 @@
 judul: 'Atap sekolah, masjid, dan gereja: panas, bising hujan, dan keamanan'
 ringkasan: 'Ruang kelas tropis sampai 33,6°C, bising hujan atap logam 74 dB di uji lab, dan kasus rangka sekolah runtuh. Panduan untuk pengurus bangunan bersama.'
 jawaban: 'Untuk bangunan yang dipakai banyak orang, ada tiga hal yang terukur dalam penelitian: panas (ruang kelas berventilasi alami di Makassar mencapai 33,6°C siang hari), bising hujan (atap logam trapesium tunggal 74 dB di uji laboratorium, turun ke 52 dB dengan lapisan peredam), dan keamanan rangka (ada studi kasus atap sekolah dengan rangka baja ringan yang runtuh). Pilihan atap, ventilasi, dan pengawasan pemasangan menentukan ketiganya.'
-kategori: 'Proyek'
+kategori: 'Proyek & usaha'
 terbit: 2026-11-03
 diperbarui: 2026-11-03
 sampul: '../../../assets/gambar/magnific/atap-sekolah-3x2.jpg'

@@ -2,7 +2,7 @@
 judul: 'Atap villa di Puncak dan Bogor: hujan, kabut, dan angin'
 ringkasan: 'Atap villa di Puncak diuji hujan lebat, kabut, lumut di bawah pinus, dan angin di lereng. Data BMKG Citeko dan cara menyiapkan atap bitumennya.'
 jawaban: 'Atap villa di Puncak menghadapi hujan lebat, lembap dari kabut, lumut di sisi yang teduh, dan angin di lereng. Stasiun Meteorologi Citeko di ketinggian 910 m mencatat 3.747 mm hujan pada 2024. Atap bitumen cocok untuk villa di sana bila lapis kedap airnya rapat, ruang di bawah atap berventilasi, paku ditambah di lereng berangin, dan dahan pohon dipangkas.'
-kategori: 'Usaha'
+kategori: 'Proyek & usaha'
 terbit: 2026-11-25
 diperbarui: 2026-11-25
 sampul: '../../../assets/gambar/magnific/artikel-villa-puncak-3x2.jpg'

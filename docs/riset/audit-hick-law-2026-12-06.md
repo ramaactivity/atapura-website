@@ -14,6 +14,8 @@ headless:
 - aksi per bagian di beranda, kalkulator, dan halaman merek;
 - isi menu HP dan footer.
 
+**Status 6 Des 2026:** nomor 1–5 dikerjakan (DECISIONS 125). Urutan area memakai JaBoDeTaBek dengan kawasan di akhir (lihat alasannya di DECISIONS).
+
 ## Ringkasan
 
 Fondasinya sudah benar: seluruh situs bermuara ke **dua aksi saja**, Hitung biaya dan WhatsApp. Ini contoh terbaik

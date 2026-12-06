@@ -42,13 +42,13 @@ const menuId = [
 ];
 const menu = lang === 'en' ? menuEn : menuId;
 // Menu HP: daftar lebih lengkap karena tidak ada navigasi lain di layar kecil.
+// Tanpa "Hitung biaya" (tombol hijau di bawah daftar sudah ke /hitung) dan "Pilih merek" (tercakup Produk & layanan):
+// pilihan kembar memperlambat (Hick's Law, DECISIONS 125).
 const menuHpId = [
   { href: '/', label: 'Beranda' },
-  { href: '/hitung', label: 'Hitung biaya' },
   { href: '/produk', label: 'Produk & layanan' },
   { href: '/cara-kerja', label: 'Cara kerja' },
   { href: '/garansi', label: 'Garansi' },
-  { href: '/#merek', label: 'Pilih merek' },
   { href: '/area', label: 'Area layanan' },
   { href: '/#tanya', label: 'Tanya jawab' },
   { href: '/panduan', label: 'Panduan' },

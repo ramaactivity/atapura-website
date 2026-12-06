@@ -42,7 +42,8 @@
   Bayar & garansi, Area survey) + harga/tombol di HP di bawah lipatan (Maxxi y=829, Kota Bogor y=906). ✅ Dikerjakan 6 Des (DECISIONS 124);
   sisa: kotak cari artikel saat ±80 artikel.
 - `docs/riset/audit-hick-law-2026-12-06.md`: audit Hick's Law. Prioritas 1 = menu HP 14 pilihan (2 kembar) + 5 chip merek kalkulator
-  tanpa kelas harga; prioritas 2 = footer kembar, urutan area, Panduan tanpa titik mulai. Belum dikerjakan, menunggu Rama.
+  tanpa kelas harga; prioritas 2 = footer kembar, urutan area, Panduan tanpa titik mulai. ✅ Dikerjakan 6 Des (DECISIONS 125);
+  "Mulai dari sini" di /panduan diganti manual (`MULAI`) bila data GSC berubah.
 
 ## Terbaru (5 Desember 2026) — audit SEO & GEO
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;

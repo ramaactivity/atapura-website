@@ -55,7 +55,8 @@ function useGulir(target: number) {
 }
 
 /** Kelompok tombol pilihan tunggal (pengganti radio bawaan browser), panah kiri/kanan berpindah pilihan. */
-function Pilihan<T extends string>({ label, opsi, nilai, ubah }: { label: string; opsi: readonly T[]; nilai: T; ubah: (v: T) => void }) {
+// ket: keterangan kecil di bawah tiap opsi (merek → kelas harga), supaya 5 merek tidak tampak setara (Hick's Law, DECISIONS 125).
+function Pilihan<T extends string>({ label, opsi, nilai, ubah, ket }: { label: string; opsi: readonly T[]; nilai: T; ubah: (v: T) => void; ket?: (v: T) => string }) {
   return (
     <div class="segmen" role="radiogroup" aria-label={label}>
       {opsi.map((o) => (
@@ -64,7 +65,7 @@ function Pilihan<T extends string>({ label, opsi, nilai, ubah }: { label: string
           role="radio"
           aria-checked={nilai === o}
           tabIndex={nilai === o ? 0 : -1}
-          class="segmen-btn"
+          class={ket ? 'segmen-btn segmen-btn-ket' : 'segmen-btn'}
           onClick={() => ubah(o)}
           onKeyDown={(e) => {
             const i = opsi.indexOf(o);
@@ -77,6 +78,7 @@ function Pilihan<T extends string>({ label, opsi, nilai, ubah }: { label: string
           }}
         >
           {o}
+          {ket && <span class="segmen-ket">{ket(o)}</span>}
         </button>
       ))}
     </div>
@@ -269,7 +271,7 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
             <p class="ha-label">Merek</p>
             {plafon
               ? <Pilihan label="Merek plafon" opsi={MEREK_PLAFON} nilai={merekPlafon} ubah={setMerekPlafon} />
-              : <Pilihan label="Merek" opsi={MEREK} nilai={merek} ubah={setMerek} />}
+              : <Pilihan label="Merek" opsi={MEREK} nilai={merek} ubah={setMerek} ket={(m) => harga.merek[m].kelas} />}
             {rinciAtap && seriAktif && (
               <div class="ha-spek-baris ha-seri">
                 <span class="ha-spek-nama">Seri</span>

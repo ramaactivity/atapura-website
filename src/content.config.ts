@@ -47,7 +47,7 @@ const artikel = <K extends [string, ...string[]]>(base: string, kategori: K) =>
       padanan: z.string().optional(),
     }),
   });
-const panduan = artikel('./src/content/panduan', ['Dasar', 'Biaya', 'Perbandingan', 'Pemasangan', 'Perawatan', 'Usaha', 'Proyek', 'Teknis']);
+const panduan = artikel('./src/content/panduan', ['Dasar', 'Biaya', 'Perbandingan', 'Pemasangan', 'Perawatan', 'Proyek & usaha', 'Teknis']);
 const guides = artikel('./src/content/guides', ['Basics', 'Costs', 'Comparison', 'Installation', 'Care']);
 
 // Halaman per daerah (service-area SEO). Isi wajib unik per daerah dan bersumber (BPS/BMKG/pabrikan),

@@ -3,7 +3,7 @@ nama: 'Kabupaten Bekasi'
 cakupan:
   - { nama: 'Kabupaten Bekasi', jenis: 'AdministrativeArea' }
 wilayah: 'Jabodetabek'
-urut: 8
+urut: 9
 judul: 'Jasa pasang atap bitumen di Kabupaten Bekasi'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: 'Puting beliung di 14 desa; 10 desa tepi laut'

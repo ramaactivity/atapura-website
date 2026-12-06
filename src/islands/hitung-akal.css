@@ -73,6 +73,10 @@
 }
 .segmen-btn:hover { border-color: var(--color-lumut); }
 .segmen-btn[aria-checked="true"] { background: var(--color-pinus); border-color: var(--color-pinus); color: var(--color-embun); }
+/* Opsi berketerangan (merek + kelas harga): dua baris, sudut membulat alih-alih pill. */
+.segmen-btn-ket { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; min-height: 54px; padding-block: 0.4rem; border-radius: 14px; line-height: 1.2; }
+.segmen-ket { font-size: var(--fs-13); color: var(--color-lumut); }
+.segmen-btn[aria-checked="true"] .segmen-ket { color: var(--color-tunas); }
 
 .rincian { display: grid; margin-top: 1.4rem; border-top: 1px solid rgb(242 244 241 / 0.16); font-size: var(--fs-15); }
 .rincian-baris { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid rgb(242 244 241 / 0.08); }
@@ -145,6 +149,7 @@
   .slider-jempol { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
   .segmen { gap: 6px; }
   .segmen-btn { min-height: 40px; padding: 0 0.85rem; border-radius: 10px; font-size: var(--fs-14); }
+  .segmen-btn-ket { min-height: 50px; padding-block: 0.35rem; }
   /* Merek: kisi 3 kolom rata seperti kontrol segmen iOS. */
   .segmen[aria-label="Merek"], .segmen[aria-label="Merek plafon"] { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .segmen[aria-label="Merek"] .segmen-btn, .segmen[aria-label="Merek plafon"] .segmen-btn { padding: 0 0.3rem; }

@@ -16,10 +16,16 @@ const remah = {
   ],
 };
 // Dikelompokkan per kategori + chip lompat (DECISIONS 082): dulu satu daftar ±12.000 px di HP. Urutan: yang ditanya duluan.
-const URUTAN = ['Dasar', 'Biaya', 'Pemasangan', 'Perawatan', 'Perbandingan', 'Teknis', 'Proyek', 'Usaha'];
+// Proyek (1) + Usaha (2) digabung: kategori 1–2 artikel menambah pilihan tanpa membantu memilih (Hick's Law, DECISIONS 125).
+const URUTAN = ['Dasar', 'Biaya', 'Pemasangan', 'Perawatan', 'Perbandingan', 'Teknis', 'Proyek & usaha'];
 const kelompok = Object.entries(Object.groupBy(artikel, (a) => a.data.kategori))
   .sort(([x], [y]) => (URUTAN.indexOf(x) + 1 || 99) - (URUTAN.indexOf(y) + 1 || 99))
-  .map(([k, isi]) => ({ k, id: `kategori-${k.toLowerCase()}`, isi: isi! }));
+  .map(([k, isi]) => ({ k, id: `kategori-${k.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, isi: isi! }));
+// "Mulai dari sini": titik awal untuk pembaca baru alih-alih 44 judul setara. Urut perjalanan keputusan (apa itu → pilih merek →
+// biaya); dua terakhir juga yang paling sering tampil di Google 20 Nov–5 Des (GSC). Ganti manual bila data GSC berubah.
+const MULAI = ['atap-bitumen-adalah', 'perbandingan-merek-atap-bitumen', 'biaya-atap-rumah-per-ukuran'];
+const mulai = MULAI.flatMap((s) => artikel.filter((a) => a.id === s));
+const grup = [...(mulai.length ? [{ k: 'Mulai dari sini', id: 'mulai', isi: mulai }] : []), ...kelompok];
 const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
 ---
 
@@ -41,7 +47,7 @@ const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 
         {kelompok.map((g) => <a href={`#${g.id}`}>{g.k}<span>{g.isi.length}</span></a>)}
       </nav>
       </div>
-      {kelompok.map((g) => (
+      {grup.map((g) => (
         <section class="pd-grup" aria-labelledby={g.id}>
           <h2 id={g.id} class="pd-h2">{g.k}</h2>
           <ul class="pd-daftar">

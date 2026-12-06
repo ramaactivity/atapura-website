@@ -3,7 +3,7 @@ nama: 'Kota Tangerang'
 cakupan:
   - { nama: 'Kota Tangerang', jenis: 'City' }
 wilayah: 'Jabodetabek'
-urut: 4
+urut: 5
 judul: 'Jasa pasang atap bitumen di Kota Tangerang'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: '2.139 mm hujan setahun (2024)'

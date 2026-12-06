@@ -56,7 +56,7 @@ const artikel = {
 <Artikel daftar={headings.filter((h) => h.depth === 2)}
   halaman={halaman}
   judul={d.judul} ringkasan={d.ringkasan} jawaban={d.jawaban} penulis={d.penulis} diperbarui={d.diperbarui}
-  sampul={d.sampul} sampulAlt={d.sampulAlt} sampulFokus={d.sampulFokus} induk={{ nama: 'Panduan', href: '/panduan' }} label={d.kategori} labelHref={`/panduan#kategori-${d.kategori.toLowerCase()}`}
+  sampul={d.sampul} sampulAlt={d.sampulAlt} sampulFokus={d.sampulFokus} induk={{ nama: 'Panduan', href: '/panduan' }} label={d.kategori} labelHref={`/panduan#kategori-${d.kategori.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
   faq={d.faq} sumber={d.sumber} lain={lain} schema={[artikel]}
   waPesan={`Halo Atapura, saya baru membaca panduan "${d.judul}" dan mau bertanya.`} dataWa="artikel"
 >

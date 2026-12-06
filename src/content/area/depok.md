@@ -3,7 +3,7 @@ nama: 'Depok'
 cakupan:
   - { nama: 'Depok', jenis: 'City' }
 wilayah: 'Jabodetabek'
-urut: 7
+urut: 4
 judul: 'Jasa pasang atap bitumen di Depok'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: 'Puting beliung di 13 dari 63 kelurahan'

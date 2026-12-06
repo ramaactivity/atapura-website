@@ -8,7 +8,7 @@ cakupan:
   - { nama: 'Ciawi, Kabupaten Bogor', jenis: 'AdministrativeArea' }
   - { nama: 'Cicurug, Kabupaten Sukabumi', jenis: 'AdministrativeArea' }
 wilayah: 'Jabodetabek'
-urut: 2.5
+urut: 9.6
 judul: 'Pasang atap bitumen Rancamaya Bogor: Ciawi, Tajur, dan Cicurug'
 sorot: '±430 mdpl, berkontur & banyak pohon tua'
 sorotJenis: 'angin'

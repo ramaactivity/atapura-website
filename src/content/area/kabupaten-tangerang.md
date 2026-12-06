@@ -3,7 +3,7 @@ nama: 'Kabupaten Tangerang'
 cakupan:
   - { nama: 'Kabupaten Tangerang', jenis: 'AdministrativeArea' }
 wilayah: 'Jabodetabek'
-urut: 5
+urut: 6
 judul: 'Jasa pasang atap bitumen di Kabupaten Tangerang'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: '2.665 mm hujan setahun (2024)'

@@ -3,7 +3,7 @@ nama: 'Tangerang Selatan'
 cakupan:
   - { nama: 'Tangerang Selatan', jenis: 'City' }
 wilayah: 'Jabodetabek'
-urut: 6
+urut: 7
 judul: 'Jasa pasang atap bitumen di Tangerang Selatan'
 # Fakta singkat untuk tabel 'Catatan atap tiap daerah' di beranda — diambil dari ringkasan (bersumber), DECISIONS 095.
 sorot: '2.710 mm hujan setahun (2024)'
