@@ -11,7 +11,7 @@ import { aksesorisListing, coverListing, halamanWarna, penerapanListing, produkL
 import type { Listing } from '../../../../data/listing';
 import { harga } from '../../../../data/harga';
 import { NOTE_CHAT } from '../../../../data/listing';
-import { fotoWarna, sampulProduk, warnaSeri } from '../../../../data/produk';
+import { fotoWarna, sampulProduk, seriJual, warnaSeri } from '../../../../data/produk';
 
 export function getStaticPaths() {
   return [
@@ -25,7 +25,7 @@ const { l, s, w } = Astro.props as { l: Listing; s: Slide | { kunci: 'varian'; n
 const p = produkListing(l);
 const a = aksesorisListing(l);
 const genteng = l.ref.jenis === 'seri';
-const seri = p ? (p.seri.find((x) => x.nama === (l.ref as { seri: string | null }).seri) ?? { nama: p.nama, ringkas: p.ringkas, spek: [], foto: undefined }) : null;
+const seri = p ? (seriJual(p).find((x) => x.nama === (l.ref as { seri: string | null }).seri) ?? { nama: p.nama, ringkas: p.ringkas, spek: [], foto: undefined }) : null;
 const nilai = (label: string) => l.atribut.find((x) => x.label === label)?.nilai;
 const spekSeri = (label: string) => seri?.spek.find((x) => x.label === label)?.nilai;
 const fakta = (label: string) => p?.fakta.find((x) => x.label === label)?.nilai;
@@ -82,8 +82,9 @@ const barisSpek = genteng
   ? [
       { label: "Isi per bundel", nilai: spekSeri("Isi per bundel")?.includes("m²") ? spekSeri("Isi per bundel") : [spekSeri("Isi per bundel"), isiBundel].filter(Boolean).join(", ") },
       { label: 'Bahan', nilai: spekSeri('Bahan') },
-      { label: 'Kemiringan atap', nilai: fakta('Kemiringan') },
+      { label: 'Kemiringan atap', nilai: spekSeri('Kemiringan atap') ?? fakta('Kemiringan') },
       { label: 'Garansi pabrik', nilai: garansi },
+      { label: 'Berat', nilai: spekSeri('Berat') },
       ...(ukurLembar ? [] : [{ label: 'Ukuran per lembar', nilai: spekSeri('Ukuran per lembar') }]),
     ].filter((x): x is { label: string; nilai: string } => Boolean(x.nilai)).slice(0, 4)
   : (a?.spek ?? []).slice(0, 4);
@@ -92,7 +93,7 @@ const warna = s.kunci === 'warna' ? halamanWarna(l)[(s as Slide).bagian ?? 0] : 
 const tinggiUbin = warna?.baris === 3 ? 100 : 164;
 
 const penerapan = genteng ? penerapanListing(l) : [];
-const kemiringan = fakta('Kemiringan');
+const kemiringan = spekSeri('Kemiringan atap') ?? fakta('Kemiringan');
 
 const syarat = [
   NOTE_CHAT,
@@ -294,14 +295,14 @@ const syarat = [
   .sl-strip:not(:has(.sl-strip-isi)) { align-self: center; border-color: var(--color-pinus); }
 
   /* Deskripsi & spesifikasi */
-  .sl-ukur { position: relative; margin-top: 40px; height: 200px; flex: none; border-radius: 20px; background: var(--color-embun); }
-  .sl-ukur-lembar { position: absolute; left: calc(414px - var(--lw) / 2); top: 70px; width: var(--lw); height: var(--lh); box-sizing: border-box; border: 3px solid var(--color-pinus); border-radius: 4px; background: #fff; }
-  .sl-ukur-h { position: absolute; left: calc(414px - var(--lw) / 2); top: 22px; width: var(--lw); height: 34px; border-left: 3px solid var(--color-pinus); border-right: 3px solid var(--color-pinus); box-sizing: border-box; display: flex; align-items: center; justify-content: center; }
+  .sl-ukur { --x: calc(50% - (var(--lw) + 216px) / 2); position: relative; margin-top: 40px; height: calc(var(--lh) + 110px); flex: none; border-radius: 20px; background: var(--color-embun); }
+  .sl-ukur-lembar { position: absolute; left: calc(var(--x)); top: 70px; width: var(--lw); height: var(--lh); box-sizing: border-box; border: 3px solid var(--color-pinus); border-radius: 4px; background: #fff; }
+  .sl-ukur-h { position: absolute; left: calc(var(--x)); top: 22px; width: var(--lw); height: 34px; border-left: 3px solid var(--color-pinus); border-right: 3px solid var(--color-pinus); box-sizing: border-box; display: flex; align-items: center; justify-content: center; }
   .sl-ukur-h::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 3px solid var(--color-pinus); }
   .sl-ukur-h span { position: relative; padding: 0 18px; background: var(--color-embun); font-family: var(--font-merek); font-size: 40px; font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
-  .sl-ukur-v { position: absolute; left: calc(414px + var(--lw) / 2 + 36px); top: 70px; width: 34px; height: var(--lh); box-sizing: border-box; border-top: 3px solid var(--color-pinus); border-bottom: 3px solid var(--color-pinus); transform: translateX(-17px); }
+  .sl-ukur-v { position: absolute; left: calc(var(--x) + var(--lw) + 36px); top: 70px; width: 34px; height: var(--lh); box-sizing: border-box; border-top: 3px solid var(--color-pinus); border-bottom: 3px solid var(--color-pinus); transform: translateX(-17px); }
   .sl-ukur-v::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 3px solid var(--color-pinus); }
-  .sl-ukur-vlabel { position: absolute; left: calc(414px + var(--lw) / 2 + 66px); top: calc(70px + var(--lh) / 2 - 22px); font-family: var(--font-merek); font-size: 40px; font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+  .sl-ukur-vlabel { position: absolute; left: calc(var(--x) + var(--lw) + 66px); top: calc(70px + var(--lh) / 2 - 22px); font-family: var(--font-merek); font-size: 40px; font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
   .sl-gambar { margin-top: 40px; height: 300px; flex: none; border-radius: 20px; background: var(--color-embun); overflow: hidden; display: flex; justify-content: center; }
   .sl-gambar img { height: 100%; width: auto; aspect-ratio: 1; object-fit: contain; mix-blend-mode: multiply; filter: brightness(1.05) contrast(1.03); transform: scale(1.12); display: block; }
   .sl-tekstur-pendek { flex: none; height: 260px; margin: 40px 0 0; }

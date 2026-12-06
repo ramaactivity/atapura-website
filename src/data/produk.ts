@@ -44,6 +44,12 @@ export interface Seri {
   foto?: ImageMetadata;
   ringkas: string;
   spek: { label: string; nilai: string }[];
+  /**
+   * Motif yang harganya berbeda di Ops (Tegola Eco Roof: Rectangular/Traditional/Hexagonal). Marketplace menjual satu listing
+   * per motif (Ops DECISIONS 288: warna & SKU tidak boleh tercampur antar motif). `nama` = nama seri di Ops/`seriGenteng`;
+   * `spek` menimpa spek seri per label (null = hapus, data motif itu belum ada). Halaman situs tetap satu kartu seri.
+   */
+  motif?: { nama: string; foto?: ImageMetadata; ringkas: string; spek: Record<string, string | null> }[];
 }
 
 export interface Warna {
@@ -240,7 +246,7 @@ const semuaProduk: Produk[] = [
       { label: 'Pabrikan', nilai: 'Tegola Canadese, Italia' },
       { label: 'Jenis', nilai: 'Satu lapis dan dua lapis' },
       { label: 'Garansi', nilai: 'Terbatas, terdaftar, hingga 40 tahun bertahap' },
-      { label: 'Kemiringan paku biasa', nilai: 'Mulai 14° (Master 19°)' },
+      { label: 'Kemiringan paku biasa', nilai: 'Mulai 14° (Eco Roof, Top Shingles, Master 19°)' },
       { label: 'Terpasang, Jabodetabek', nilai: hargaTerpasang('Tegola') },
     ],
     // Eco Roof & Top Shingles (Rama 19 Nov 2026, DECISIONS 052): spek dicocokkan dengan katalog distributor; harga
@@ -256,8 +262,15 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±9,4 kg/m² (Rectangular)' },
           { label: 'Isi per bundel', nilai: '2,32 m² (Hexagonal 2,30 m²)' },
           { label: 'Garansi pabrik', nilai: '20 tahun' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 19° (34%) dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp315–350 ribu per m²' },
           { label: 'Per motif', nilai: 'Rectangular ±Rp315 rb · Traditional ±Rp330 rb · Hexagonal ±Rp350 rb' },
+        ],
+        // Ukuran & isi per motif dari spek seri di atas (katalog distributor) dan Ops; berat TDS hanya untuk Rectangular.
+        motif: [
+          { nama: 'Eco Roof Rectangular', foto: seriFoto('tegola-eco-roof-rectangular'), ringkas: 'Seri paling hemat dari Tegola, satu lapis berpotongan persegi (Rectangular) dengan warna campuran (mixed).', spek: { 'Ukuran per lembar': '1.000 × 340 mm', Berat: '±9,4 kg/m²', 'Isi per bundel': '2,32 m²' } },
+          { nama: 'Eco Roof Traditional', foto: seriFoto('tegola-eco-roof-traditional'), ringkas: 'Seri paling hemat dari Tegola, satu lapis berpotongan sisik membulat (Traditional) dengan warna campuran (mixed).', spek: { 'Ukuran per lembar': '1.000 × 340 mm', Berat: null, 'Isi per bundel': '2,32 m²' } },
+          { nama: 'Eco Roof Hexagonal', foto: seriFoto('tegola-eco-roof-hexagonal'), ringkas: 'Seri paling hemat dari Tegola, satu lapis berpotongan segi enam (Hexagonal).', spek: { 'Ukuran per lembar': '1.000 × 337 mm', Berat: null, 'Isi per bundel': '2,30 m²' } },
         ],
       },
       {
@@ -270,7 +283,14 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±9,4 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,5 m²' },
           { label: 'Garansi pabrik', nilai: '30 tahun' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 19° (34%) dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp360 ribu per m²' },
+        ],
+        // Traditional: manual pasang Tegola (distributor Ceko) memberi satu data untuk seri Top Shingle (100 × 34 cm, 9,4 kg/m²,
+        // 3,5 m²/bal) dan potongan Traditional sama dengan Premium Traditional → spek seri berlaku untuk kedua motif.
+        motif: [
+          { nama: 'Top Shingles Rectangular', foto: seriFoto('tegola-top-shingles-rectangular'), ringkas: 'Satu lapis berpotongan persegi (Rectangular), bundel lebih luas dari Eco Roof, dan garansi pabrik lebih panjang.', spek: {} },
+          { nama: 'Top Shingles Traditional', foto: seriFoto('tegola-top-shingles-traditional'), ringkas: 'Satu lapis berpotongan sisik membulat (Traditional), bundel lebih luas dari Eco Roof, dan garansi pabrik lebih panjang.', spek: {} },
         ],
       },
       {
@@ -281,6 +301,7 @@ const semuaProduk: Produk[] = [
           { label: 'Ukuran per lembar', nilai: '1.000 × 340 mm' },
           { label: 'Berat', nilai: '±10,7 kg/m²' },
           { label: 'Isi per bundel', nilai: '21 lembar (3,05 m²)' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
         ],
       },
@@ -292,6 +313,7 @@ const semuaProduk: Produk[] = [
           { label: 'Ukuran per lembar', nilai: '1.000 × 340 mm' },
           { label: 'Berat', nilai: '±10,7 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,05 m²' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
         ],
       },
@@ -303,6 +325,7 @@ const semuaProduk: Produk[] = [
           { label: 'Ukuran per lembar', nilai: '1.000 × 337 mm' },
           { label: 'Berat', nilai: '±9,0 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,45 m²' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
         ],
       },
@@ -314,6 +337,7 @@ const semuaProduk: Produk[] = [
           { label: 'Ukuran per lembar', nilai: '1.000 × 337 mm' },
           { label: 'Berat', nilai: '±9,0 kg/m²' },
           { label: 'Isi per bundel', nilai: '3,45 m²' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 14° dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp420 ribu per m²' },
         ],
       },
@@ -326,6 +350,7 @@ const semuaProduk: Produk[] = [
           { label: 'Berat', nilai: '±12,3 kg/m²' },
           { label: 'Isi per bundel', nilai: '2 m²' },
           { label: 'Paku per lembar', nilai: '4 (6 untuk kemiringan 60–85°)' },
+          { label: 'Kemiringan atap', nilai: 'Mulai 19° dengan paku biasa' },
           { label: 'Genteng saja', nilai: '±Rp550 ribu per m²' },
         ],
       },
@@ -360,6 +385,7 @@ const semuaProduk: Produk[] = [
       { nama: 'Tegola Canadese, lembar data teknis (TDS) per seri', url: 'https://tegolacanadese.com/' },
       { nama: 'Tegola Canadese, halaman garansi', url: 'https://tegolacanadese.com/en/garanzia/' },
       { nama: 'Tegola Canadese, panduan pemasangan Rectangular dan Master' },
+      { nama: 'Tegola Canadese, manual pemasangan distributor Ceko (data Top Shingle & Eco Roof, kemiringan minimal 19°), dicek 6 Desember 2026', url: 'https://www.levnestavebniny.cz/data/upload/ke-stazeni/tegola-er-hexagonal-montazni-navod.pdf' },
     ],
   },
   {
@@ -636,6 +662,27 @@ export const warnaSeri = (p: Produk, namaSeri: string | null) => {
   const kata = new RegExp(`(^|\\s)${namaSeri.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(\\s|$|[·,(])`);
   return p.warna.filter((g) => g.judul === namaSeri || kata.test(g.judul));
 };
+
+/**
+ * Seri yang dijual per listing marketplace: seri biasa apa adanya, seri bermotif dipecah per motif (Ops DECISIONS 288) dengan
+ * spek gabungan (label Motif = nama motif, spek motif menimpa spek seri, null dihapus). Dipakai kit listing & aset marketplace.
+ */
+export function seriJual(p: Produk): Seri[] {
+  return p.seri.flatMap((s) =>
+    s.motif?.length
+      ? s.motif.map((m) => ({
+          nama: m.nama,
+          foto: m.foto, // tanpa jatuh ke foto seri: foto motif lain menyesatkan; slide memakai contoh warna motifnya
+          ringkas: m.ringkas,
+          spek: s.spek.flatMap((k) => {
+            if (k.label === 'Motif') return [{ label: 'Motif', nilai: m.nama.replace(s.nama, '').trim() }];
+            const ganti = m.spek[k.label];
+            return ganti === null ? [] : [{ label: k.label, nilai: ganti ?? k.nilai }];
+          }),
+        }))
+      : [s],
+  );
+}
 
 export const namaLengkap = (p: Produk) => (p.lini === 'rangka' ? p.nama : `${LINI[p.lini].nama} ${p.nama}`);
 

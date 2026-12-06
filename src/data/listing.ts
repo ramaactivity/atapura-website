@@ -7,7 +7,7 @@ import { aksesoris } from './aksesoris';
 import { bisnis } from './bisnis';
 import { harga, seriGenteng } from './harga';
 import { asalMerek } from './mitra';
-import { type Produk, produk, warnaSeri } from './produk';
+import { type Produk, produk, seriJual, warnaSeri } from './produk';
 
 /**
  * Batas yang dipegang kit: judul ≤ 100 & deskripsi ≤ 3.000 karakter lolos di keempat marketplace.
@@ -48,6 +48,8 @@ const nilai = (daftar: { label: string; nilai: string }[], ...label: string[]) =
 const bersih = (t: string) => t.replace(/\s*Spesifikasi teknis menunggu dokumen resmi\.?/g, '').replace(/\s*Syarat garansi pabrik menunggu dokumen resmi\.?/g, '').trim();
 const pasJudul = (...calon: string[]) => calon.find((c) => c.length <= BATAS.judulMaks) ?? calon[calon.length - 1].slice(0, BATAS.judulMaks);
 const garansiPasang = bisnis.garansiPemasanganTahun;
+/** Baris spek berisi harga situs ("Genteng saja ±Rp315 ribu") tidak boleh ikut deskripsi: harga marketplace diatur di Ops. */
+const HARGA_SPEK = /Rp\s?\d/;
 const susutPct = Math.round(harga.susut * 100);
 
 const penutupPasang = () =>
@@ -133,7 +135,7 @@ function listingGenteng(p: Produk, s: Produk['seri'][number]): Listing {
     '',
     'SPESIFIKASI',
     m2 ? `• Isi per bundel: ${angka(m2)} m²${isi && !m2Spek ? ` (${isi})` : ''}` : isi ? `• Isi per bundel: ${isi}` : null,
-    ...s.spek.filter((k) => k.label !== 'Isi per bundel').map((k) => `• ${k.label}: ${k.nilai}`),
+    ...s.spek.filter((k) => k.label !== 'Isi per bundel' && !HARGA_SPEK.test(k.nilai)).map((k) => `• ${k.label}: ${k.nilai}`),
     kemiringan ? `• Kemiringan atap: ${kemiringan}` : null,
     '',
     warna.length ? 'PILIHAN WARNA' : null,
@@ -287,7 +289,7 @@ function listingJasa(): Listing {
 
 export const listing: Listing[] = [
   // Merek tanpa seri (Javabitumen: spesifikasi menunggu dokumen) = satu listing atas nama mereknya.
-  ...produk.filter((p) => p.lini === 'atap').flatMap((p) => (p.seri.length ? p.seri : [{ nama: p.nama, ringkas: p.ringkas, spek: [] }]).map((s) => listingGenteng(p, s))),
+  ...produk.filter((p) => p.lini === 'atap').flatMap((p) => (p.seri.length ? seriJual(p) : [{ nama: p.nama, ringkas: p.ringkas, spek: [] }]).map((s) => listingGenteng(p, s))),
   ...aksesoris.filter((a) => JUDUL_AKSESORIS[a.slug]).map(listingAksesoris),
   listingJasa(),
 ];

@@ -33,8 +33,9 @@ const PENERAPAN: Record<string, number[]> = {
   'maxxi-promaxxi': [1],
   javabitumen: [0],
   'tegola-premium-rectangular': [0, 1],
-  'tegola-eco-roof': [0, 1],
-  'tegola-top-shingles': [0, 1],
+  // Kedua ilustrasi Tegola berpotongan persegi → hanya listing motif Rectangular (Ops DECISIONS 288).
+  'tegola-eco-roof-rectangular': [0, 1],
+  'tegola-top-shingles-rectangular': [0, 1],
   'victory-standar': [0],
   'victory-two-tone': [1],
 };

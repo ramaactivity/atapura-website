@@ -1310,3 +1310,24 @@ Rama (tangkapan layar /internal/pricelist): "gak ada tombol download". PDF price
   tidak bisa digeser.
 - PDF dicetak ulang hari ini, jadi nomor ikut bentuk baru 0896-1138-4767 (DECISIONS 126).
 
+
+## 128 · 6 Desember 2026 · Listing marketplace Tegola Eco Roof & Top Shingles dipecah per motif
+
+Bang Gilang (lewat Rama): "itemnya masih kecampur2, traditional ada di rectangular, ada di top shingless … tiap model
+masalahnya beda harga" dan "nama produknya … yg tegola, sama semua". Akar masalahnya: satu listing per seri (Eco Roof,
+Top Shingles) memuat beberapa motif yang di Ops punya harga & SKU sendiri, jadi varian warna tercampur dan judulnya kembar.
+- `seri[].motif` (produk.ts) + `seriJual()`: seri bermotif dipecah jadi satu listing per motif dengan nama, ringkasan,
+  foto, dan spek sendiri. Hasilnya 5 listing: Eco Roof Rectangular/Traditional/Hexagonal, Top Shingles
+  Rectangular/Traditional; judul memuat nama motif, warna & SKU hanya milik motif itu.
+- Spek dilengkapi dari manual pemasangan Tegola (distributor Ceko): Top Shingle 1.000 × 340 mm, 9,4 kg/m², 3,5 m²/bal;
+  kemiringan minimal Top Shingle & Eco Roof 19° (34%) dengan paku biasa. Berat Eco Roof Traditional/Hexagonal dibiarkan
+  kosong karena manual (8,5 kg/m²) dan TDS (9,4 kg/m²) berbeda.
+- Slide spek genteng membaca `Kemiringan atap` dari spek seri bila ada, baru fakta produk; Premium (14°) dan Master
+  (19°) diberi baris itu di spek serinya. Slide juga menampilkan `Berat` bila baris (maks 4) masih ada tempat.
+- Kotak abu gambar ukur lembar dulu tingginya tetap 200 px sehingga lembar & garis ukur menembus tepinya (Rama: "box abu
+  dibelakangnya overlapping"). Kini tingginya mengikuti lembar dan gambar+label berada di tengah kotak; slide spek semua
+  genteng dirender ulang.
+- Baris spek yang memuat harga ("Rp…") tidak lagi ikut deskripsi marketplace.
+- Foto Top Shingles Traditional dibuat di Magnific dari referensi brosur warna (motif sisik), dicek diperbesar.
+- Listing lama `tegola-eco-roof` & `tegola-top-shingles` hilang dari kit; setelan kirim/tayang di Ops disalin ke id baru
+  (Ops DECISIONS 288). Listing Eco Roof yang sudah tayang di marketplace perlu diganti dengan tiga listing baru.
