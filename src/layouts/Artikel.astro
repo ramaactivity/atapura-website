@@ -126,14 +126,6 @@ const isi = [...daftar, ...(faq.length ? [{ slug: 'faq-judul', text: t.faq }] : 
           </section>
         )}
 
-        <aside class="ar-cta">
-          <p class="ar-cta-judul">{t.ctaJudul}</p>
-          <p>{cta}</p>
-          <div class="ar-cta-aksi">
-            <a class="pill pill-tunas" href="/hitung">{t.ctaHitung}</a>
-            <a class="pill pill-garis" href={waLink(waPesan)} target="_blank" rel="noopener" data-wa={dataWa}>{t.ctaWa}</a>
-          </div>
-        </aside>
         </div>
       </div>
     </article>
@@ -159,6 +151,20 @@ const isi = [...daftar, ...(faq.length ? [{ slug: 'faq-judul', text: t.faq }] : 
         )}
       </section>
     )}
+
+    {/* Akhir halaman = tindakan, bukan daftar tautan (Peak-End, DECISIONS 126): ajakan ditaruh setelah "Baca juga". */}
+    <div class="wrap">
+      <aside class="ar-cta">
+        <div>
+          <p class="ar-cta-judul">{t.ctaJudul}</p>
+          <p>{cta}</p>
+        </div>
+        <div class="ar-cta-aksi">
+          <a class="pill pill-tunas" href="/hitung">{t.ctaHitung}</a>
+          <a class="pill pill-garis" href={waLink(waPesan)} target="_blank" rel="noopener" data-wa={dataWa}>{t.ctaWa}</a>
+        </div>
+      </aside>
+    </div>
   </main>
   <Footer lang={lang} />
 </Base>
@@ -254,6 +260,10 @@ const isi = [...daftar, ...(faq.length ? [{ slug: 'faq-judul', text: t.faq }] : 
   .ar-cta-judul { font-size: var(--t-h2); font-weight: var(--bobot-judul); letter-spacing: -0.024em; line-height: 1.23; }
   .ar-cta p:not(.ar-cta-judul) { margin-top: 0.4rem; color: var(--embun-redup); }
   .ar-cta-aksi { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+  @media (min-width: 64rem) {
+    .ar-cta { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; }
+    .ar-cta-aksi { flex: none; margin-top: 0; }
+  }
   .ar-lain { margin-top: 5rem; }
   /* Baca juga (DECISIONS 074): kartu bersampul. Laptop: foto di atas; HP: baris gaya aplikasi berita (gambar kecil di kiri). */
   .ar-kartu-daftar { display: grid; gap: 0.75rem; grid-template-columns: minmax(0, 1fr); }

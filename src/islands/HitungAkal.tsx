@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { bagianRentang, estimasiPlafon, estimasiPublik, harga, hitungEstimasi, kisaranRupiah, rentangRangka, rupiahRingkas, seriGenteng, type Alas, type Flashing, type LapisKedap, type Merek, type MerekPlafon, type MerekRangka } from '../data/harga';
+import { bagianRentang, estimasiPlafon, estimasiPublik, harga, hitungEstimasi, kisaranRupiah, rentangRangka, seriGenteng, type Alas, type Flashing, type LapisKedap, type Merek, type MerekPlafon, type MerekRangka } from '../data/harga';
 import { bisnis, dalamJabodetabek, TAMPIL_PLAFON, waLink } from '../data/bisnis';
 import './hitung-akal.css';
 
@@ -102,6 +102,7 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
   const [rangka, setRangka] = useState<Rangka>('Sudah ada');
   const [kota, setKota] = useState('');
   const [membuka, setMembuka] = useState(false);
+  const [terkirim, setTerkirim] = useState(false);
   // Kontak opsional (publik): diisi → lead otomatis masuk Ops lewat /api/kirim-lead (DECISIONS 068).
   const [nama, setNama] = useState('');
   const [wa, setWa] = useState('');
@@ -125,17 +126,23 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
   const atur = (n: number) => {
     const v = jepit(n);
     setLuas(v);
-    setTeksLuas(String(v));
+    // Di atas MAX: angka ketikan tetap tampil (estimasi tetap dibatasi MAX, catatan "dihitung bersama admin" muncul).
+    setTeksLuas(String(n > MAX ? Math.round(n) : v));
   };
+  const luasKetik = Number(teksLuas);
+  const lebih = luasKetik > MAX;
 
   // Tautan dari kartu hitung cepat, halaman produk, dan artikel: /hitung?luas=120&merek=X.
   useEffect(() => {
     const q = new URLSearchParams(location.search);
-    const l = Number(q.get('luas'));
+    const l = Number((q.get('luas') ?? '').replace(',', '.'));
     if (l >= MIN) atur(l);
-    const m = q.get('merek');
-    if (m && MEREK.includes(m as Merek)) setMerek(m as Merek);
-    if (TAMPIL_PLAFON && m && MEREK_PLAFON.includes(m as MerekPlafon)) { setLini('Plafon'); setMerekPlafon(m as MerekPlafon); }
+    // Huruf besar/kecil diabaikan: ?merek=maxxi = Maxxi.
+    const m = q.get('merek')?.toLowerCase();
+    const mk = MEREK.find((x) => x.toLowerCase() === m);
+    if (mk) setMerek(mk);
+    const mp = MEREK_PLAFON.find((x) => x.toLowerCase() === m);
+    if (TAMPIL_PLAFON && mp) { setLini('Plafon'); setMerekPlafon(mp); }
   }, []);
 
   // Bantuan "luas lantai → luas atap" di /hitung mengirim angkanya ke sini.
@@ -164,11 +171,11 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
   const persen = ((luas - MIN) / (MAX - MIN)) * 100;
   // Publik: juta dibulatkan tanpa koma supaya enak dibaca; internal tetap 1 desimal.
   const d = internal ? 1 : 0;
-  const rentang = kisaranRupiah(est.total, d);
-  const perM2 = `${rupiahRingkas(est.perM2[0])} – ${rupiahRingkas(est.perM2[1])} per m²`;
+  const rentang = kisaranRupiah(est.total, d, true);
+  const perM2 = `${kisaranRupiah(est.perM2, 0, true)} per m²`;
   const pesan = [
     `Halo Atapura, saya mau tanya pemasangan ${plafon ? 'plafon' : 'atap bitumen'}.`,
-    `${namaLuas}: ${luas} m²`,
+    lebih ? `${namaLuas}: ${luasKetik} m² (estimasi di bawah memakai batas ${MAX} m²)` : `${namaLuas}: ${luas} m²`,
     ...(plafon
       ? [`Merek: ${merekPlafon}`, `Lokasi: ${internal ? kota.trim() || '(belum diisi)' : ''}`]
       : rinciAtap
@@ -223,15 +230,17 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
                 <button type="button" class="stepper-btn" aria-label="Kurangi 5 m²" onClick={() => atur(luas - LANGKAH)} disabled={luas <= MIN}>
                   <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10" /></svg>
                 </button>
-                <span class="stepper-isi">
+                {/* Seluruh kapsul angka bisa diketuk untuk mengetik (Fitts). */}
+                <span class="stepper-isi" onClick={(e) => (e.currentTarget.querySelector('input') as HTMLInputElement).focus()}>
                   <input
                     id="luas-teks"
                     class="stepper-input angka"
                     inputMode="numeric"
                     autoComplete="off"
                     value={teksLuas}
+                    style={{ '--digit': Math.max(3, teksLuas.length) }}
                     onInput={(e) => {
-                      const t = (e.currentTarget as HTMLInputElement).value.replace(/\D/g, '').slice(0, 3);
+                      const t = (e.currentTarget as HTMLInputElement).value.replace(/\D/g, '').slice(0, 4);
                       setTeksLuas(t);
                       if (Number(t) >= MIN) setLuas(jepit(Number(t)));
                     }}
@@ -262,6 +271,13 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
               <span class="slider-isi" />
               <span class="slider-jempol" />
             </div>
+            {lebih && (
+              <p class="ha-lebih" role="status">
+                {namaLuas} di atas {MAX} m² dihitung bersama admin. Angka di bawah memakai batas {MAX} m².{' '}
+                <a href={waLink(`Halo Atapura, saya mau hitung ${plafon ? 'plafon' : 'atap'} seluas ${luasKetik} m².\n(dari ${sumber})`)} target="_blank" rel="noopener" data-wa="hitung-lebih">Chat admin</a>
+                {!internal && <> atau lihat <a href="/perusahaan">Untuk perusahaan</a></>}
+              </p>
+            )}
             <p class="ha-bantu">{plafon ? 'Belum tahu luasnya? Luas plafon kira-kira sama dengan luas lantai ruangan: panjang × lebar.' : <>Belum tahu luasnya? Untuk atap miring, kira-kira luas lantai teratas × 1,3.{!internal && <> <a href="#luas-lantai">Hitung dari luas lantai</a></>}</>}</p>
           </div>
         </li>
@@ -371,7 +387,7 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
               <p class="ha-label-kecil">Belum termasuk</p>
               <ul class="ha-cakup-tidak">
                 {plafon ? harga.plafon.tidakTermasuk.map((t) => <li>{t}</li>) : <>
-                <li>Rangka baja ringan baru, bila perlu: Rp{angka(rentangRangka[0] / 1000)}–{angka(rentangRangka[1] / 1000)} rb per m² terpasang, tergantung merek</li>
+                <li>Rangka baja ringan baru, bila perlu: {kisaranRupiah(rentangRangka, 0, true)} per m² terpasang, tergantung merek</li>
                 {harga.tidakTermasuk.map((t) => <li>{t}</li>)}</>}
               </ul>
             </div>
@@ -396,12 +412,14 @@ export default function HitungAkal({ awal = 100, sumber = 'beranda', internal = 
           target="_blank"
           rel="noopener"
           data-wa="hitung"
-          onClick={() => { kirimLead(); setMembuka(true); setTimeout(() => setMembuka(false), 2500); }}
+          onClick={() => { kirimLead(); setMembuka(true); setTerkirim(true); setTimeout(() => setMembuka(false), 2500); }}
         >
           <svg viewBox="0 0 24 24" aria-hidden="true" class="ikon-wa"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z" /></svg>
           {membuka ? 'Membuka WhatsApp…' : jabo === false ? 'Chat admin untuk lokasi Anda' : 'Kirim estimasi ke WhatsApp'}
         </a>
-        <p class="hitung-kaki">Survey gratis di Jabodetabek sebelum harga final.</p>
+        {terkirim
+          ? <p class="hitung-kaki hitung-terkirim" role="status">WhatsApp sudah terbuka berisi rincian estimasi. Tinggal tekan Kirim di WhatsApp.{!internal && <> <a href="#judul-lanjut">Lihat langkah berikutnya</a></>}</p>
+          : <p class="hitung-kaki">Survey gratis di Jabodetabek sebelum harga final.</p>}
       </div>
     </div>
   );

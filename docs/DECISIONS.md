@@ -1256,3 +1256,33 @@ aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan
   `[^a-z0-9]+` → `-` di indeks & remah). Kelompok "Mulai dari sini" di atas: atap-bitumen-adalah → perbandingan-merek →
   biaya-atap-rumah-per-ukuran (urut perjalanan keputusan; dua terakhir teratas impresi GSC 20 Nov–5 Des, 26 & 18). Tidak
   diberi label "terpopuler": datanya baru dua minggu. Ganti manual di `MULAI` (src/pages/panduan/index.astro).
+
+## 126 · 6 Desember 2026 · Audit Fitts, Miller, Postel, Peak-End dikerjakan
+
+Rama: "lanjut, kerjain sesuai rekomendasi lu" atas `docs/riset/audit-fitts-miller-postel-peakend-2026-12-06.md`.
+- Kalkulator (Fitts): tombol −/+ 44×44 di HP (dulu 38), seluruh kapsul angka mengarahkan fokus ke isian (68×44), lintasan slider
+  44 px (garis & jempol tetap kecil, area sentuhnya yang membesar).
+- Luas (Postel): isian menerima 4 digit (dulu 3: 1.200 terbaca 120). Di atas 400 m² angka ketikan tetap tampil, estimasi tetap
+  dibatasi 400 m², dan muncul catatan "Luas atap di atas 400 m² dihitung bersama admin" + Chat admin + Untuk perusahaan. Pesan WA
+  menyebut luas asli. `?merek=` tidak peduli huruf besar, `?luas=120,5` dibulatkan.
+- Pengalihan permanen di `vercel.json`: /beranda, /home, /harga, /kalkulator, /kontak-kami, /tentang-kami, /produk/maxxiroof,
+  /produk/promaxxi, /area/bogor|tangerang|bekasi, /area/jakarta-{selatan,timur,barat,utara,pusat}. Huruf besar (/Produk) TIDAK
+  di vercel.json: pengalihan Vercel tidak membedakan huruf besar, jadi /Produk → /produk berisiko berputar. Gantinya skrip
+  kecil di 404.astro yang mencoba versi huruf kecil (tidak berputar: versi huruf kecil yang tidak ada tetap 404).
+- Footer (Fitts + Peak-End): ajakan jadi tombol pill (48 px laptop, 44 px HP = standar tombol HP situs); tautan footer di HP
+  setinggi 44 px (padding, bukan flex, supaya spasi "Telepon 0896…" tidak hilang).
+- Artikel & area (Peak-End): kotak "Hitung biaya untuk atap Anda" pindah ke paling akhir, setelah "Baca juga"/"Area lain";
+  laptop: teks kiri, tombol kanan.
+- Setelah tombol "Kirim estimasi ke WhatsApp": catatan tetap "WhatsApp sudah terbuka berisi rincian estimasi. Tinggal tekan
+  Kirim di WhatsApp." + tautan ke langkah "Setelah estimasi terkirim". Tanpa janji waktu balas (jam kerja belum ada).
+- Nomor (Miller): satu helper `nomorTampil` di bisnis.ts. Halaman Indonesia 0896-1138-4767, /en +62 896-… (footer /en
+  belum menampilkan nomor). Footer, /kontak, pricelist & product-knowledge internal ikut.
+- Satuan harga (Miller): `rupiahRingkas`/`kisaranRupiah` mendapat parameter `panjang`. "ribu/juta" untuk kalimat (area,
+  priceRange JSON-LD, total & rangka di kalkulator, pesan WA); "rb/jt" tetap di tabel harga, chip, dan angka besar.
+  Rentang selalu satu "Rp" ("Rp380–430 ribu"; dulu priceRange & pesan WA "Rp380 rb – Rp430 rb"). Teks berjalan di 4 artikel
+  ikut diganti; baris tabel markdown tidak.
+- Halaman kota: seluruh baris merek di kotak harga bisa diketuk (299×49, dulu hanya nama 28×20).
+- /produk/aksesoris (Miller): 10 butir dipotong per lapis: Papan alas, Lapis kedap air, Penutup tepi dan dinding, Pengikat,
+  dan "Di luar harga terpasang atap" (foil + rangka). Menyimpang dari usulan audit yang menaruh foil di lapis kedap: foil
+  pemantul panas, bukan kedap air, dan bersama rangka memang tidak termasuk harga terpasang. Nama butir jadi h3.
+

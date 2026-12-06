@@ -13,6 +13,17 @@ const url = new URL('/produk/aksesoris', Astro.site).href;
 const pesan = 'Halo Atapura, saya mau tanya aksesoris atap.';
 const hargaTeks = (a: (typeof aksesoris)[number]) =>
   a.harga ? `${a.harga.catatan === 'mulai' ? 'mulai ' : ''}${rupiah(a.harga.nilai)} / ${a.harga.satuan}${a.harga.catatan && a.harga.catatan !== 'mulai' ? ` (${a.harga.catatan})` : ''}` : 'Tanya admin';
+// Sepuluh butir dipotong per lapis pemasangan (Miller, DECISIONS 126). Foil & rangka dikelompokkan terpisah karena
+// tidak termasuk harga terpasang atap (lihat catatan di bawah daftar).
+const KELOMPOK = [
+  { judul: 'Papan alas', slug: ['multiplek', 'grc'] },
+  { judul: 'Lapis kedap air', slug: ['underlayer', 'membrane'] },
+  { judul: 'Penutup tepi dan dinding', slug: ['flashing-u', 'flashing-z'] },
+  { judul: 'Pengikat', slug: ['paku', 'skrup'] },
+  { judul: 'Di luar harga terpasang atap', slug: ['aluminium-foil', 'baja-ringan'] },
+];
+const grup = KELOMPOK.map((k) => ({ judul: k.judul, isi: aksesoris.filter((a) => k.slug.includes(a.slug)) }));
+if (grup.reduce((n, g) => n + g.isi.length, 0) !== aksesoris.length) throw new Error('Aksesoris baru belum masuk KELOMPOK di aksesoris.astro');
 const schema = [
   {
     '@context': 'https://schema.org',
@@ -64,12 +75,14 @@ const schema = [
 
     <section class="pr-sek pr-putih" aria-label="Daftar aksesoris">
       <div class="wrap">
+        {grup.map((g) => (<>
+        <h2 class="ak-grup">{g.judul}</h2>
         <ul class="seri">
-          {aksesoris.map((a) => (
+          {g.isi.map((a) => (
             <li id={a.slug} class:list={['seri-baris', { 'seri-tanpa-foto': !a.foto }]}>
               {a.foto && <Image src={a.foto.src} alt={a.foto.alt} widths={[480, 800, 1200]} sizes="(min-width: 60rem) 30vw, 100vw" class="seri-foto" />}
               <div class="seri-teks">
-                <h2 class="seri-nama">{a.nama}</h2>
+                <h3 class="seri-nama">{a.nama}</h3>
                 <p class="seri-ringkas">{a.fungsi}</p>
                 {a.href && <a class="ak-tautan" href={a.href}>Lihat merek dan harga terpasang</a>}
               </div>
@@ -80,6 +93,7 @@ const schema = [
             </li>
           ))}
         </ul>
+        </>))}
         <p class="pr-catatan">Harga material per satuan untuk Jabodetabek, belum termasuk ongkos kirim dan pasang (kecuali rangka baja ringan, yang harganya sudah dengan pasang). Aluminium foil dan rangka tidak termasuk di harga terpasang atap. Foto adalah ilustrasi bentuk setelah terpasang, bukan foto proyek Atapura.</p>
         <a class="pill pill-tunas ak-wa" href={waLink(pesan)} target="_blank" rel="noopener" data-wa="produk-aksesoris">Tanya aksesoris lewat WhatsApp</a>
       </div>
@@ -113,6 +127,8 @@ const schema = [
   .pr-putih { background: var(--color-putih); }
   .pr-catatan { margin-top: 1.25rem; font-size: var(--fs-15); color: var(--color-lumut); max-width: 70ch; }
 
+  .ak-grup { margin-bottom: 0.75rem; font-size: var(--t-title); font-weight: var(--bobot-judul); letter-spacing: -0.006em; color: var(--color-tinta); }
+  .seri + .ak-grup { margin-top: 2.5rem; }
   .seri { border-top: 1px solid var(--color-tinta); }
   .seri-baris { display: grid; gap: 1.25rem 3rem; grid-template-columns: minmax(0, 1fr); padding: 1.75rem 0; border-bottom: 1px solid var(--color-garis); align-items: start; scroll-margin-top: 96px; }
   @media (min-width: 60rem) { .seri-baris { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) minmax(0, 1fr); } }

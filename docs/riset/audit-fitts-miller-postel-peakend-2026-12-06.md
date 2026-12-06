@@ -7,6 +7,9 @@ hukum mengikuti PDF Rama "Enam Hukum Desain - Studio Konten" (6 Des 2026):
 - **Postel**: longgar menerima masukan, ketat pada keluaran, dan tegas menolak fakta yang salah.
 - **Peak-End**: pengalaman dinilai dari puncak dan akhirnya; puncak negatif paling diingat.
 
+**Status 6 Des 2026:** nomor 1–10 dan Postel prioritas 3 (`?merek=` tanpa peduli huruf besar, `?luas=` berkoma) dikerjakan
+(DECISIONS 126). Paragraf 80 kata dan remah kecil sengaja dibiarkan.
+
 ## Cara cek
 
 Semua di situs live, di HP 390 px kecuali disebut lain.

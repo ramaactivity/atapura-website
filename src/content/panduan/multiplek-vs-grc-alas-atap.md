@@ -1,7 +1,7 @@
 ---
 judul: 'Multiplek 12 mm vs GRC 9 mm untuk alas atap bitumen'
 ringkasan: 'Alas atap bitumen: multiplek 12 mm atau GRC 9 mm? Perbandingan harga per m², jarak reng menurut panduan CTI, ketahanan lembap, dan kapan memilih yang mana.'
-jawaban: 'Alas atap bitumen yang Atapura pasang adalah multiplek 12 mm atau GRC 9 mm. Multiplek lebih hemat, sekitar Rp60 rb/m² dibanding GRC Rp73 rb/m², dan menurut CTI bisa dipasang di atas reng berjarak 605 mm. GRC 9 mm butuh reng lebih rapat, 405 mm, tetapi tidak berbahan kayu sehingga dipilih untuk lokasi lembap.'
+jawaban: 'Alas atap bitumen yang Atapura pasang adalah multiplek 12 mm atau GRC 9 mm. Multiplek lebih hemat, sekitar Rp60 ribu/m² dibanding GRC Rp73 ribu/m², dan menurut CTI bisa dipasang di atas reng berjarak 605 mm. GRC 9 mm butuh reng lebih rapat, 405 mm, tetapi tidak berbahan kayu sehingga dipilih untuk lokasi lembap.'
 kategori: 'Perbandingan'
 terbit: 2026-12-18
 diperbarui: 2026-12-18
@@ -47,9 +47,9 @@ Harga Atapura per 20 November 2026, Jabodetabek:
 | Jarak sekrup (CTI) | Tiap 300 mm | Tiap 300 mm |
 | Bila basah terus | Kayu bisa lapuk | Tidak berbahan kayu |
 
-Harga per m² dihitung dari harga per lembar dibagi luas lembar, sebelum sisa potongan. Selisihnya sekitar Rp13 rb/m², jadi untuk atap 100 m² GRC menambah sekitar Rp1,3 juta di bagian papan saja.
+Harga per m² dihitung dari harga per lembar dibagi luas lembar, sebelum sisa potongan. Selisihnya sekitar Rp13 ribu/m², jadi untuk atap 100 m² GRC menambah sekitar Rp1,3 juta di bagian papan saja.
 
-Sebagai gambaran, harga terpasang atap CTI di Atapura Rp400–450 rb/m². Papan alas multiplek hanya sekitar Rp60 rb dari angka itu, jadi pilihan papan menggeser total biaya sedikit dibanding pilihan merek genteng.
+Sebagai gambaran, harga terpasang atap CTI di Atapura Rp400–450 ribu/m². Papan alas multiplek hanya sekitar Rp60 ribu dari angka itu, jadi pilihan papan menggeser total biaya sedikit dibanding pilihan merek genteng.
 
 Berat per lembar sengaja tidak kami cantumkan, karena belum ada angka resmi dari produsen papan yang kami pakai. Untuk menghitung beban rangka, lihat [beban atap dan rangka baja ringan](/panduan/beban-atap-dan-rangka-baja-ringan).
 
@@ -89,7 +89,7 @@ Yang sama untuk keduanya: genteng aspal selalu dipasang di atas papan, tidak men
 ## Kapan pilih multiplek, kapan GRC?
 
 **Pilih multiplek 12 mm** bila:
-- anggaran ingin dijaga, karena papannya sekitar Rp13 rb/m² lebih murah,
+- anggaran ingin dijaga, karena papannya sekitar Rp13 ribu/m² lebih murah,
 - rangka lama memakai reng berjarak lebar dan tidak ingin ditambah,
 - ruang di bawah atap berventilasi baik dan tertutup plafon.
 

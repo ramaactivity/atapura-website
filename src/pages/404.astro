@@ -14,6 +14,9 @@ const tujuan = [
 ];
 ---
 <Base title="Halaman tidak ditemukan | Atapura" description="Halaman yang Anda cari tidak ada. Hitung biaya atap bitumen, lihat produk, atau baca panduan Atapura.">
+  <!-- Alamat berhuruf besar (/Produk, /produk/Maxxi; HP sering mengkapitalkan otomatis) → coba versi huruf kecil.
+       Di sini, bukan di vercel.json: pengalihan Vercel tidak membedakan huruf besar, jadi /Produk → /produk bisa berputar. -->
+  <script is:inline>(function(){var p=location.pathname,k=p.toLowerCase();if(p!==k)location.replace(k+location.search+location.hash)})()</script>
   <Header terang />
   <main class="hl">
     <div class="wrap">

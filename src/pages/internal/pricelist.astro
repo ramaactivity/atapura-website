@@ -11,7 +11,7 @@ import Bulat from '../../components/BulatWarna.astro';
 import { harga, type Merek } from '../../data/harga';
 import { produk, fotoWarna } from '../../data/produk';
 import { aksesoris } from '../../data/aksesoris';
-import { bisnis, TAMPIL_PLAFON } from '../../data/bisnis';
+import { bisnis, nomorTampil, TAMPIL_PLAFON } from '../../data/bisnis';
 import qr from '../../../assets/gambar/pricelist-qr-wa.svg?raw';
 import fMaterial from '../../../assets/gambar/magnific/pricelist-material-lengkap.jpg';
 import { logoMitra } from '../../data/mitra';
@@ -43,7 +43,7 @@ const juta = (n: number) => (n / 1_000_000).toLocaleString('id-ID', { maximumFra
 const m2 = (n: number) => `${n.toLocaleString('id-ID', { maximumFractionDigits: 2 })} m²`;
 const tanggal = new Date(`${harga.berlakuSejak}T00:00:00+07:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
 const tahun = harga.berlakuSejak.slice(0, 4);
-const waTampil = bisnis.whatsapp ? `+${bisnis.whatsapp.slice(0, 2)} ${bisnis.whatsapp.slice(2, 5)}-${bisnis.whatsapp.slice(5, 9)}-${bisnis.whatsapp.slice(9)}` : '';
+const waTampil = bisnis.whatsapp ? nomorTampil(bisnis.whatsapp) : '';
 const situs = 'atapura.com';
 const src = async (f: ImageMetadata, width = 1600, quality = 80) => (await getImage({ src: f, format: 'jpg', width: Math.min(width, f.width), quality })).src;
 

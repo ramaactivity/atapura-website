@@ -35,11 +35,11 @@ const layanan = {
 };
 // Jawaban & FAQ boleh memakai {harga-merek} (harga lima merek), {harga-rentang} (termurah–termahal), dan {m2-hari} (kecepatan pasang) dari data Ops, supaya
 // angka yang dikutip mesin pencari/AI (juga di FAQPage schema) tidak basi.
-const kelompokHarga = Map.groupBy(merekTermurah.filter((m) => m.r), (m) => kisaranRupiah(m.r!));
-const bagian = [...kelompokHarga].map(([k, ms]) => `${ms.map((m) => m.p.nama).join(' dan ')} ${k.replace(/ rb$/, ' ribu')}`);
+const kelompokHarga = Map.groupBy(merekTermurah.filter((m) => m.r), (m) => kisaranRupiah(m.r!, 0, true));
+const bagian = [...kelompokHarga].map(([k, ms]) => `${ms.map((m) => m.p.nama).join(' dan ')} ${k}`);
 const hargaMerek = `${bagian.slice(0, -1).join(', ')}, dan ${bagian.at(-1)} per m²`;
 const ada = merekTermurah.flatMap((m) => (m.r ? [m.r] : []));
-const hargaRentang = `${kisaranRupiah([Math.min(...ada.map((r) => r[0])), Math.max(...ada.map((r) => r[1]))]).replace(/ rb$/, ' ribu')} per m², tergantung merek`;
+const hargaRentang = `${kisaranRupiah([Math.min(...ada.map((r) => r[0])), Math.max(...ada.map((r) => r[1]))], 0, true)} per m², tergantung merek`;
 const isian = (t: string) => t.replaceAll('{harga-merek}', hargaMerek).replaceAll('{harga-rentang}', hargaRentang).replaceAll('{m2-hari}', `${harga.m2PerHari[0]}–${harga.m2PerHari[1]} m²`);
 const faq = d.faq.map((f) => ({ ...f, a: isian(f.a) }));
 const cta = d.wilayah === 'Jabodetabek'

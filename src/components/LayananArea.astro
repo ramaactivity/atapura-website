@@ -24,7 +24,7 @@ const contoh = estimasiPublik(100, 'CTI').hari;
         ? <dd>Gratis<small>ukur atap dan cek rangka</small></dd>
         : <dd>Bisa diatur<small>biaya jalan dihitung bersama</small></dd>}</div>
       {merekTermurah.map(({ p, r }) => (
-        <div><dt><a href={`/produk/${p.slug}`}>{p.nama}</a></dt><span class="hl-titik" aria-hidden="true"></span><dd class="angka">{r ? kisaranRupiah(r) : 'Tanya admin'}</dd></div>
+        <div class="la-merek"><dt><a href={`/produk/${p.slug}`}>{p.nama}</a></dt><span class="hl-titik" aria-hidden="true"></span><dd class="angka">{r ? kisaranRupiah(r) : 'Tanya admin'}</dd></div>
       ))}
       <div><dt>Lama pasang</dt><span class="hl-titik" aria-hidden="true"></span><dd>±{a}–{b} m² per hari<small>100 m² sekitar {contoh[0]}–{contoh[1]} hari</small></dd></div>
       <div><dt>Garansi pemasangan</dt><span class="hl-titik" aria-hidden="true"></span><dd>{bisnis.garansiPemasanganTahun} tahun<small>plus garansi pabrik</small></dd></div>
@@ -40,6 +40,9 @@ const contoh = estimasiPublik(100, 'CTI').hari;
   /* Isi kanan pendek: titik penuntun sampai ke angka. */
   .la .hl-slip :global(dl > div) { grid-template-columns: auto minmax(1.5rem, 1fr) auto; }
   .la .tautan-lanjut { justify-self: start; }
+  /* Seluruh baris merek bisa diketuk, bukan hanya namanya (Fitts, DECISIONS 126); pola baris tabel area beranda. */
+  .la-merek { position: relative; }
+  .la-merek a::after { content: ''; position: absolute; inset: 0; }
   @media (max-width: 47.99rem) {
     .la { margin-bottom: 2.25rem; }
     .la-judul { font-size: var(--hp-t2); }

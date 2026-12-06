@@ -3,6 +3,18 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/artikel", "destination": "/panduan", "permanent": true },
-    { "source": "/blog", "destination": "/panduan", "permanent": true }
+    { "source": "/blog", "destination": "/panduan", "permanent": true },
+    { "source": "/beranda", "destination": "/", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/harga", "destination": "/hitung", "permanent": true },
+    { "source": "/kalkulator", "destination": "/hitung", "permanent": true },
+    { "source": "/kontak-kami", "destination": "/kontak", "permanent": true },
+    { "source": "/tentang-kami", "destination": "/tentang", "permanent": true },
+    { "source": "/produk/maxxiroof", "destination": "/produk/maxxi", "permanent": true },
+    { "source": "/produk/promaxxi", "destination": "/produk/maxxi", "permanent": true },
+    { "source": "/area/bogor", "destination": "/area/kota-bogor", "permanent": true },
+    { "source": "/area/tangerang", "destination": "/area/kota-tangerang", "permanent": true },
+    { "source": "/area/bekasi", "destination": "/area/kota-bekasi", "permanent": true },
+    { "source": "/area/jakarta-:wilayah(selatan|timur|barat|utara|pusat)", "destination": "/area/jakarta", "permanent": true }
   ]
 }

@@ -2,7 +2,7 @@
 // Footer pola Andermatt: tagline besar + satu ajakan di kiri, kolom tautan bertajuk di kanan,
 // baris identitas, lalu baris legal. Latar gradasi gelap (pilihan Rama).
 import { getCollection } from 'astro:content';
-import { alamatLengkap, bisnis, waLink } from '../data/bisnis';
+import { alamatLengkap, bisnis, nomorTampil, waLink } from '../data/bisnis';
 import { layanan } from '../data/produk';
 import Logo from './Logo.astro';
 import ikonInstagram from '../assets/ikon/instagram.svg?raw';
@@ -73,7 +73,7 @@ const kolomId: Kolom = [
       { label: 'WhatsApp', href: waLink(waPesan), luar: true },
       { label: 'Email', href: `mailto:${bisnis.email}` },
       { label: 'Alamat & kontak', href: '/kontak' },
-      ...(bisnis.telepon ? [{ label: `Telepon +62 ${bisnis.telepon.slice(2, 5)}-${bisnis.telepon.slice(5, 9)}-${bisnis.telepon.slice(9)}`, href: `tel:+${bisnis.telepon}` }] : []),
+      ...(bisnis.telepon ? [{ label: `Telepon ${nomorTampil(bisnis.telepon)}`, href: `tel:+${bisnis.telepon}` }] : []),
     ],
   },
   {
@@ -92,7 +92,7 @@ const kolom = en ? kolomEn : kolomId;
   <div class="wrap kaki-atas">
     <div class="kaki-tagline">
       <p class="kaki-besar">{en ? 'Asphalt shingle roofs, installed right, from Jakarta.' : 'Atap yang masuk AKAL, untuk setiap proyek.'}</p>
-      <a class="kaki-aksi" href={en ? '/en/guides' : '/hitung'}>{en ? 'Read the guides' : 'Hitung estimasi biaya'}</a>
+      <a class="pill pill-tunas kaki-aksi" href={en ? '/en/guides' : '/hitung'}>{en ? 'Read the guides' : 'Hitung estimasi biaya'}</a>
     </div>
     <nav class="kaki-kolom" aria-label={en ? 'Footer links' : 'Tautan footer'}>
       {kolom.map((k) => (
@@ -144,11 +144,8 @@ const kolom = en ? kolomEn : kolomId;
   .kaki-atas { display: grid; gap: 3rem 4rem; grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 64rem) { .kaki-atas { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); } }
   .kaki-besar { font-size: var(--t-h1); font-weight: var(--bobot-judul); letter-spacing: -0.025em; line-height: 1.1; max-width: 16ch; text-wrap: balance; }
-  .kaki-aksi {
-    display: inline-block; margin-top: 1.25rem; font-size: var(--fs-16); font-weight: 500; color: var(--color-embun);
-    text-decoration: underline; text-decoration-color: var(--color-tunas); text-decoration-thickness: 2px; text-underline-offset: 0.4em;
-  }
-  .kaki-aksi:hover { color: var(--color-tunas); }
+  /* Footer = akhir 72 dari 81 halaman: ajakannya tombol pill 48 px, bukan tautan teks (Fitts + Peak-End, DECISIONS 126). */
+  .kaki-aksi { margin-top: 1.5rem; }
   .kaki-kolom { display: grid; gap: 2.75rem 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   @media (min-width: 48rem) { .kaki-kolom { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .kaki-judul { font-size: var(--fs-16); line-height: 1.4; font-weight: 500; color: var(--color-embun); padding-bottom: 0.15rem; }
@@ -182,5 +179,10 @@ const kolom = en ? kolomEn : kolomId;
     display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; font-size: var(--fs-14); line-height: 1.43; color: rgb(242 244 241 / 0.5);
   }
   @media (max-width: 47.99rem) { .kaki-besar { font-size: var(--hp-t2); } }
+  /* HP: tiap tautan footer setinggi 44 px supaya tidak salah pencet (Fitts). */
+  @media (max-width: 47.99rem) {
+    .kaki-kolom li + li { margin-top: 0; }
+    .kaki-kolom a { display: block; min-height: 44px; padding-block: 10px; } /* 24 px baris + 20 px = 44 px; block menjaga spasi "Telepon 0896…" */
+  }
   .kaki-nomor { white-space: nowrap; } /* nomor telepon tidak dipatah di tanda hubung (HP) */
 </style>

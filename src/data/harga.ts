@@ -244,20 +244,22 @@ export function estimasiPublik(luas: number, merek: Merek): Pick<Estimasi, 'perM
 }
 
 /** Rentang rupiah ringkas, satu format untuk semua permukaan: "Rp48–54 jt", "Rp380–430 rb", "Rp3,8 jt–12 jt" bila satuan beda. */
-export function kisaranRupiah([a, b]: readonly [number, number], desimal = 0): string {
-  if (a === b) return rupiahRingkas(a, desimal);
-  const x = rupiahRingkas(a, desimal), y = rupiahRingkas(b, desimal);
+// Satuan (Miller, DECISIONS 126): "rb/jt" hanya di angka besar kalkulator, chip, dan tabel sempit; teks berjalan
+// (kalimat, pesan WhatsApp, jawaban) memakai panjang = true → "ribu/juta". Rentang selalu "Rp380–430 ribu".
+export function kisaranRupiah([a, b]: readonly [number, number], desimal = 0, panjang = false): string {
+  if (a === b) return rupiahRingkas(a, desimal, panjang);
+  const x = rupiahRingkas(a, desimal, panjang), y = rupiahRingkas(b, desimal, panjang);
   const satuan = (s: string) => s.slice(s.lastIndexOf(' ') + 1);
   return `${satuan(x) === satuan(y) ? x.slice(0, x.lastIndexOf(' ')) : x}–${y.replace('Rp', '')}`;
 }
 
 /** desimal: angka di belakang koma untuk juta (publik 0 supaya mudah dibaca, internal 1). */
-export function rupiahRingkas(n: number, desimal = 1): string {
+export function rupiahRingkas(n: number, desimal = 1, panjang = false): string {
   if (n >= 1_000_000) {
     const jt = n / 1_000_000;
-    return `Rp${jt.toLocaleString('id-ID', { maximumFractionDigits: desimal })} jt`;
+    return `Rp${jt.toLocaleString('id-ID', { maximumFractionDigits: desimal })} ${panjang ? 'juta' : 'jt'}`;
   }
-  return `Rp${Math.round(n / 1000).toLocaleString('id-ID')} rb`;
+  return `Rp${Math.round(n / 1000).toLocaleString('id-ID')} ${panjang ? 'ribu' : 'rb'}`;
 }
 
 /** Rentang rupiah untuk tampilan besar: satu "Rp" dan satu satuan, misal { min: '41,4', max: '53,1', satuan: 'jt' }. */

@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { harga } from '../data/harga';
+import { harga, kisaranRupiah } from '../data/harga';
 import { bisnis, TAMPIL_PLAFON } from '../data/bisnis';
 
 interface Props {
@@ -30,7 +30,6 @@ const gambar = new URL(ogImage, Astro.site).href;
 // Alamat kantor (sementara) + area layanan eksplisit. Field yang belum ada datanya tidak ditulis.
 // Rentang harga terpasang per m² (termurah–termahal) untuk priceRange; dari data yang sama dengan kalkulator.
 const semuaTerpasang = Object.values(harga.merek).flatMap((m) => m.terpasang);
-const rb = (n: number) => `Rp${(n / 1000).toLocaleString('id-ID')} rb`;
 const organisasi = {
   '@context': 'https://schema.org',
   '@type': 'RoofingContractor',
@@ -38,7 +37,7 @@ const organisasi = {
   name: bisnis.nama,
   legalName: bisnis.namaLegal,
   description: bisnis.deskripsi,
-  priceRange: `${rb(Math.min(...semuaTerpasang))}–${rb(Math.max(...semuaTerpasang))} per m² terpasang`,
+  priceRange: `${kisaranRupiah([Math.min(...semuaTerpasang), Math.max(...semuaTerpasang)], 0, true)} per m² terpasang`,
   slogan: bisnis.tagline,
   url: siteUrl,
   email: bisnis.email,

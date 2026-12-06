@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { bisnis, waLink } from '../data/bisnis';
+import { bisnis, nomorTampil, waLink } from '../data/bisnis';
 import '../styles/halaman.css';
 import ikonInstagram from '../assets/ikon/instagram.svg?raw';
 import ikonTiktok from '../assets/ikon/tiktok.svg?raw';
@@ -12,7 +12,7 @@ import ikonThreads from '../assets/ikon/threads.svg?raw';
 const situs = new URL('/', Astro.site).href;
 const a = bisnis.alamat;
 const wa = bisnis.whatsapp;
-const waTampil = wa ? `+62 ${wa.slice(2, 5)}-${wa.slice(5, 9)}-${wa.slice(9)}` : null;
+const waTampil = wa ? nomorTampil(wa) : null;
 const alamatPenuh = `${a.jalan}, ${a.kelurahan}, ${a.kecamatan}, ${a.kota}, ${a.provinsi} ${a.kodePos}`;
 const peta = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(alamatPenuh)}`;
 // Akun sosial yang sudah ada (url terisi di bisnis.ts); nama akun sama di semua platform (@atapura.id, 4 Des 2026).

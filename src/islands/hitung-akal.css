@@ -50,12 +50,12 @@
 .stepper-btn:active { transform: scale(0.94); }
 .stepper-btn:disabled { opacity: 0.35; cursor: default; }
 .stepper-btn svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; fill: none; }
-.stepper-isi { display: inline-flex; align-items: baseline; gap: 0.2rem; padding-inline: 0.6rem; }
-.stepper-input { width: 3.6ch; text-align: right; font-size: 1.15rem; background: transparent; border: 0; outline: none; color: var(--color-tinta); caret-color: var(--color-pinus); font-family: inherit; }
+.stepper-isi { display: inline-flex; align-items: center; align-self: stretch; gap: 0.2rem; padding-inline: 0.6rem; cursor: text; }
+.stepper-input { width: calc(var(--digit, 3) * 1ch + 0.6ch); text-align: right; font-size: 1.15rem; background: transparent; border: 0; outline: none; color: var(--color-tinta); caret-color: var(--color-pinus); font-family: inherit; }
 .stepper-satuan { font-size: var(--fs-15); color: var(--color-lumut); }
 .stepper:focus-within { border-color: var(--color-pinus); }
 
-.slider { --p: 50%; position: relative; height: 40px; cursor: pointer; touch-action: none; border-radius: 999px; }
+.slider { --p: 50%; position: relative; height: 44px; cursor: pointer; touch-action: none; border-radius: 999px; }
 .slider::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 4px; margin-top: -2px; border-radius: 999px; background: var(--color-garis); }
 .slider-isi { position: absolute; left: 0; top: 50%; height: 4px; margin-top: -2px; width: var(--p); border-radius: 999px; background: var(--color-pinus); }
 .slider-jempol {
@@ -93,6 +93,11 @@
 .ha-spek-nama { font-size: var(--fs-14); color: var(--color-lumut); }
 .ha-seri { margin-top: 0.75rem; }
 .ha-luar { color: #8a5a12; }
+/* Luas di atas batas: batas estimasi terlihat, bukan diam-diam dipotong (Postel). */
+.ha-lebih { font-size: var(--fs-14); line-height: 1.45; color: #8a5a12; padding: 0.7rem 0.9rem; border-radius: 12px; background: rgb(138 90 18 / 0.08); }
+.ha-lebih a { color: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 0.2em; }
+.hitung-terkirim { color: var(--color-embun); }
+.hitung-terkirim a { color: var(--color-tunas); text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* Slip: kebutuhan material → harga terpasang per m² → pembayaran */
 .ha-butuh { display: grid; margin-top: 0.6rem; border-top: 1px solid rgb(242 244 241 / 0.16); }
@@ -139,13 +144,12 @@
   .ha-bantu { font-size: var(--fs-13); }
   .ha-opsional { font-size: var(--fs-13); }
   .stepper { padding: 2px; border-radius: 12px; }
-  .stepper-btn { position: relative; width: 38px; height: 38px; border-radius: 10px; }
-  .stepper-btn::after { content: ''; position: absolute; inset: -3px; }
+  .stepper-btn { width: 44px; height: 44px; border-radius: 10px; }
   .stepper-btn svg { width: 14px; height: 14px; }
   .stepper-isi { padding-inline: 0.45rem; }
-  .stepper-input { width: 3.3ch; font-size: 1rem; /* 16 px: di bawahnya iPhone memperbesar layar saat diketuk */ }
+  .stepper-input { width: calc(var(--digit, 3) * 1ch + 0.3ch); font-size: 1rem; /* 16 px: di bawahnya iPhone memperbesar layar saat diketuk */ }
   .stepper-satuan { font-size: var(--fs-13); }
-  .slider { height: 32px; }
+  .slider { height: 44px; /* area sentuh jempol 44 px; garis & jempol tetap kecil */ }
   .slider-jempol { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
   .segmen { gap: 6px; }
   .segmen-btn { min-height: 40px; padding: 0 0.85rem; border-radius: 10px; font-size: var(--fs-14); }

@@ -1,7 +1,7 @@
 ---
 judul: 'Underlayer atap bitumen: fungsi, jenis, tebal, dan harga per m²'
 ringkasan: 'Underlayer menahan air yang lolos dari sela genteng aspal. Jenis, tebal, sambungan per kemiringan menurut panduan CTI, dan harga per m² di Jabodetabek.'
-jawaban: 'Underlayer atap bitumen adalah lapis kedap air di antara papan alas dan genteng aspal. Panduan CTI memasangnya di semua kemiringan, dengan sambungan tumpang 150 mm untuk atap 10–15° dan 100 mm di atas 15°. Harga Atapura untuk underlayer self-adhesive Rp600 rb per roll 10 m², atau sekitar Rp60 rb/m² sebelum dikurangi sambungan.'
+jawaban: 'Underlayer atap bitumen adalah lapis kedap air di antara papan alas dan genteng aspal. Panduan CTI memasangnya di semua kemiringan, dengan sambungan tumpang 150 mm untuk atap 10–15° dan 100 mm di atas 15°. Harga Atapura untuk underlayer self-adhesive Rp600 ribu per roll 10 m², atau sekitar Rp60 ribu/m² sebelum dikurangi sambungan.'
 kategori: 'Pemasangan'
 terbit: 2026-11-25
 diperbarui: 2026-11-25
@@ -11,7 +11,7 @@ faq:
   - q: 'Underlayer atap bitumen wajib atau tidak?'
     a: 'Untuk genteng aspal, ya. Panduan pemasangan CTI menempatkan underlayment sebagai langkah tetap di semua kemiringan yang diizinkan, dan asosiasi pabrikan atap aspal AS (ARMA) menyebut genteng aspal sebaiknya tidak dipasang langsung di atas papan. Yang berbeda per kemiringan hanya lebar sambungannya.'
   - q: 'Berapa harga underlayer atap bitumen per m²?'
-    a: 'Harga Atapura per 20 November 2026 di Jabodetabek: underlayer self-adhesive Rp600 rb per roll 10 m², sekitar Rp60 rb/m². Setelah dikurangi sambungan 100–150 mm, biaya nyata per m² atap sekitar Rp67–71 rb. Membran torching Rp700 rb per roll 10 m², sekitar Rp70 rb/m².'
+    a: 'Harga Atapura per 20 November 2026 di Jabodetabek: underlayer self-adhesive Rp600 ribu per roll 10 m², sekitar Rp60 ribu/m². Setelah dikurangi sambungan 100–150 mm, biaya nyata per m² atap sekitar Rp67–71 ribu. Membran torching Rp700 ribu per roll 10 m², sekitar Rp70 ribu/m².'
   - q: 'Berapa tebal underlayer untuk atap bitumen?'
     a: 'Lembar spesifikasi CTI UnderMaster tidak mencantumkan tebal. Underlayer self-adhesive yang Atapura sediakan tebalnya 1–1,5 mm, dan membran torching 2–4 mm. Lebar sambungan dan papan yang kering saat ditempel sama pentingnya dengan tebal.'
   - q: 'Apakah underlayer bisa ditempel di atas GRC?'
@@ -99,9 +99,9 @@ Harga Atapura per 20 November 2026, Jabodetabek:
 
 "Underlayer" di tabel adalah underlayer self-adhesive, "Membran" adalah membran torching.
 
-Angka per m² di atas dihitung dari luas gulungan. Di atap, tiap sambungan memakan 100–150 mm dari lebar gulungan 1 m, jadi luas yang benar-benar tertutup lebih kecil. Biaya nyata underlayer per m² atap sekitar Rp67 rb untuk sambungan 100 mm dan Rp71 rb untuk sambungan 150 mm, belum termasuk sisa potongan di jurai dan tepi.
+Angka per m² di atas dihitung dari luas gulungan. Di atap, tiap sambungan memakan 100–150 mm dari lebar gulungan 1 m, jadi luas yang benar-benar tertutup lebih kecil. Biaya nyata underlayer per m² atap sekitar Rp67 ribu untuk sambungan 100 mm dan Rp71 ribu untuk sambungan 150 mm, belum termasuk sisa potongan di jurai dan tepi.
 
-Bila Atapura yang memasang, underlayer atau membran torching sudah masuk dalam harga terpasang, bersama multiplek 12 mm atau GRC 9 mm, flashing U, paku, skrup, dan jasa pasang. Untuk CTI kisarannya Rp400–450 rb/m². Rincian komponen lain ada di [harga atap bitumen per m²](/panduan/harga-atap-bitumen-per-m2).
+Bila Atapura yang memasang, underlayer atau membran torching sudah masuk dalam harga terpasang, bersama multiplek 12 mm atau GRC 9 mm, flashing U, paku, skrup, dan jasa pasang. Untuk CTI kisarannya Rp400–450 ribu/m². Rincian komponen lain ada di [harga atap bitumen per m²](/panduan/harga-atap-bitumen-per-m2).
 
 ## Underlayer atap bitumen wajib atau tidak?
 

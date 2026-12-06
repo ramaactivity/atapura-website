@@ -9,13 +9,13 @@ import { Image } from 'astro:assets';
 import Bulat from '../../components/BulatWarna.astro';
 import { produk, LINI, namaLengkap, rentangProduk, fotoWarna } from '../../data/produk';
 import { aksesoris } from '../../data/aksesoris';
-import { bisnis } from '../../data/bisnis';
+import { bisnis, nomorTampil } from '../../data/bisnis';
 import { asalMerek } from '../../data/mitra';
 
 const rp = (n: number) => `Rp${n.toLocaleString('id-ID')}`;
 const rentang = (r: readonly [number, number] | null) => (r ? `Rp${(r[0] / 1000).toLocaleString('id-ID')}–${(r[1] / 1000).toLocaleString('id-ID')} ribu per m²` : '—');
 const tanggal = new Date(`${harga.berlakuSejak}T00:00:00+07:00`).toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
-const wa = bisnis.whatsapp ? `0${bisnis.whatsapp.slice(2, 5)}-${bisnis.whatsapp.slice(5, 9)}-${bisnis.whatsapp.slice(9)}` : '';
+const wa = bisnis.whatsapp ? nomorTampil(bisnis.whatsapp) : '';
 const alamat = `${bisnis.alamat.jalan}, ${bisnis.alamat.kecamatan}, ${bisnis.alamat.kota}, ${bisnis.alamat.provinsi} ${bisnis.alamat.kodePos}`;
 const garansiPasang = bisnis.garansiPemasanganTahun ? `${bisnis.garansiPemasanganTahun} tahun` : null;
 const bersih = (t: string) => t.replace(/\s*Spesifikasi teknis menunggu dokumen resmi\.?/g, '').replace(/\s*Syarat garansi pabrik menunggu dokumen resmi\.?/g, '').trim();

@@ -1,6 +1,6 @@
 ---
 judul: 'Harga atap bitumen per m² 2026: genteng saja vs terpasang'
-ringkasan: 'Genteng aspal Rp145–155 rb/m², terpasang Rp380–450 rb/m² untuk Maxxi, Javabitumen, CTI; Victory dan Tegola lebih tinggi. Isi angkanya di Jabodetabek.'
+ringkasan: 'Genteng aspal Rp145–155 ribu/m², terpasang Rp380–450 ribu/m² untuk Maxxi, Javabitumen, CTI; Victory dan Tegola lebih tinggi. Isi angkanya di Jabodetabek.'
 jawaban: 'Di Jabodetabek, genteng aspal Maxxi, Javabitumen, dan CTI berkisar Rp145–155 ribu per m². Terpasang lengkap dengan alas multiplek, lapis kedap air, flashing, dan jasa pasang, kisarannya Rp380–450 ribu per m². Victory terpasang Rp500–550 ribu dan Tegola Rp700–750 ribu per m². Rangka baru dihitung terpisah.'
 kategori: 'Biaya'
 terbit: 2026-11-03
@@ -34,7 +34,7 @@ Kalau Anda membandingkan dengan harga per lembar atau per pack di toko, konversi
 | Victory | Rp200–220 rb/m² | Rp500–550 rb/m² |
 | Tegola | Rp420 rb/m² | Rp700–750 rb/m² |
 
-*Spek standar: alas multiplek 12 mm, underlayer self-adhesive, flashing, paku dan skrup, jasa pasang. Di atas rangka yang sudah ada. Victory: Rp200 rb seri Standar, Rp220 rb seri Two Tone. Tegola: harga seri Premium; seri lain berbeda, tanyakan lewat WhatsApp.
+*Spek standar: alas multiplek 12 mm, underlayer self-adhesive, flashing, paku dan skrup, jasa pasang. Di atas rangka yang sudah ada. Victory: Rp200 ribu seri Standar, Rp220 ribu seri Two Tone. Tegola: harga seri Premium; seri lain berbeda, tanyakan lewat WhatsApp.
 
 Contoh: atap rumah 100 m² dengan CTI berarti sekitar **Rp40–45 juta** terpasang. Dengan Maxxi atau Javabitumen, sekitar **Rp38–43 juta**. Victory sekitar **Rp50–55 juta**, Tegola sekitar **Rp70–75 juta**.
 

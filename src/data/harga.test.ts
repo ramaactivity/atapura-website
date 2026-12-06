@@ -75,4 +75,6 @@ assert.equal(kisaranRupiah([48_000_000, 54_000_000]), 'Rp48–54 jt');
 assert.equal(kisaranRupiah([380_000, 430_000]), 'Rp380–430 rb');
 assert.equal(kisaranRupiah([800_000, 1_200_000], 1), 'Rp800 rb–1,2 jt');
 assert.equal(kisaranRupiah([45_600_000, 45_600_000], 1), 'Rp45,6 jt');
+assert.equal(kisaranRupiah([380_000, 430_000], 0, true), 'Rp380–430 ribu');
+assert.equal(kisaranRupiah([800_000, 1_200_000], 1, true), 'Rp800 ribu–1,2 juta');
 console.log('harga.test ok', e.perM2, e.total);

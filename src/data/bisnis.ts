@@ -119,6 +119,10 @@ export const bisnis = {
   pendiri: ['Ramadan Saputra'],
 } as const;
 
+// Nomor tampil satu bentuk (Miller, DECISIONS 126): halaman Indonesia 0896-1138-4767 (cara orang menyimpan nomor),
+// halaman /en +62 896-1138-4767. Tautan tel:/wa.me tetap memakai angka mentah di bisnis.whatsapp/telepon.
+export const nomorTampil = (n: string, en = false) => `${en ? '+62 ' : '0'}${n.slice(2, 5)}-${n.slice(5, 9)}-${n.slice(9)}`;
+
 export function waLink(pesan: string): string {
   const teks = encodeURIComponent(pesan);
   return bisnis.whatsapp ? `https://wa.me/${bisnis.whatsapp}?text=${teks}` : `https://wa.me/?text=${teks}`;
