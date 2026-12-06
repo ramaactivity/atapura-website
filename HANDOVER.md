@@ -44,6 +44,10 @@
 - `docs/riset/audit-hick-law-2026-12-06.md`: audit Hick's Law. Prioritas 1 = menu HP 14 pilihan (2 kembar) + 5 chip merek kalkulator
   tanpa kelas harga; prioritas 2 = footer kembar, urutan area, Panduan tanpa titik mulai. ✅ Dikerjakan 6 Des (DECISIONS 125);
   "Mulai dari sini" di /panduan diganti manual (`MULAI`) bila data GSC berubah.
+- `docs/riset/audit-fitts-miller-postel-peakend-2026-12-06.md` (dasar: PDF Rama "Enam Hukum Desain"): prioritas 1 = kontrol kalkulator
+  < 44 px, luas >999/>400 m² dibaca salah diam-diam, alamat tebakan 404 (/beranda, /harga, /area/bogor…), tombol footer 23 px.
+  Prioritas 2 = penutup artikel, tanda setelah kirim WA, format nomor & satuan harga, baris merek halaman kota, kelompok
+  aksesoris. Belum dikerjakan, menunggu Rama.
 
 ## Terbaru (5 Desember 2026) — audit SEO & GEO
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;
