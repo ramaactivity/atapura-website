@@ -1,0 +1,78 @@
+---
+// Kartu layanan berfoto (acuan Forma Casa & Logamax, DECISIONS 086), dipakai beranda dan /produk (DECISIONS 123).
+// Daftar layanan = src/data/produk.ts (sinkron dengan Ops). Layanan berfoto jadi kartu; "Jasa pasang saja" jadi baris
+// kecil di bawahnya. HP: kartu digeser ke samping, kartu berikutnya mengintip di tepi.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { layanan as daftarLayanan } from '../data/produk';
+import fotoPasangBaru from '../../assets/gambar/magnific/artikel-tukang-pasang-3x2.jpg';
+import fotoGantiAtap from '../../assets/gambar/magnific/ganti-atap-per-bagian-3x2.jpg';
+import fotoRangka from '../../assets/gambar/magnific/penerapan-rangka-rumah-baru-3x2.jpg';
+import fotoMaterial from '../../assets/gambar/magnific/pricelist-material-lengkap.jpg';
+
+interface Props { asal: string }
+const { asal } = Astro.props;
+const fotoLayanan: Partial<Record<string, { src: ImageMetadata; alt: string }>> = {
+  'atap-baru': { src: fotoPasangBaru, alt: 'Ilustrasi tukang memasang genteng aspal di atap rumah baru' },
+  'ganti-atap': { src: fotoGantiAtap, alt: 'Ilustrasi tukang mengganti atap rumah dua lantai dengan genteng aspal' },
+  rangka: { src: fotoRangka, alt: 'Ilustrasi rumah baru dengan rangka atap baja ringan' },
+  material: { src: fotoMaterial, alt: 'Ilustrasi material atap lengkap: genteng aspal, alas, underlayment, dan aksesoris' },
+};
+const layanan = daftarLayanan.flatMap((l) => { const f = fotoLayanan[l.ikon]; return f ? [{ judul: l.nama, teks: l.isi, href: l.href, foto: f.src, alt: f.alt }] : []; });
+const jasaSaja = daftarLayanan.find((l) => l.ikon === 'jasa');
+---
+
+<ul class="lyn-daftar">
+  {layanan.map((l) => (
+    <li>
+      <a class="lyn-kartu" href={l.href}>
+        <Image class="lyn-foto" src={l.foto} alt={l.alt} widths={[400, 540, 720, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 45vw, 78vw" loading="lazy" />
+        <span class="lyn-isi">
+          <span class="lyn-judul">{l.judul}</span>
+          <span class="lyn-teks">{l.teks}</span>
+        </span>
+        <span class="lyn-panah" aria-hidden="true">→</span>
+      </a>
+    </li>
+  ))}
+</ul>
+{jasaSaja && <p class="lyn-catatan">Material sudah ada? <a class="lyn-wa" href={jasaSaja.href} target="_blank" rel="noopener" data-wa={asal}>Tanya {jasaSaja.nama.toLowerCase()}</a></p>}
+
+<style>
+  .lyn-daftar { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+  .lyn-kartu {
+    position: relative; display: flex; flex-direction: column; height: 100%; padding: 8px; border-radius: 1.25rem;
+    background: var(--color-putih); color: var(--color-tinta); text-decoration: none;
+    box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 14px 30px -18px rgb(16 35 30 / 0.28);
+    transition: box-shadow 300ms var(--ease-out), transform 300ms var(--ease-out);
+  }
+  .lyn-kartu :global(.lyn-foto) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 0.85rem; }
+  .lyn-isi { display: grid; gap: 0.4rem; padding: 1rem 0.6rem 3.6rem; }
+  .lyn-judul { font-family: var(--font-merek); font-size: var(--t-title); font-weight: var(--bobot-judul-kartu); letter-spacing: -0.006em; line-height: 1.4; }
+  .lyn-teks { font-size: var(--fs-15); line-height: 1.5; color: var(--color-lumut); }
+  .lyn-panah {
+    position: absolute; right: 0.9rem; bottom: 0.9rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+    box-shadow: inset 0 0 0 1px var(--color-garis); color: var(--color-pinus); font-size: var(--fs-16);
+    transition: background-color 250ms, color 250ms, transform 250ms var(--ease-out);
+  }
+  .lyn-kartu:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
+  @media (hover: hover) and (pointer: fine) {
+    .lyn-kartu:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 22px 40px -20px rgb(16 35 30 / 0.4); }
+    .lyn-kartu:hover .lyn-panah { background: var(--color-pinus); color: var(--color-tunas); box-shadow: none; }
+  }
+  /* Aksi WhatsApp tanpa panah (aturan tautan global.css). */
+  .lyn-wa { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: var(--color-pinus); text-decoration: underline; text-decoration-color: rgb(16 35 30 / 0.35); text-underline-offset: 0.25em; }
+  .lyn-catatan { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; margin-top: 0.75rem; font-size: var(--fs-15); color: var(--color-lumut); }
+  @media (min-width: 48rem) { .lyn-daftar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .lyn-daftar { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 47.99rem) {
+    .lyn-daftar {
+      grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; gap: 10px;
+      overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
+      margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 10px; scroll-padding-inline: var(--gutter);
+    }
+    .lyn-daftar::-webkit-scrollbar { display: none; }
+    .lyn-daftar li { scroll-snap-align: start; }
+    .lyn-judul { font-size: var(--hp-t4); }
+  }
+</style>

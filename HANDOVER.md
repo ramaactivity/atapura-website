@@ -34,6 +34,11 @@
 
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
+
+## Terbaru (6 Desember 2026) — /produk dibuka dengan Layanan (DECISIONS 123)
+- Rama minta layanan paling atas & lebih menarik. /produk kini: Layanan (kartu berfoto, komponen `LayananFoto.astro` yang sama dengan
+  beranda) → Atap bitumen → Rangka → Aksesoris. `IkonLayanan.astro` dihapus. Beranda tampil identik.
+
 ## Terbaru (5 Desember 2026) — audit SEO & GEO
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;
   0/27 di 10 besar, sumber AI = Instagram/YouTube/TikTok/marketplace; 64% kunjungan 30 hari = tim sendiri (23–25 Nov) + ±38 bot,
@@ -206,7 +211,7 @@ Kalkulator: spek pendukung + harga terpasang/m² (qty material hanya di `/intern
 ## Lini plafon & rangka, katalog ala toko online, tipografi hibrida (DECISIONS 044–046) — ✅ live 18 Nov 2026
 - Rangka baja ringan per merek (Taso Rp230 rb, Hi-Steel Rp200 rb, K-Steel Rp195 rb per m² terpasang; jasa saja Rp55 rb) — `/produk/rangka-baja-ringan`, kalkulator internal pilih merek, publik "Rp195–230 rb".
 - Plafon PVC Shunda (Rp300–370 rb/m²) & Javafon (= "Java Plafon", Rp200–260 rb/m²) — `/produk/shunda`, `/produk/javafon`; motif = nama + kode resmi (dilipat), garansi pasang 1 th; garansi material "sesuai ketentuan pabrik" (angka 10 th dicabut sementara, DECISIONS 047). Kalkulator punya langkah Atap/Plafon; `/?merek=X#hitung` memilih merek.
-- `produk.ts`: `lini` (atap/plafon/rangka), `LINI`, `atribut`, helper `sampulProduk`/`rentangProduk`/`namaLengkap`/`fotoWarna`. Komponen `KartuProduk` (katalog berfoto) & `IkonLayanan`. Riset: `docs/riset/plafon-merek-kompetitor.md`, `rangka-baja-ringan.md`, `ux-ecommerce-katalog.md` (saran 2, 4, 6, 11, 12 belum dikerjakan: galeri di hero merek, tab bar HP sadar halaman, swatch mini di kartu, swatch bisa diketuk, tabel spek seragam).
+- `produk.ts`: `lini` (atap/plafon/rangka), `LINI`, `atribut`, helper `sampulProduk`/`rentangProduk`/`namaLengkap`/`fotoWarna`. Komponen `KartuProduk` (katalog berfoto) & `LayananFoto` (kartu layanan berfoto, beranda + /produk; `IkonLayanan` dihapus DECISIONS 123). Riset: `docs/riset/plafon-merek-kompetitor.md`, `rangka-baja-ringan.md`, `ux-ecommerce-katalog.md` (saran 2, 4, 6, 11, 12 belum dikerjakan: galeri di hero merek, tab bar HP sadar halaman, swatch mini di kartu, swatch bisa diketuk, tabel spek seragam).
 - Font: Public Sans (judul & teks besar) + Inter (teks kecil), sama di semua perangkat. SF Pro dilarang lisensi. Daftar teks besar non-judul di `global.css` (`--font-merek`).
 - Magnific: saldo ±1.141 kredit (paket Plus) — hemat; log di `docs/magnific-log.md`.
 - **Atapura Ops perlu menyalin**: rangka per merek (ganti 220 rb di resep), lini Plafon (Shunda/Javafon, harga terpasang, termasuk/tidak termasuk, garansi 10 th/1 th), `pekerjaan` lead tambah plafon. Prompt pembuka untuk sesi Ops ada di laporan 18 Nov.

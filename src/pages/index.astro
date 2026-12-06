@@ -12,15 +12,12 @@ import heroHp from '../../assets/gambar/magnific/hero-hp.jpg';
 import kafe from '../../assets/gambar/magnific/segmen-kafe-3x2.jpg';
 import ikonWhatsapp from '../assets/ikon/whatsapp.svg?raw';
 import terasHujan from '../../assets/gambar/magnific/faq-teras-hujan-16x9.jpg';
-import fotoPasangBaru from '../../assets/gambar/magnific/artikel-tukang-pasang-3x2.jpg';
-import fotoGantiAtap from '../../assets/gambar/magnific/ganti-atap-per-bagian-3x2.jpg';
-import fotoRangka from '../../assets/gambar/magnific/penerapan-rangka-rumah-baru-3x2.jpg';
-import fotoMaterial from '../../assets/gambar/magnific/pricelist-material-lengkap.jpg';
 import '../styles/desktop.css';
 import { bisnis, waLink } from '../data/bisnis';
 import { bagianRentang, estimasiPublik, harga, rentangRangka, tanggalPanjang, type Merek } from '../data/harga';
 import LogoKlien from '../components/LogoKlien.astro';
-import { produk, layanan as daftarLayanan, sampulProduk } from '../data/produk';
+import { produk, sampulProduk } from '../data/produk';
+import LayananFoto from '../components/LayananFoto.astro';
 
 // Kartu contoh hitungan di hero desktop: angka dihitung dari rumus yang sama dengan kalkulator (satu sumber).
 const contohHitung = ([['Rumah satu lantai', 90, 'Maxxi'], ['Rumah dua lantai', 120, 'CTI'], ['Villa', 180, 'Javabitumen']] as const).map(([jenis, luas, merek]) => {
@@ -59,16 +56,6 @@ const langkah = [
   { nama: 'Serah terima', isi: 'Hasil diperiksa bersama, lalu garansi pemasangan mulai berjalan.' },
 ];
 
-// Kartu layanan beranda = daftar layanan bersama (src/data/produk.ts, sinkron dengan Ops). Kartu berfoto untuk layanan
-// yang punya foto; "Jasa pasang saja" tampil sebagai baris kecil di bawah kartu.
-const fotoLayanan: Partial<Record<string, { src: ImageMetadata; alt: string }>> = {
-  'atap-baru': { src: fotoPasangBaru, alt: 'Ilustrasi tukang memasang genteng aspal di atap rumah baru' },
-  'ganti-atap': { src: fotoGantiAtap, alt: 'Ilustrasi tukang mengganti atap rumah dua lantai dengan genteng aspal' },
-  rangka: { src: fotoRangka, alt: 'Ilustrasi rumah baru dengan rangka atap baja ringan' },
-  material: { src: fotoMaterial, alt: 'Ilustrasi material atap lengkap: genteng aspal, alas, underlayment, dan aksesoris' },
-};
-const layanan = daftarLayanan.flatMap((l) => { const f = fotoLayanan[l.ikon]; return f ? [{ judul: l.nama, teks: l.isi, href: l.href, foto: f.src, alt: f.alt }] : []; });
-const jasaSaja = daftarLayanan.find((l) => l.ikon === 'jasa');
 // Harga terpasang termurah dari data Ops (ikut berubah otomatis).
 const hargaMulai = Math.min(...Object.values(harga.merek).map((m) => m.terpasang[0])) / 1000;
 
@@ -254,22 +241,7 @@ const faqSchema = {
           <div class="kepala-judul"><p class="label-bagian">Layanan</p><h2 id="judul-layanan" class="judul-besar judul-dua">Solusi layanan atap bitumen <span class="miring">sesuai kebutuhan proyek Anda.</span></h2></div>
           <p class="lead">Semua kebutuhan material dan pemasangan dalam satu pintu.</p>
         </div>
-        <!-- Deret kartu berfoto (acuan Forma Casa & Logamax, DECISIONS 086); HP digeser ke samping. -->
-        <ul class="lyn-daftar">
-          {layanan.map((l) => (
-            <li>
-              <a class="lyn-kartu" href={l.href}>
-                <Image class="lyn-foto" src={l.foto} alt={l.alt} widths={[400, 540, 720, 960]} sizes="(min-width: 64rem) 25vw, (min-width: 48rem) 45vw, 78vw" loading="lazy" />
-                <span class="lyn-isi">
-                  <span class="lyn-judul">{l.judul}</span>
-                  <span class="lyn-teks">{l.teks}</span>
-                </span>
-                <span class="lyn-panah" aria-hidden="true">→</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-        {jasaSaja && <p class="lyn-catatan">Material sudah ada? <a class="lyn-wa" href={jasaSaja.href} target="_blank" rel="noopener" data-wa="jasa-saja">Tanya {jasaSaja.nama.toLowerCase()}</a></p>}
+        <LayananFoto asal="jasa-saja" />
         <div id="layanan-proyek" class="lyn-pita">
           <div>
             <p class="lyn-pita-label">Untuk perusahaan</p>
@@ -711,30 +683,6 @@ const faqSchema = {
   }
 
   /* Layanan: kartu berfoto (acuan Forma Casa), pita gelap perusahaan di bawahnya (acuan Logamax). */
-  .lyn-daftar { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
-  .lyn-kartu {
-    position: relative; display: flex; flex-direction: column; height: 100%; padding: 8px; border-radius: 1.25rem;
-    background: var(--color-putih); color: var(--color-tinta); text-decoration: none;
-    box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 14px 30px -18px rgb(16 35 30 / 0.28);
-    transition: box-shadow 300ms var(--ease-out), transform 300ms var(--ease-out);
-  }
-  .lyn-kartu :global(.lyn-foto) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 0.85rem; }
-  .lyn-isi { display: grid; gap: 0.4rem; padding: 1rem 0.6rem 3.6rem; }
-  .lyn-judul { font-family: var(--font-merek); font-size: var(--t-title); font-weight: var(--bobot-judul-kartu); letter-spacing: -0.006em; line-height: 1.4; }
-  .lyn-teks { font-size: var(--fs-15); line-height: 1.5; color: var(--color-lumut); }
-  .lyn-panah {
-    position: absolute; right: 0.9rem; bottom: 0.9rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%;
-    box-shadow: inset 0 0 0 1px var(--color-garis); color: var(--color-pinus); font-size: var(--fs-16);
-    transition: background-color 250ms, color 250ms, transform 250ms var(--ease-out);
-  }
-  .lyn-kartu:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
-  @media (hover: hover) and (pointer: fine) {
-    .lyn-kartu:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 22px 40px -20px rgb(16 35 30 / 0.4); }
-    .lyn-kartu:hover .lyn-panah { background: var(--color-pinus); color: var(--color-tunas); box-shadow: none; }
-  }
-  /* Aksi WhatsApp tanpa panah (aturan tautan global.css). */
-  .lyn-wa { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: var(--color-pinus); text-decoration: underline; text-decoration-color: rgb(16 35 30 / 0.35); text-underline-offset: 0.25em; }
-  .lyn-catatan { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; margin-top: 0.75rem; font-size: var(--fs-15); color: var(--color-lumut); }
   .lyn-pita {
     display: grid; gap: 1.25rem; margin-top: 12px; padding: 1.75rem; border-radius: 1.25rem;
     background: var(--color-pinus); color: var(--color-embun); --tautan: var(--color-embun);
@@ -744,11 +692,7 @@ const faqSchema = {
   .lyn-pita-teks { margin-top: 0.4rem; max-width: 52ch; font-size: var(--fs-15); color: var(--embun-redup); }
   .lyn-pita-aksi { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
   @media (min-width: 48rem) {
-    .lyn-daftar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .lyn-pita { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 2rem 2.25rem; }
-  }
-  @media (min-width: 64rem) {
-    .lyn-daftar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
 
 
@@ -1085,15 +1029,6 @@ const faqSchema = {
     .hero-bukti svg { width: 0.95rem; height: 0.95rem; color: var(--color-tunas); stroke-width: 1.9; }
     .ilustrasi { bottom: auto; top: calc(64px + env(safe-area-inset-top)); right: var(--gutter); font-size: var(--fs-13); opacity: 0.7; }
 
-    /* Layanan HP: kartu digeser ke samping (pola aplikasi), kartu berikutnya mengintip di tepi. */
-    .lyn-daftar {
-      grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; gap: 10px;
-      overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
-      margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 10px; scroll-padding-inline: var(--gutter);
-    }
-    .lyn-daftar::-webkit-scrollbar { display: none; }
-    .lyn-daftar li { scroll-snap-align: start; }
-    .lyn-judul { font-size: var(--hp-t4); }
     .lyn-pita { padding: 1.4rem; }
     .lyn-pita-judul { font-size: var(--hp-t3); line-height: 1.4; letter-spacing: -0.006em; }
 

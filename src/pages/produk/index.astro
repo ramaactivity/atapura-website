@@ -4,7 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { LINI, produk, layanan, type Lini } from '../../data/produk';
 import KartuProduk from '../../components/KartuProduk.astro';
-import IkonLayanan from '../../components/IkonLayanan.astro';
+import LayananFoto from '../../components/LayananFoto.astro';
 import { TAMPIL_PLAFON, waLink } from '../../data/bisnis';
 import { aksesoris, rupiah } from '../../data/aksesoris';
 import { harga } from '../../data/harga';
@@ -51,11 +51,17 @@ const schema = [
           <p class="pk-lead">{TAMPIL_PLAFON ? 'Atap bitumen, plafon PVC, dan rangka baja ringan' : 'Atap bitumen dan rangka baja ringan'} dari merek yang kami pasang sendiri. Harga terpasang per m² tertulis di tiap produk.</p>
         </div>
         <nav class="lompat" aria-label="Lompat ke jenis produk">
+          <a href="#judul-layanan">Layanan<span>{layanan.length}</span></a>
           {kelompok.map(({ l, daftar }) => <a href={`#judul-${l}`}>{LINI[l].nama}<span>{daftar.length}</span></a>)}
           <a href="#judul-aksesoris">Aksesoris<span>{aksesoris.length}</span></a>
-          <a href="#judul-layanan">Layanan<span>{layanan.length}</span></a>
         </nav>
       </div>
+
+      <!-- Layanan dulu, baru produk (Rama 6 Des 2026, DECISIONS 123): orang datang membawa pekerjaan, merek dipilih sesudahnya. -->
+      <section aria-labelledby="judul-layanan" class="pk-layanan">
+        <h2 id="judul-layanan" class="pk-h2">Layanan</h2>
+        <LayananFoto asal="jasa-saja-produk" />
+      </section>
 
       {kelompok.map(({ l, daftar }) => (
       <section aria-labelledby={`judul-${l}`} class="pk-lini">
@@ -79,20 +85,8 @@ const schema = [
         </ul>
         <p class="pk-catatan">Harga material per satuan; rangka sudah dengan pasang. Papan alas, lapis kedap, flashing, paku, dan skrup sudah termasuk di harga terpasang atap. <a href="/produk/aksesoris">Lihat ukuran dan fungsinya</a></p>
       </section>
-
-      <section aria-labelledby="judul-layanan" class="pk-layanan">
-        <h2 id="judul-layanan" class="pk-h2">Layanan</h2>
-        <ul class="layanan">
-          {layanan.map((l) => (
-            <li><a href={l.href}>
-              <span class="layanan-ikon"><IkonLayanan nama={l.ikon} /></span>
-              <span class="layanan-teks"><b>{l.nama}</b><span>{l.isi}</span></span>
-              <span class="layanan-panah" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m8 5 5 5-5 5" /></svg></span>
-            </a></li>
-          ))}
-        </ul>
         <a class="pill pill-tunas pk-wa" href={waLink(TAMPIL_PLAFON ? 'Halo Atapura, saya mau tanya soal atap, plafon, atau rangka baja ringan.' : 'Halo Atapura, saya mau tanya soal atap atau rangka baja ringan.')} target="_blank" rel="noopener" data-wa="produk-indeks">Tanya lewat WhatsApp</a>
-      </section>
+
     </div>
   </main>
   <Footer />
@@ -134,37 +128,9 @@ const schema = [
     .ak a:hover { transform: translateY(-2px); box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 18px 34px -22px rgb(16 35 30 / 0.45); }
   }
   .pk-catatan a { color: var(--color-pinus); text-underline-offset: 3px; }
-  .pk-layanan { margin-top: 4.5rem; }
-  /* Kartu layanan = baris ala aplikasi di semua lebar: ikon, teks singkat, tanda masuk. */
-  .layanan { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); margin-top: 1.25rem; }
-  .layanan a {
-    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.9rem; height: 100%;
-    padding: 0.9rem 1rem 0.9rem 0.9rem; border-radius: 16px; background: var(--color-putih); color: inherit; text-decoration: none;
-    box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 10px 24px -20px rgb(16 35 30 / 0.3);
-    transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out);
-  }
-  .layanan-ikon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 14px; background: var(--color-embun); color: var(--color-pinus); transition: background-color 300ms, color 300ms; }
-  .layanan-ikon :global(.ikon-layanan) { width: 1.6rem; height: 1.6rem; }
-  .layanan-teks { display: grid; gap: 0.15rem; }
-  .layanan-teks b { font-size: var(--fs-16); font-weight: 500; letter-spacing: -0.015em; line-height: 1.3; }
-  .layanan-teks span { color: var(--color-lumut); font-size: var(--fs-14); line-height: 1.4; }
-  .layanan-panah { display: grid; place-items: center; width: 1.25rem; color: var(--color-lumut); transition: color 300ms, transform 420ms var(--ease-out); }
-  .layanan-panah svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .layanan a:active { transform: scale(0.98); }
-  .layanan a:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
-  @media (hover: hover) and (pointer: fine) {
-    .layanan a:hover { transform: translateY(-2px); box-shadow: 0 1px 2px rgb(16 35 30 / 0.06), 0 18px 34px -22px rgb(16 35 30 / 0.45); }
-    .layanan a:hover .layanan-ikon { background: var(--color-pinus); color: var(--color-tunas); }
-    .layanan a:hover .layanan-panah { color: var(--color-pinus); transform: translateX(2px); }
-  }
-  @media (max-width: 47.99rem) {
-    .layanan { gap: 0.5rem; }
-    .layanan-ikon { width: 2.75rem; height: 2.75rem; border-radius: 12px; }
-    .layanan-ikon :global(.ikon-layanan) { width: 1.45rem; height: 1.45rem; }
-    .layanan-teks b { font-size: var(--fs-15); }
-    .layanan-teks span { font-size: var(--fs-13); }
-  }
-  .pk-wa { margin-top: 1.75rem; }
+  .pk-layanan { margin-bottom: 4rem; }
+  .pk-layanan .pk-h2 { margin-bottom: 1.25rem; }
+  .pk-wa { margin-top: 2.5rem; }
 
   @media (max-width: 47.99rem) {
     .pk { background: #dde2dc; padding-top: 96px; }

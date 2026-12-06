@@ -1211,3 +1211,13 @@ aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan
   memilih yang paling cocok. Pantau di GSC kueri "atap bitumen bogor": halaman mana yang muncul.
 - Tautan masuk: ganti-genteng-beton-ke-bitumen (tayang 1 Des, 0 → 2: jasa-ganti-atap-rumah, atap-bitumen-vs-genteng-beton),
   kesalahan-pemasangan-atap-bitumen (tayang 4 Des, 0 live → 2: atap-bocor-penyebab, underlayer). cara-memilih (8 Des) menyusul.
+
+## 123 · 6 Desember 2026 · /produk dibuka dengan Layanan berfoto, baru produk
+- Rama: "harusnya posisi layanan paling atas dan dibuat lebih menarik. baru setelah itu produk." Sebelumnya /produk dibuka
+  dengan katalog merek, layanan cuma daftar ikon kecil di bawah. Orang datang membawa pekerjaan (pasang baru, ganti atap,
+  rangka, beli material); merek dipilih sesudahnya.
+- Kartu layanan berfoto beranda (DECISIONS 086) dipisah jadi komponen `src/components/LayananFoto.astro` dan dipakai beranda +
+  /produk, supaya tampilannya satu dan daftar layanan tetap dari `src/data/produk.ts` (sinkron Ops). Prop `asal` = penanda
+  klik WA ("jasa-saja" di beranda, "jasa-saja-produk" di /produk). Beranda tampil identik.
+- Urutan /produk: Layanan → Atap bitumen → Rangka baja ringan → Aksesoris; navigasi lompat ikut. `IkonLayanan.astro` tidak
+  dipakai lagi → dihapus. Tombol "Tanya lewat WhatsApp" pindah ke akhir halaman (setelah Aksesoris).
