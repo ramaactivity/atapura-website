@@ -30,7 +30,7 @@ const schema = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Beranda', item: situs },
-      { '@type': 'ListItem', position: 2, name: 'Bayar & garansi', item: new URL('/garansi', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Garansi', item: new URL('/garansi', Astro.site).href },
     ],
   },
   {
@@ -49,7 +49,7 @@ const schema = [
   <main class="gr">
     <div class="wrap">
       <div class="kartu-buka">
-        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Bayar &amp; garansi</span></nav>
+        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Garansi</span></nav>
         <div class="gr-kepala">
           <h1 class="gr-judul">Garansi pemasangan {n} tahun, <span class="redup">terpisah dari garansi pabrik.</span></h1>
           <p class="gr-lead">Hasil pemasangan kami jamin tertulis sejak serah terima. Jasa pasang dibayar bertahap mengikuti kemajuan pekerjaan{TAMPIL_FOTO_PROGRES ? ', setiap termin disertai foto progres' : ''}.</p>

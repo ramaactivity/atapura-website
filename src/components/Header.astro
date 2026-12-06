@@ -14,8 +14,8 @@ interface Props {
 }
 const { terang = false, lang = 'id', hitungHref, pesanWa } = Astro.props;
 const label = lang === 'en'
-  ? { beranda: 'Home', hitung: 'Estimate', chat: 'Chat', merek: 'Brands', garansi: 'Warranty' }
-  : { beranda: 'Beranda', hitung: 'Hitung', chat: 'Chat', merek: 'Merek', garansi: 'Garansi' };
+  ? { beranda: 'Home', hitung: 'Estimate', chat: 'Chat', merek: 'Products', garansi: 'Warranty' }
+  : { beranda: 'Beranda', hitung: 'Hitung', chat: 'Chat', merek: 'Produk', garansi: 'Garansi' };
 
 // Halaman /en: menu menunjuk ke panduan Inggris; bagian lain situs masih berbahasa Indonesia.
 const menuEn = [
@@ -29,13 +29,15 @@ const menuEn = [
 const t = lang === 'en'
   ? { wa: 'Chat on WhatsApp', waPesan: 'Hi Atapura, I have a question about an asphalt shingle roof.', menu: 'Menu', tutup: 'Close', tutupLabel: 'Close menu', hitung: 'Cost estimator (Indonesian)', proyek: 'For businesses & projects', beranda: 'Atapura, home' }
   : { wa: 'Chat WhatsApp', waPesan: 'Halo Atapura, saya mau tanya soal atap bitumen.', menu: 'Menu', tutup: 'Tutup', tutupLabel: 'Tutup menu', hitung: 'Hitung estimasi biaya', proyek: 'Untuk perusahaan & proyek', beranda: 'Atapura, ke beranda' };
+// Satu tujuan = satu nama di menu laptop, menu HP, tab bawah, judul, remah, dan footer (Jakob's Law, DECISIONS 124).
+// "Beranda" tidak di menu laptop: logo sudah membawa ke beranda; tempatnya dipakai "Tentang".
 const menuId = [
-  { href: '/', label: 'Beranda' },
   { href: '/hitung', label: 'Hitung biaya' },
   { href: '/produk', label: 'Produk & layanan' },
   { href: '/cara-kerja', label: 'Cara kerja' },
   { href: '/garansi', label: 'Garansi' },
-  { href: '/panduan', label: 'Artikel' },
+  { href: '/panduan', label: 'Panduan' },
+  { href: '/tentang', label: 'Tentang' },
   { href: '/perusahaan', label: 'Untuk perusahaan' },
 ];
 const menu = lang === 'en' ? menuEn : menuId;
@@ -45,11 +47,13 @@ const menuHpId = [
   { href: '/hitung', label: 'Hitung biaya' },
   { href: '/produk', label: 'Produk & layanan' },
   { href: '/cara-kerja', label: 'Cara kerja' },
-  { href: '/garansi', label: 'Bayar & garansi' },
+  { href: '/garansi', label: 'Garansi' },
   { href: '/#merek', label: 'Pilih merek' },
-  { href: '/area', label: 'Area survey' },
+  { href: '/area', label: 'Area layanan' },
   { href: '/#tanya', label: 'Tanya jawab' },
-  { href: '/panduan', label: 'Artikel' },
+  { href: '/panduan', label: 'Panduan' },
+  { href: '/tentang', label: 'Tentang' },
+  { href: '/kontak', label: 'Kontak' },
 ];
 const menuHp = lang === 'en' ? menuEn : menuHpId;
 // Menu yang sedang dibuka: beranda hanya untuk '/', lainnya juga untuk halaman di bawahnya (/produk/cti → Produk).
@@ -67,7 +71,7 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
       {menu.map((m) => <a href={m.href} aria-current={kini(m.href) ? 'page' : undefined}>{m.label}</a>)}
     </nav>
     <a class="pill kepala-wa" href={waLink(t.waPesan)} target="_blank" rel="noopener" data-wa="header">
-      {t.wa}
+      <span class="kepala-wa-ikon" set:html={ikonWhatsapp} />{t.wa}
     </a>
     <button type="button" class="kepala-menu" aria-haspopup="dialog" aria-controls="menu-hp" data-buka-menu>
       <span class="kepala-garis" aria-hidden="true"></span>{t.menu}
@@ -193,6 +197,9 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
   .lembar-daftar a[aria-current='page'] { color: var(--color-pinus); font-weight: 600; }
   .kepala-wa { margin-left: auto; white-space: nowrap; min-height: 44px; padding-inline: 1.2rem; font-size: var(--fs-15); background: var(--color-pinus); color: var(--color-putih); }
   .kepala-wa:hover { background: var(--color-pinus-2); }
+  /* Logo WA: tombol chat dikenali dari logonya (kebiasaan pengguna Indonesia), warna tombol tetap merek. */
+  .kepala-wa-ikon { display: inline-flex; width: 1.1em; height: 1.1em; color: var(--color-tunas); }
+  .kepala-wa-ikon :global(svg) { width: 100%; height: 100%; }
   .kepala-menu {
     display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1rem; margin-left: -1.25rem;
     border-radius: 999px; font-size: var(--fs-14); font-weight: 500; color: inherit; cursor: pointer;
@@ -239,10 +246,13 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
     .kepala-wa { margin-left: 0; }
       .kepala-menu { display: none; }
   }
-  /* Laptop kecil (1024–1199 px): tujuh tautan + tombol WA, jarak dirapatkan. */
+  /* Laptop kecil (1024–1199 px): tujuh tautan + tombol WA, jarak dirapatkan. Dulu gap 1rem + padding 0.75rem membuat
+     tombol WA keluar layar di 1024 px (diukur 6 Des 2026); logo WA disembunyikan di rentang ini. */
   @media (min-width: 64rem) and (max-width: 74.99rem) {
-    .kepala-isi { gap: 1.25rem; }
-    .kepala-nav { gap: 1rem; font-size: var(--fs-14); }
+    .kepala-isi { gap: 1rem; }
+    .kepala-nav { gap: 0; font-size: var(--fs-14); }
+    .kepala-nav a { padding-inline: 0.55rem; }
+    .kepala-wa-ikon { display: none; }
   }
 
   /* ── HP: kerangka aplikasi native (acuan iOS HIG) ──────────────────────────────────────────

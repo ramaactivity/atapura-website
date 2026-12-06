@@ -9,6 +9,8 @@ Cara cek: situs live, 9 halaman (beranda, /produk, /produk/maxxi, /hitung, /pand
 /cara-kerja), lebar HP 390 px dan laptop 1230 px, Chrome headless + probe DOM (posisi elemen dalam px, label menu, tautan,
 remah, kontrol form), plus uji klik menu HP, halaman 404, dan footer. Tangkapan layar di scratchpad sesi (tidak di-commit).
 
+**Status 6 Des 2026:** prioritas 1–3 dikerjakan (DECISIONS 124), kecuali kotak cari artikel (nomor 7).
+
 ## Ringkasan
 
 Situs sudah patuh pada hampir semua konvensi besar. Pelanggaran terbesar: **satu halaman dipanggil dengan nama berbeda di

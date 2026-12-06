@@ -20,6 +20,9 @@ interface Props {
   sampulFokus?: string;
   induk: { nama: string; href: string };
   label: string;
+  /** Bila diisi, label remah jadi tautan ke kategori artikel (/panduan#kategori-x). BreadcrumbList tetap Beranda › induk ›
+   *  judul: URL ber-# bukan halaman sendiri bagi Google. Tanpa labelHref, label = nama halaman ini (area). */
+  labelHref?: string;
   faq: { q: string; a: string }[];
   sumber: { nama: string; url?: string }[];
   cta?: string;
@@ -39,12 +42,12 @@ interface Props {
 }
 
 const TEKS = {
-  id: { beranda: 'Beranda', remah: 'Remah roti', oleh: 'Oleh', diperbarui: 'Diperbarui', jawaban: 'Jawaban singkat', faq: 'Pertanyaan terkait', sumber: 'Sumber angka', ctaJudul: 'Hitung biaya untuk atap Anda.', ctaHitung: 'Buka Hitung AKAL', ctaWa: 'Tanya lewat WhatsApp', lain: 'Baca juga', ilustrasi: 'Ilustrasi, bukan proyek Atapura.', isi: 'Di halaman ini', locale: 'id-ID' },
+  id: { beranda: 'Beranda', remah: 'Remah roti', oleh: 'Oleh', diperbarui: 'Diperbarui', jawaban: 'Jawaban singkat', faq: 'Pertanyaan terkait', sumber: 'Sumber angka', ctaJudul: 'Hitung biaya untuk atap Anda.', ctaHitung: 'Hitung biaya (AKAL)', ctaWa: 'Tanya lewat WhatsApp', lain: 'Baca juga', ilustrasi: 'Ilustrasi, bukan proyek Atapura.', isi: 'Di halaman ini', locale: 'id-ID' },
   en: { beranda: 'Home', remah: 'Breadcrumb', oleh: 'By', diperbarui: 'Updated', jawaban: 'Short answer', faq: 'Related questions', sumber: 'Sources', ctaJudul: 'Talk to us about your roof.', ctaHitung: 'Open the cost estimator (Indonesian)', ctaWa: 'Chat on WhatsApp', lain: 'Read next', ilustrasi: 'Illustration, not an Atapura project.', isi: 'On this page', locale: 'en-GB' },
 } as const;
 
 const {
-  judul, ringkasan, jawaban, penulis, diperbarui, sampul, sampulAlt, sampulFokus, induk, label, faq, sumber, waPesan, dataWa, lain, halaman = [], daftar = [],
+  judul, ringkasan, jawaban, penulis, diperbarui, sampul, sampulAlt, sampulFokus, induk, label, labelHref, faq, sumber, waPesan, dataWa, lain, halaman = [], daftar = [],
   cta = `Masukkan luas dan merek, estimasinya langsung terlihat. Melayani seluruh Jabodetabek hingga luar Pulau Jawa.`,
   lang = 'id',
   alternates = [],
@@ -81,7 +84,7 @@ const isi = [...daftar, ...(faq.length ? [{ slug: 'faq-judul', text: t.faq }] : 
           warna halaman, seperti hero beranda (Rama 25 Nov). HP: judul lalu sampul, seperti sebelumnya. */}
       <div class="ar-atas">
       <header class="wrap ar-kepala">
-        <nav class="remah" aria-label={t.remah}><a href="/">{t.beranda}</a><span aria-hidden="true">/</span><a href={induk.href}>{induk.nama}</a><span aria-hidden="true">/</span><span>{label}</span></nav>
+        <nav class="remah" aria-label={t.remah}><a href="/">{t.beranda}</a><span aria-hidden="true">/</span><a href={induk.href}>{induk.nama}</a><span aria-hidden="true">/</span>{labelHref ? <a href={labelHref}>{label}</a> : <span>{label}</span>}</nav>
         <h1 class="ar-judul">{judul}</h1>
         <p class="ar-meta">{t.oleh} {penulis}<span class="ar-pisah" aria-hidden="true"></span>{t.diperbarui} <time datetime={diperbarui.toISOString()}>{tgl(diperbarui)}</time></p>
       </header>
@@ -168,7 +171,8 @@ const isi = [...daftar, ...(faq.length ? [{ slug: 'faq-judul', text: t.faq }] : 
   .ar-judul { margin-top: 1.5rem; font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 20ch; }
   .ar-meta { margin-top: 1.25rem; font-size: var(--fs-15); color: var(--color-lumut); display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
   .ar-pisah { width: 18px; height: 1px; background: currentColor; }
-  .ar-sampul { width: 100%; max-height: 34rem; object-fit: cover; border-radius: 18px; }
+  /* HP/tablet: sampul 3:2 (dulu sampai 34rem ≈ setinggi layar) supaya jawaban singkat & harga terlihat di layar pertama (DECISIONS 124). */
+  .ar-sampul { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: var(--fokus, 50% 30%); border-radius: 18px; }
   .ar-sampul-ket { margin-top: 0.55rem; font-size: var(--fs-13); color: var(--color-lumut); }
   @media (min-width: 64rem) {
     .ar { padding-top: 0; }

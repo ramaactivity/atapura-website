@@ -34,8 +34,8 @@ const halaman = [
   ...produk.filter((p) => p.lini === 'atap' && (alias[p.nama] ?? new RegExp(`\\b${p.nama}\\b`)).test(isiArtikel)).map((p) => ({ href: `/produk/${p.slug}`, label: namaLengkap(p) })),
   ...produk.filter((p) => p.lini === 'rangka' && /baja ringan/i.test(isiArtikel)).map((p) => ({ href: `/produk/${p.slug}`, label: namaLengkap(p) })),
   ...(/lapis|underlay|survey|pasang/i.test(isiArtikel) ? [{ href: '/cara-kerja', label: 'Cara kerja & lima lapis' }] : []),
-  ...(/garansi/i.test(isiArtikel) ? [{ href: '/garansi', label: 'Bayar & garansi' }] : []),
-  ...(/Jabodetabek|Jakarta|Bogor|Depok|Tangerang|Bekasi/.test(isiArtikel) ? [{ href: '/area', label: 'Area survey' }] : []),
+  ...(/garansi/i.test(isiArtikel) ? [{ href: '/garansi', label: 'Garansi' }] : []),
+  ...(/Jabodetabek|Jakarta|Bogor|Depok|Tangerang|Bekasi/.test(isiArtikel) ? [{ href: '/area', label: 'Area layanan' }] : []),
 ].filter((h) => !isiArtikel.includes(`](${h.href})`));
 
 const artikel = {
@@ -56,7 +56,7 @@ const artikel = {
 <Artikel daftar={headings.filter((h) => h.depth === 2)}
   halaman={halaman}
   judul={d.judul} ringkasan={d.ringkasan} jawaban={d.jawaban} penulis={d.penulis} diperbarui={d.diperbarui}
-  sampul={d.sampul} sampulAlt={d.sampulAlt} sampulFokus={d.sampulFokus} induk={{ nama: 'Panduan', href: '/panduan' }} label={d.kategori}
+  sampul={d.sampul} sampulAlt={d.sampulAlt} sampulFokus={d.sampulFokus} induk={{ nama: 'Panduan', href: '/panduan' }} label={d.kategori} labelHref={`/panduan#kategori-${d.kategori.toLowerCase()}`}
   faq={d.faq} sumber={d.sumber} lain={lain} schema={[artikel]}
   waPesan={`Halo Atapura, saya baru membaca panduan "${d.judul}" dan mau bertanya.`} dataWa="artikel"
 >

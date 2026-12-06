@@ -39,7 +39,8 @@
 - Rama minta layanan paling atas & lebih menarik. /produk kini: Layanan (kartu berfoto, komponen `LayananFoto.astro` yang sama dengan
   beranda) → Atap bitumen → Rangka → Aksesoris. `IkonLayanan.astro` dihapus. Beranda tampil identik.
 - `docs/riset/audit-jakob-law-2026-12-06.md`: audit Jakob's Law. Prioritas 1 = satu halaman banyak nama (Artikel/Panduan, tab Merek→/produk,
-  Bayar & garansi, Area survey) + harga/tombol di HP di bawah lipatan (Maxxi y=829, Kota Bogor y=906). Belum dikerjakan, menunggu Rama.
+  Bayar & garansi, Area survey) + harga/tombol di HP di bawah lipatan (Maxxi y=829, Kota Bogor y=906). ✅ Dikerjakan 6 Des (DECISIONS 124);
+  sisa: kotak cari artikel saat ±80 artikel.
 
 ## Terbaru (5 Desember 2026) — audit SEO & GEO
 - `docs/riset/audit-seo-geo-2026-12-05.md`: GSC 324 tayang / 6 klik (22 Nov–3 Des), long-tail sudah posisi 3–7, kata kunci uang 56–86;

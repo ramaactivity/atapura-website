@@ -25,6 +25,8 @@ const pesan = `Halo Atapura, saya mau tanya ${namaPanjang}.`;
 // Kalkulator /hitung menerima ?merek= (atap atau plafon) dan langsung memilihnya.
 const bisaDihitung = Boolean(p.harga) || p.lini === 'plafon';
 const rentang = rentangProduk(p);
+// HP: harga terpasang + tombol hitung tepat di bawah galeri, seperti blok harga marketplace (Jakob's Law, DECISIONS 124).
+const hargaPasang = p.fakta.find((f) => f.label.startsWith('Terpasang'))?.nilai;
 const genteng = p.lini === 'atap' && p.harga ? harga.merek[p.harga].genteng : null;
 // Contoh total untuk 100 m² supaya angka per m² langsung terbayang (riset UX katalog: perkiraan total dekat tombol).
 const contoh = rentang && bagianRentang(rentang[0] * 100, rentang[1] * 100);
@@ -97,6 +99,12 @@ const schema = [
           <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><a href="/produk">Produk &amp; layanan</a><span aria-hidden="true">/</span>{p.lini === 'rangka' ? <span>{L.nama}</span> : <><a href={`/produk#judul-${p.lini}`}>{L.nama}</a><span aria-hidden="true">/</span><span>{p.nama}</span></>}</nav>
           <h1 class="pr-judul">{judulA} <span class="redup">{judulB}</span></h1>
           <GaleriProduk foto={galeri} />
+          {hargaPasang && (
+            <div class="pr-harga-hp">
+              <p><b>{hargaPasang.replace(/ per m²$/, '')}</b> per m² terpasang</p>
+              {bisaDihitung && <a class="pill pill-tunas" href={`/hitung?merek=${encodeURIComponent(p.nama)}`}>Hitung biaya dengan {p.nama}</a>}
+            </div>
+          )}
           <p class="pr-lead">{p.ringkas}</p>
         </div>
         <aside class="slip" aria-label={`Ringkasan ${p.nama}`}>
@@ -291,6 +299,10 @@ const schema = [
     .slip { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
   }
   .pr-judul { margin-top: 1.5rem; font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; }
+  .pr-harga-hp { display: grid; gap: 0.75rem; margin-top: 1.25rem; }
+  .pr-harga-hp p { font-size: var(--fs-15); color: var(--color-lumut); }
+  .pr-harga-hp b { font-size: var(--hp-t2); font-weight: 600; letter-spacing: -0.01em; color: var(--color-tinta); font-variant-numeric: tabular-nums; }
+  @media (min-width: 60rem) { .pr-harga-hp { display: none; } }
   .pr-lead { margin-top: 1.25rem; font-size: clamp(1.125rem, 1rem + 0.4vw, 1.35rem); line-height: 1.5; max-width: 40ch; }
   .pr-tentang { margin-top: 1rem; color: var(--color-lumut); line-height: 1.5; max-width: 62ch; }
 

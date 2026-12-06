@@ -1221,3 +1221,22 @@ aset-marketplace` memotret ulang sebagian saja (folder yang dipotret dibersihkan
   klik WA ("jasa-saja" di beranda, "jasa-saja-produk" di /produk). Beranda tampil identik.
 - Urutan /produk: Layanan → Atap bitumen → Rangka baja ringan → Aksesoris; navigasi lompat ikut. `IkonLayanan.astro` tidak
   dipakai lagi → dihapus. Tombol "Tanya lewat WhatsApp" pindah ke akhir halaman (setelah Aksesoris).
+
+## 124 · 6 Desember 2026 · Audit Jakob's Law dikerjakan: satu nama per halaman, harga lebih awal di HP
+- Rama: "lanjut, kerjain sesuai rekomendasi lu" atas `docs/riset/audit-jakob-law-2026-12-06.md`.
+- Satu tujuan = satu nama di semua navigasi: /panduan "Panduan" (dulu "Artikel" di menu & label beranda), tab bawah HP
+  "Produk" (dulu "Merek", padahal /produk dibuka dengan Layanan sejak DECISIONS 123), /garansi "Garansi" (menu HP & remah
+  dulu "Bayar & garansi"), /area "Area layanan" (dulu "Area survey"). Kolom footer "Biaya & garansi" tetap karena isinya
+  memang termin + garansi.
+- Menu laptop: "Beranda" dilepas (logo sudah ke beranda), diganti "Tentang". Menu HP ditambah "Tentang" dan "Kontak".
+  Tombol "Chat WhatsApp" laptop diberi logo WA (warna tunas). Sekalian diperbaiki: di 1024 px tombol WA keluar layar
+  (sudah terjadi sebelum perubahan ini); rentang 1024–1199 px dirapatkan dan logo WA disembunyikan di sana.
+- HP halaman merek: harga terpasang + tombol "Hitung biaya dengan …" tepat di bawah galeri (dulu y ≈ 829 px, tertutup tab
+  bawah). Laptop tetap di slip kanan.
+- Sampul halaman artikel/kota di HP & tablet: rasio 3:2 (dulu sampai 34rem). Jawaban singkat + harga Kota Bogor kini di layar
+  pertama (y ≈ 711 px, dulu 906 px).
+- Remah: halaman kota diakhiri nama kota (dulu "Jabodetabek"); kategori artikel jadi tautan ke /panduan#kategori-x.
+  BreadcrumbList tetap Beranda › induk › judul (URL ber-# bukan halaman sendiri bagi Google).
+- Tombol di kerangka artikel "Buka Hitung AKAL" → "Hitung biaya (AKAL)": kata umum dulu, nama merek kalkulator menyusul.
+  Tautan "Hitung AKAL" di dalam isi artikel dibiarkan (konteks kalimat sudah menjelaskan).
+- Belum: kotak cari artikel (tunggu ±80 artikel).

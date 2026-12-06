@@ -49,7 +49,7 @@ const cta = d.wilayah === 'Jabodetabek'
 
 <Artikel daftar={[{ slug: 'la-judul', text: `Layanan di ${d.nama}` }, ...headings.filter((h) => h.depth === 2)]}
   judul={d.judul} ringkasan={d.ringkasan} jawaban={isian(d.jawaban)} penulis="Tim Atapura" diperbarui={d.diperbarui}
-  sampul={d.sampul} sampulAlt={d.sampulAlt} induk={{ nama: 'Area layanan', href: '/area' }} label={d.wilayah}
+  sampul={d.sampul} sampulAlt={d.sampulAlt} induk={{ nama: 'Area layanan', href: '/area' }} label={d.nama}
   faq={faq} sumber={d.sumber} lain={lain} lainJudul="Area lain" schema={[layanan]} cta={cta}
   waPesan={`Halo Atapura, saya di ${d.nama} dan mau tanya soal atap.`} dataWa="area"
 >
