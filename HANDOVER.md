@@ -35,6 +35,13 @@
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
 
+## Terbaru (10 Desember 2026) — panel chat WhatsApp (DECISIONS 131) + laporan website
+- Tombol Chat WhatsApp (menu atas) & tab Chat (HP) membuka panel topik (`ChatWa.astro`); pesan membawa halaman asal.
+  Ops menampilkan klik WA sejak awal/hari ini + "panel dibuka → lanjut ke WA" (Ops DECISIONS 299). Pantau ±2 minggu:
+  kalau persentase lanjut rendah, pertimbangkan tombol umum kembali langsung ke WA.
+- Laporan update website 10 Des (Claude Docs, privat Rama): https://claude.ai/artifact/RRz4EHPwqdFxz48YmTbGmX. Angka:
+  81/82 halaman di Google, 453 tayang & 10 klik Google (22 Nov–7 Des), 0 lead asli; 7 lead "website" di Ops = data contoh.
+
 ## Terbaru (6 Desember 2026) — /produk dibuka dengan Layanan (DECISIONS 123)
 - Rama minta layanan paling atas & lebih menarik. /produk kini: Layanan (kartu berfoto, komponen `LayananFoto.astro` yang sama dengan
   beranda) → Atap bitumen → Rangka → Aksesoris. `IkonLayanan.astro` dihapus. Beranda tampil identik.

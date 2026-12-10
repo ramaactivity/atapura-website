@@ -1,6 +1,7 @@
 ---
 import { waLink } from '../data/bisnis';
 import Logo from './Logo.astro';
+import ChatWa from './ChatWa.astro';
 import ikonWhatsapp from '../assets/ikon/whatsapp.svg?raw';
 
 interface Props {
@@ -59,6 +60,8 @@ const menuHp = lang === 'en' ? menuEn : menuHpId;
 // Menu yang sedang dibuka: beranda hanya untuk '/', lainnya juga untuk halaman di bawahnya (/produk/cti → Produk).
 // Build berformat file: pathname bisa '/hitung.html' atau '/index.html', jadi akhiran dibuang dulu.
 const jalur = Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/$/, '') || '/';
+// Tombol chat di halaman Indonesia membuka panel chat (DECISIONS 131); /en tetap langsung ke WhatsApp.
+const pembuka = (label: string) => (lang === 'id' ? { 'data-buka-chat': label } : { 'data-wa': label });
 const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href || jalur.startsWith(`${href}/`));
 ---
 
@@ -70,7 +73,7 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
     <nav aria-label="Utama" class="kepala-nav">
       {menu.map((m) => <a href={m.href} aria-current={kini(m.href) ? 'page' : undefined}>{m.label}</a>)}
     </nav>
-    <a class="pill kepala-wa" href={waLink(t.waPesan)} target="_blank" rel="noopener" data-wa="header">
+    <a class="pill kepala-wa" href={waLink(t.waPesan)} target="_blank" rel="noopener" {...pembuka('header')}>
       <span class="kepala-wa-ikon" set:html={ikonWhatsapp} />{t.wa}
     </a>
     <button type="button" class="kepala-menu" aria-haspopup="dialog" aria-controls="menu-hp" data-buka-menu>
@@ -103,7 +106,7 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3" /><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01" /></svg>
     <span>{label.hitung}</span>
   </a>
-  <a class="tab tab-chat" href={waLink(pesanWa ?? t.waPesan)} target="_blank" rel="noopener" data-wa="tabbar">
+  <a class="tab tab-chat" href={waLink(pesanWa ?? t.waPesan)} target="_blank" rel="noopener" {...pembuka('tabbar')}>
     <span class="tab-bulat" set:html={ikonWhatsapp} />
     <span>{label.chat}</span>
   </a>
@@ -116,6 +119,7 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
     <span>{label.garansi}</span>
   </a>
 </nav>
+{lang === 'id' && <ChatWa pesanWa={pesanWa} />}
 <span id="isi" tabindex="-1"></span>
 
 <script>

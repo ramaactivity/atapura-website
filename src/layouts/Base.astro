@@ -112,9 +112,12 @@ const jsonLd = [organisasi, situs, ...schema];
           var d = { p: p, r: document.referrer, s: new URLSearchParams(location.search).get('utm_source') };
           n.sendBeacon('/api/kunjungan', JSON.stringify(d));
           // Klik tombol WhatsApp (DECISIONS 079): label = atribut data-wa, dicatat terpisah dari kunjungan di Ops.
+          // Membuka panel chat (DECISIONS 131) dicatat sebagai 'buka-chat'; klik WA baru terhitung saat topik dipilih/dikirim.
           document.addEventListener('click', function (ev) {
-            var el = ev.target.closest && ev.target.closest('[data-wa]');
-            if (el) n.sendBeacon('/api/kunjungan', JSON.stringify({ p: d.p, r: d.r, s: d.s, e: 'klik-wa', l: el.getAttribute('data-wa') }));
+            var el = ev.target.closest && ev.target.closest('[data-wa],[data-buka-chat]');
+            if (!el) return;
+            var wa = el.hasAttribute('data-wa');
+            n.sendBeacon('/api/kunjungan', JSON.stringify({ p: d.p, r: d.r, s: d.s, e: wa ? 'klik-wa' : 'buka-chat', l: el.getAttribute(wa ? 'data-wa' : 'data-buka-chat') }));
           }, true);
         } catch (e) {}
       })();

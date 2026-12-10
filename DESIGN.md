@@ -404,6 +404,14 @@ Label "Contoh biaya terpasang": jangan memakai istilah "Hitung AKAL" di hero, pe
 ### Wordmark footer & logo klien
 Footer ditutup logo resmi selebar konten (komponen Logo, Embun). Deretan "Dipercaya oleh" (LogoKlien) hanya tampil bila `src/data/klien.ts` berisi logo asli; logo abu 60%, ≥5 logo berjalan 40 dtk.
 
+### Panel chat WhatsApp (DECISIONS 131)
+`ChatWa.astro`, dibuka tombol "Chat WhatsApp" menu atas & tab Chat HP (halaman Indonesia). Laptop/tablet: panel Embun 380 px,
+radius 20 px, menggantung 64 px dari atas sejajar tepi kanan konten, tumbuh dari sudut kanan atas (opacity + scale 0,97, 200 ms
+ease-out). HP: lembar bawah seperti lembar menu (radius 24, pegangan, 420 ms). Isi: lingkaran Pinus berlogo WA Tunas + judul
+16/600 + nomor 13 Lumut; pengantar 14 Lumut; topik = grup daftar putih radius 16 bergaris rambut (judul 15/500, sub 13 Lumut,
+chevron), tinggi baris ≥ 60 px; kolom ketik pill putih 16 px + tombol bulat Tunas 44 px. Tombol WA berkonteks lain tetap
+langsung ke WhatsApp.
+
 ### Tombol WA melayang
 Pill Tunas 52px di kanan bawah (16px + safe area), hanya di bawah 64rem, muncul setelah hero lewat dengan naik 24px + fade (400 sampai 500ms ease-out).
 

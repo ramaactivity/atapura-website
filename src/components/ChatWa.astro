@@ -1,0 +1,173 @@
+---
+/**
+ * Panel chat WhatsApp (DECISIONS 131): tombol "Chat WhatsApp" di menu atas dan tab "Chat" di bilah bawah HP membuka panel
+ * ini, bukan langsung WhatsApp. Pengunjung memilih topik (pesan WA sudah disiapkan + baris isian) atau mengetik sendiri;
+ * semua pesan menyebut halaman asalnya supaya admin tahu konteksnya. Tanpa JS, tombol pembuka tetap tautan wa.me biasa.
+ * Topik mengikuti jenis pekerjaan & cara beli di Ops (PEKERJAAN di crm/lead.ts, JENIS di hitung/penawaran.ts):
+ * perbaikan bocor sengaja tidak ada.
+ * Pencatatan: membuka panel = kejadian 'buka-chat', memilih topik/mengirim = 'klik-wa' berlabel chat-* (Base.astro).
+ */
+import { bisnis, nomorTampil, waLink } from '../data/bisnis';
+import ikonWhatsapp from '../assets/ikon/whatsapp.svg?raw';
+
+interface Props {
+  /** Pesan khusus halaman (halaman produk): jadi topik pertama "Tanya produk ini". */
+  pesanWa?: string;
+}
+const { pesanWa } = Astro.props;
+const jalur = Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/(.)\/$/, '$1');
+const asal = `(dari atapura.com${jalur === '/' ? '' : jalur})`;
+const pesan = (isi: string) => `${isi}\n\n${asal}`;
+
+const topik = [
+  ...(pesanWa ? [{ kunci: 'produk', judul: 'Tanya produk ini', sub: 'Harga, warna, atau stok produk di halaman ini', isi: pesanWa }] : []),
+  { kunci: 'pasang', judul: 'Pasang atap baru', sub: 'Rumah baru, renovasi, atau tambah bangunan', isi: 'Halo Atapura, saya mau pasang atap baru.\nLokasi: \nLuas atap kira-kira: ' },
+  { kunci: 'ganti', judul: 'Ganti atap lama', sub: 'Atap lama dibongkar, diganti atap bitumen', isi: 'Halo Atapura, saya mau ganti atap lama.\nAtap sekarang: \nLokasi: ' },
+  { kunci: 'material', judul: 'Beli material saja', sub: 'Tukang sendiri, material dari kami', isi: 'Halo Atapura, saya mau beli material atap saja.\nMerek/produk: \nDikirim ke: ' },
+  { kunci: 'survey', judul: 'Jadwalkan survey', sub: 'Tim datang mengukur dan melihat atap', isi: 'Halo Atapura, saya mau jadwalkan survey atap.\nLokasi: \nHari yang cocok: ' },
+];
+---
+
+<dialog class="chat no-print" aria-labelledby="chat-judul" data-chat data-asal={asal} data-wa-nomor={bisnis.whatsapp ?? ''}>
+  <div class="chat-pegangan" aria-hidden="true"></div>
+  <div class="chat-kepala">
+    <span class="chat-ikon" set:html={ikonWhatsapp} />
+    <div>
+      <p id="chat-judul" class="chat-judul">Chat admin Atapura</p>
+      {bisnis.whatsapp && <p class="chat-nomor">WhatsApp {nomorTampil(bisnis.whatsapp)}</p>}
+    </div>
+    <button type="button" class="chat-tutup" data-tutup-chat aria-label="Tutup">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+    </button>
+  </div>
+  <p class="chat-pengantar">Mau tanya soal apa? Pilih topik, pesannya sudah kami siapkan. Anda masih bisa mengubahnya di WhatsApp sebelum dikirim.</p>
+  <ul class="chat-daftar">
+    {topik.map((t) => (
+      <li>
+        <a href={waLink(pesan(t.isi))} target="_blank" rel="noopener" data-wa={`chat-${t.kunci}`} data-tutup-chat>
+          <span class="chat-teks"><span class="chat-topik">{t.judul}</span><span class="chat-sub">{t.sub}</span></span>
+          <svg class="chat-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <form class="chat-ketik" data-chat-ketik>
+    <input name="isi" aria-label="Tulis pertanyaan Anda" type="text" placeholder="Atau tulis pertanyaan Anda" autocomplete="off" enterkeyhint="send" maxlength="500" />
+    <button type="submit" class="chat-kirim" aria-label="Kirim lewat WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+    </button>
+  </form>
+</dialog>
+
+<script>
+  const chat = document.querySelector<HTMLDialogElement>('[data-chat]');
+  if (chat) {
+    // Tombol pembuka tetap tautan wa.me (tanpa JS / klik tengah / Ctrl+klik tetap langsung ke WhatsApp).
+    document.querySelectorAll<HTMLAnchorElement>('[data-buka-chat]').forEach((a) =>
+      a.addEventListener('click', (e) => {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        chat.showModal();
+      }),
+    );
+    // Tutup lewat tombol, setelah memilih topik, atau ketuk area di luar panel.
+    chat.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === chat || t.closest('[data-tutup-chat]')) chat.close();
+    });
+    const form = chat.querySelector<HTMLFormElement>('[data-chat-ketik]')!;
+    const isian = form.querySelector('input')!;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const isi = isian.value.trim();
+      if (!isi) return isian.focus();
+      const teks = encodeURIComponent(`Halo Atapura, ${isi}\n\n${chat.dataset.asal}`);
+      // Tautan sementara di dalam dokumen supaya pencatat klik di Base.astro ikut menghitungnya (label chat-ketik).
+      const a = Object.assign(document.createElement('a'), { href: `https://wa.me/${chat.dataset.waNomor}?text=${teks}`, target: '_blank', rel: 'noopener' });
+      a.dataset.wa = 'chat-ketik';
+      form.append(a);
+      a.click();
+      a.remove();
+      isian.value = '';
+      chat.close();
+    });
+  }
+</script>
+
+<style>
+  /* HP: lembar dari bawah, bahasa visual sama dengan lembar menu (Header.astro). */
+  .chat {
+    position: fixed; inset: auto 0 0 0; margin: 0; width: 100%; max-width: none; max-height: 88svh; overflow: auto;
+    border: 0; border-radius: 24px 24px 0 0; padding: 0.75rem 20px calc(1rem + env(safe-area-inset-bottom));
+    background: var(--color-embun); color: var(--color-tinta);
+    box-shadow: 0 -20px 40px -20px rgb(16 35 30 / 0.45);
+    translate: 0 100%; transition: translate 420ms var(--ease-out), overlay 420ms allow-discrete, display 420ms allow-discrete;
+  }
+  .chat[open] { translate: 0 0; }
+  @starting-style { .chat[open] { translate: 0 100%; } }
+  .chat::backdrop { background: rgb(11 23 20 / 0); transition: background-color 420ms, overlay 420ms allow-discrete, display 420ms allow-discrete; }
+  .chat[open]::backdrop { background: rgb(11 23 20 / 0.5); }
+  @starting-style { .chat[open]::backdrop { background: rgb(11 23 20 / 0); } }
+  .chat-pegangan { width: 36px; height: 4px; border-radius: 2px; background: var(--color-garis); margin: 0 auto 0.75rem; }
+
+  .chat-kepala { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.75rem; }
+  .chat-ikon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--color-pinus); color: var(--color-tunas); }
+  .chat-ikon :global(svg) { width: 20px; height: 20px; fill: currentColor; }
+  .chat-judul { font-size: var(--fs-16); font-weight: 600; line-height: 1.3; letter-spacing: -0.006em; }
+  .chat-nomor { font-size: var(--fs-13); line-height: 1.4; color: var(--color-lumut); font-variant-numeric: tabular-nums; }
+  .chat-tutup { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -10px; border-radius: 50%; color: var(--color-lumut); cursor: pointer; }
+  .chat-tutup svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  .chat-tutup:hover { color: var(--color-tinta); background: rgb(16 35 30 / 0.06); }
+
+  .chat-pengantar { margin: 0.9rem 0 0.75rem; font-size: var(--fs-14); line-height: 1.45; color: var(--color-lumut); text-wrap: pretty; }
+
+  /* Grup daftar putih + garis rambut (pola native, pelajaran Ops), bukan deretan pill. */
+  .chat-daftar { display: grid; border-radius: 16px; background: var(--color-putih); overflow: hidden; }
+  .chat-daftar li + li { border-top: 0.5px solid var(--color-garis); }
+  .chat-daftar a {
+    display: flex; align-items: center; gap: 0.75rem; min-height: 60px; padding: 0.6rem 0.75rem 0.6rem 1rem;
+    color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 160ms;
+  }
+  .chat-daftar a:active { background: rgb(16 35 30 / 0.05); }
+  .chat-teks { display: grid; gap: 2px; flex: 1; min-width: 0; }
+  .chat-topik { font-size: var(--fs-15); font-weight: 500; line-height: 1.35; letter-spacing: -0.006em; }
+  .chat-sub { font-size: var(--fs-13); line-height: 1.4; color: var(--color-lumut); }
+  .chat-panah { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--color-lumut); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 160ms var(--ease-out); }
+
+  .chat-ketik {
+    display: flex; align-items: center; gap: 4px; margin-top: 0.75rem; padding: 4px 4px 4px 1rem;
+    border-radius: 999px; background: var(--color-putih); box-shadow: inset 0 0 0 1px var(--color-garis);
+  }
+  .chat-ketik:focus-within { box-shadow: inset 0 0 0 1.5px var(--color-pinus); }
+  /* 16 px: di bawahnya iPhone memperbesar layar saat kotak diketuk. */
+  .chat-ketik input { flex: 1; min-width: 0; min-height: 44px; border: 0; background: none; font: inherit; font-size: 1rem; color: var(--color-tinta); outline: none; }
+  .chat-ketik input::placeholder { color: var(--color-lumut); opacity: 1; }
+  .chat-kirim {
+    display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+    background: var(--color-tunas); color: var(--color-pinus); transition: transform 160ms var(--ease-out), background-color 200ms;
+  }
+  .chat-kirim svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .chat-kirim:active { transform: scale(0.94); }
+
+  /* Laptop: panel kecil menggantung dari tombol "Chat WhatsApp" di kanan atas, tumbuh dari sudut tombol. */
+  @media (min-width: 48rem) {
+    .chat {
+      inset: 64px max(var(--gutter), calc((100vw - 90rem) / 2 + var(--gutter))) auto auto; width: 380px; max-height: calc(100svh - 88px);
+      border-radius: 20px; padding: 1rem 1rem 1rem;
+      box-shadow: 0 1px 0 rgb(255 255 255 / 0.6) inset, 0 24px 48px -16px rgb(16 35 30 / 0.4), 0 6px 14px -8px rgb(16 35 30 / 0.25);
+      translate: none; opacity: 0; scale: 0.97; transform-origin: top right;
+      transition: opacity 200ms var(--ease-out), scale 200ms var(--ease-out), overlay 200ms allow-discrete, display 200ms allow-discrete;
+    }
+    .chat[open] { translate: none; opacity: 1; scale: 1; }
+    @starting-style { .chat[open] { translate: none; opacity: 0; scale: 0.97; } }
+    .chat[open]::backdrop { background: rgb(11 23 20 / 0.12); }
+    .chat-pegangan { display: none; }
+    .chat-tutup { margin-right: -6px; }
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .chat-daftar a:hover { background: rgb(16 35 30 / 0.04); }
+    .chat-daftar a:hover .chat-panah { transform: translateX(2px); stroke: var(--color-pinus); }
+    .chat-kirim:hover { background: #d3f76c; }
+  }
+  @media (prefers-reduced-motion: reduce) { .chat, .chat::backdrop { transition: none; } }
+</style>

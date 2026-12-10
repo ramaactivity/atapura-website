@@ -1362,3 +1362,22 @@ Masukan Bang Gilang lewat Rama ("tiap model masalahnya beda harga", lengkapi yan
 - Lima artikel harga ikut diperbarui ke daftar harga 6 Desember 2026 (merek lain tidak berubah): perbandingan merek,
   atap bitumen adalah, harga per m², ukuran & harga per lembar, atap gazebo. Tabel perbandingan kini memuat Victory
   Legend dan harga Tegola Master.
+
+## 131 · 10 Desember 2026 · Panel chat WhatsApp: topik siap kirim + halaman asal
+
+- Rama (10 Des): "tingkatkan lagi fitur chat whatsappnya"; dari dua arah yang ditawarkan, dipilih **panel chat mini**.
+- Tombol "Chat WhatsApp" di menu atas (laptop/tablet) dan tab "Chat" di bilah bawah HP kini membuka panel
+  (`src/components/ChatWa.astro`), bukan langsung WhatsApp. Isi: kepala admin + nomor, satu kalimat pengantar, empat topik
+  sesuai Ops (Pasang atap baru, Ganti atap lama, Beli material saja, Jadwalkan survey; halaman produk menambah "Tanya produk
+  ini" di atas), dan kolom ketik pertanyaan sendiri. Tiap pesan berisi baris isian (Lokasi, Luas, …) dan baris
+  "(dari atapura.com/<halaman>)" supaya admin tahu konteks tanpa bertanya ulang.
+- Tombol WA lain yang sudah berkonteks (kalkulator, kartu produk, artikel, garansi, kontak, dll.) tetap langsung ke WhatsApp:
+  langkah tambahan hanya untuk tombol umum yang dulu mengirim pesan generik.
+- Tanpa tombol melayang baru: laptop sengaja tanpa tombol melayang (DECISIONS 088), HP sudah punya tab Chat.
+- Laptop = panel 380 px menggantung dari tombol di kanan atas (skala 0,97 → 1, 200 ms); HP = lembar bawah dengan bahasa
+  visual lembar menu. Tanpa JS / Ctrl+klik / klik tengah, tombol pembuka tetap tautan wa.me biasa. Halaman /en tetap langsung.
+- Pencatatan: buka panel = kejadian `buka-chat` (label header/tabbar), pilih topik/kirim = `klik-wa` berlabel `chat-*`.
+  Ops menampilkan klik WA sejak awal + corong panel (Ops DECISIONS 299). Perbaikan bocor sengaja tidak jadi topik (tidak ada di Ops).
+- Uji 10 Des (Chrome headless, klik asli): HP 390 /produk/cti dan laptop 1230 artikel + beranda; topik membuka
+  api.whatsapp.com dengan pesan + halaman asal, ketik sendiri terkirim, kolom kosong tidak mengirim (fokus ke kolom),
+  panel tertutup setelah memilih.
