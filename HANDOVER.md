@@ -51,6 +51,8 @@
   91 warna dari 5 merek per keluarga warna (`KatalogWarna.astro`, `alat: 'katalog-warna'`), judul baru mengincar frasa itu.
 - ⏳ Urutan berikutnya (satu per sesi): atap tidak berisik saat hujan (frasa umum) → kanopi & carport
   (cek Ops luas minimum dulu) → bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
+- ⏳ Bing API jatah 14 Des habis: artikel warna + 6 URL sore tadi baru lewat IndexNow (Bing juga membaca IndexNow).
+  Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)
