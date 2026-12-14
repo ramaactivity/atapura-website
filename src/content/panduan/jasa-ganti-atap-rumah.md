@@ -104,7 +104,7 @@ Tim Atapura memasang atap bitumen sekitar 30–45 m² per hari, dan rangka baja 
 | Atap bitumen, termasuk satu hari persiapan dan serah terima | 4–5 hari kerja |
 | Total bila rangka ikut diganti | Sekitar 8–10 hari kerja, ditambah bongkar dan hari hujan |
 
-Rumah bisa tetap ditempati. Atap dibongkar per bagian, hanya seluas yang bisa ditutup kembali hari itu. Saat hujan turun, pemasangan berhenti dulu karena papan alas dan underlayer harus kering saat dipasang. Kosongkan atau tutup barang di kamar yang atapnya sedang dikerjakan, karena debu bisa jatuh dari celah plafon.
+Rumah bisa tetap ditempati. Atap dibongkar per bagian, hanya seluas yang bisa ditutup kembali hari itu. Saat hujan turun, pemasangan berhenti dulu karena papan alas dan underlayer harus kering saat dipasang. Kosongkan atau tutup barang di kamar yang atapnya sedang dikerjakan, karena debu bisa jatuh dari celah plafon. Plafon sendiri tidak dibongkar; alasannya dan daftar persiapannya ada di [ganti atap tanpa bongkar plafon](/panduan/ganti-atap-tanpa-bongkar-plafon).
 
 Soal izin, PP 16/2021 menggolongkan penggantian bagian bangunan agar tetap laik fungsi sebagai perawatan, dan perawatan tidak memerlukan PBG perubahan. Mengubah bentuk atap atau mengganti rangka dengan spesifikasi berbeda, misalnya kayu ke baja ringan, bisa memerlukannya, jadi konfirmasikan ke dinas teknis kabupaten/kota lewat SIMBG sebelum mulai. Rangkumannya ada di [ganti atap rumah: izin, lama, tanpa pindah](/panduan/ganti-atap-rumah-izin-lama-tanpa-pindah).
 

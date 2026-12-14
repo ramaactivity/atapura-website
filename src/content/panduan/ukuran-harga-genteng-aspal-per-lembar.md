@@ -4,7 +4,7 @@ ringkasan: 'Harga atap bitumen per lembar dan per pack (bundel) tiap seri per 6 
 jawaban: 'Genteng aspal (atap bitumen) umumnya berukuran 1.000 × 317,5–340 mm per lembar dan dijual per bundel atau pack berisi 16–22 lembar, cukup untuk 2,3–3,5 m² atap, atau sekitar 7 lembar per m². Di daftar harga Atapura Jabodetabek per 6 Desember 2026, satu bundel Maxxiroof Rp449.500 dan CTI CT3 Rp465.000, sekitar Rp21–22 ribu per lembar. Victory sekitar Rp29–31 ribu dan Tegola Premium Rectangular sekitar Rp61 ribu per lembar.'
 kategori: 'Biaya'
 terbit: 2026-11-25
-diperbarui: 2026-12-06
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-ukuran-genteng-3x2.jpg'
 sampulFokus: '50% 55%'
 sampulAlt: 'Ilustrasi satu lembar genteng aspal di atas papan multiplek dengan meteran terbentang di sepanjang lembarnya'
@@ -13,11 +13,11 @@ faq:
     a: 'Di daftar harga Atapura Jabodetabek per 6 Desember 2026, sekitar Rp21–22 ribu per lembar untuk Maxxi dan CTI, sekitar Rp29–31 ribu untuk Victory, dan sekitar Rp68 ribu untuk Tegola Premium Rectangular. Genteng aspal dijual per bundel, jadi angka per lembar ini hasil bagi harga bundel dengan isinya.'
   - q: 'Berapa harga atap bitumen per pack?'
     a: 'Satu pack atau bundel di daftar harga Atapura Jabodetabek per 6 Desember 2026: Maxxiroof Rp449.500 (3,10 m²), CTI CT3 dan CT5 Rp465.000 (3 m²), Promaxxi Rp336.400 (2,32 m²), Victory Standar Rp600.000 (3 m²), dan Tegola Premium Rectangular Rp1.419.775 (3,05 m²). Isi bundel beda per seri, jadi bandingkan juga harga per m²-nya.'
-  - q: 'Satu bundel genteng aspal isi berapa lembar?'
+  - q: 'Atap bitumen 1 dus (bundel) isi berapa lembar?'
     a: 'Tergantung seri: Maxxiroof dan CTI CT3 21 lembar, CTI CT5 22 lembar, CTI CT6 17 lembar, Promaxxi 16 lembar, Victory 21 lembar, dan Tegola Premium Rectangular 21 lembar. Luas tutupnya 2,3–3,5 m² per bundel.'
   - q: 'Berapa ukuran genteng aspal per lembar?'
     a: 'Sebagian besar panjangnya 1.000 mm dengan lebar 317,5–340 mm: Maxxiroof, Promaxxi, dan CTI CT3 1.000 × 333 mm; CTI CT5 dan CT6 1.000 × 317,5 mm; Tegola 1.000 × 337–340 mm.'
-  - q: 'Berapa tebal atap bitumen?'
+  - q: 'Berapa ketebalan genteng aspal?'
     a: 'Maxxiroof 3-tab tebalnya 2,66 mm dan Promaxxi laminasi dua lapis 5,2 mm, menurut halaman produk Maxxi. Merek lain yang kami jual belum mencantumkan tebal di dokumen resminya.'
   - q: 'Berapa lembar genteng aspal untuk 1 m²?'
     a: 'Sekitar 7 lembar per m² untuk genteng 3-tab: CTI CT3 21 lembar per 3 m², Maxxiroof 21 lembar per 3,10 m². Genteng laminasi seperti Promaxxi sekitar 6,9 lembar per m². Hitungan sebenarnya memakai bundel, bukan lembar.'
@@ -44,7 +44,7 @@ sumber:
 
 Toko dan marketplace sering menulis harga genteng aspal per lembar atau per pack, sedangkan kontraktor menulis harga per m². Akibatnya dua penawaran sulit dibandingkan. Di bawah ini semuanya kami ubah ke satuan yang sama, per seri, dari daftar harga Atapura untuk Jabodetabek yang berlaku sejak 6 Desember 2026.
 
-## Ukuran atap bitumen per lembar dan isi 1 bundel
+## Ukuran atap bitumen per lembar, dan 1 dus (bundel) isi berapa
 
 | Seri | Ukuran per lembar | Isi per bundel |
 |---|---|---|
@@ -65,7 +65,7 @@ Javabitumen belum kami cantumkan ukurannya karena dokumen resminya belum memuat 
 
 *Ilustrasi, bukan proyek Atapura. Genteng aspal dijual per bundel; isi dan luas tutupnya tertulis di kemasan tiap seri.*
 
-## Tebal atap bitumen
+## Ketebalan genteng aspal per merek
 
 Tebal atap bitumen berbeda per jenis: Maxxiroof 3-tab (lembar dengan tiga potongan lidah di tepi bawah) 2,66 mm, sedangkan Promaxxi laminasi dua lapis 5,2 mm, hampir dua kali lipat. CTI, Victory, dan Javabitumen tidak mencantumkan tebal di halaman produk resmi yang kami periksa. Beda 3-tab dan laminasi dijelaskan di [jenis genteng aspal](/panduan/atap-bitumen-genteng-aspal-sirap-shingle), dan beratnya per seri di [berat atap bitumen per m²](/panduan/berat-atap-bitumen-per-m2).
 

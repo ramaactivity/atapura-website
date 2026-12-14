@@ -52,7 +52,7 @@ Orang memutuskan ganti genteng beton atau keramik ke atap bitumen biasanya karen
 | Talang | Tidak ikut kami ganti; bila talang lama bocor, perbaiki terpisah sebelum atap baru dipasang. Flashing atap baru menyesuaikan tepinya |
 | Plafon | Tidak dibongkar dan tidak termasuk pekerjaan atap; tutup barang di bawahnya karena debu bisa jatuh dari celahnya |
 
-Yang selalu baru: papan alas (multiplek 12 mm atau GRC 9 mm), flashing, lapis kedap air, genteng aspal, dan nok. Tahapan lengkapnya ada di [jasa ganti atap rumah](/panduan/jasa-ganti-atap-rumah).
+Yang selalu baru: papan alas (multiplek 12 mm atau GRC 9 mm), flashing, lapis kedap air, genteng aspal, dan nok. Tahapan lengkapnya ada di [jasa ganti atap rumah](/panduan/jasa-ganti-atap-rumah), dan yang perlu disiapkan di dalam rumah selama atap dibuka ada di [ganti atap tanpa bongkar plafon](/panduan/ganti-atap-tanpa-bongkar-plafon).
 
 ## Apakah reng genteng lama bisa jadi tumpuan papan alas?
 

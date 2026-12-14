@@ -1426,3 +1426,19 @@ yang sinematik", "kalau kurang generate di Magnific".
   → hujan deras dari tepi atap. Kabupaten Bekasi (mirip Kabupaten Tangerang, dua varian drone tukang) → foto Magnific baru
   `area-kabupaten-bekasi-3x2.jpg`: rumah satu lantai di dataran rendah, angin kencang menjelang badai, pabrik samar = sorotan
   "puting beliung" daerah itu (permintaan Rama 14 Des).
+
+## 135 · 14 Desember 2026 · Kejar kata kunci yang halaman 1-nya lemah dulu (riset SERP)
+- Pemicu: Rama minta riset halaman 1 Google dan "keyword penting yang masih minim pesaing, bisa dimenangkan dengan mudah dulu".
+  Data & peta peluang: `docs/riset/serp-keyword-mudah-2026-12-14.md` (GSC API, 1.093 frasa autocomplete, Trends, 38 SERP
+  google.co.id lewat Chrome Rama; berhenti di captcha, tidak diisi).
+- Temuan kunci: di luar "atap bitumen", frasa turunan terlalu kecil untuk Trends → lalu lintas datang dari banyak ekor panjang.
+  Halaman 1 "harga genteng aspal CTI", "genteng bitumen Victory", "harga atap bitumen Tegola per m2", "1 dus isi berapa",
+  "ketebalan genteng aspal" berisi listing toko saja; "ganti atap tanpa bongkar plafon" berisi video + satu artikel.
+- Dikerjakan: (1) judul & deskripsi halaman merek atap dibangun otomatis: "Harga atap bitumen {merek} per m²: {seri}" +
+  "Genteng aspal {merek}: terpasang {harga Ops}…" (`produk/[slug].astro`; H1 tidak berubah, angka tetap dari Ops).
+  (2) Subjudul & FAQ artikel ukuran memakai frasa yang diketik orang ("1 dus (bundel) isi berapa", "ketebalan genteng aspal").
+  (3) Artikel baru `/panduan/ganti-atap-tanpa-bongkar-plafon` (sudut pemilik rumah: plafon, isi rumah, kenapa atap lama tidak
+  bisa ditumpuk), ditautkan dari tiga artikel ganti atap. Sampul sementara memakai `ganti-atap-per-bagian-3x2.jpg` (sama dengan
+  artikel izin) sampai Rama setuju satu gambar Magnific.
+- Tidak dikerjakan: menggemukkan "kelebihan dan kekurangan" — artikel kita sudah lebih padat (2 tabel, 5 sumber) dari pemenang
+  halaman 1 (±800 kata, tanpa tabel). Panjang bukan tujuannya.

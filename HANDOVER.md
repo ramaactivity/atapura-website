@@ -38,6 +38,16 @@
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
 
+## Terbaru (14 Desember 2026 malam) — kata kunci minim pesaing (DECISIONS 135)
+- Riset: `docs/riset/serp-keyword-mudah-2026-12-14.md` (38 SERP google.co.id via Chrome, 1.093 frasa autocomplete, Trends, GSC).
+- ✅ Judul/deskripsi 5 halaman merek atap memuat "Harga atap bitumen {merek} per m²" + "genteng aspal" + harga terpasang Ops.
+- ✅ Artikel ukuran: subjudul/FAQ "1 dus (bundel) isi berapa" dan "ketebalan genteng aspal".
+- ✅ Artikel baru `/panduan/ganti-atap-tanpa-bongkar-plafon` (tayang 14 Des, 3 tautan masuk).
+- ⏳ Sampul artikel itu masih kembar dengan artikel izin → butuh OK Rama untuk 1 gambar Magnific (±135 kredit).
+- ⏳ Urutan berikutnya (satu per sesi): warna genteng aspal → atap tidak berisik saat hujan (frasa umum) → kanopi & carport
+  (cek Ops luas minimum dulu) → bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
+- ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
+
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)
 - `docs/riset/audit-seo-geo-2026-12-14.md`: 480 tayang / 9 klik Google (29 Nov–12 Des, naik 3×), 82/83 terindeks Google,
   teknis 83/83 bersih, bot AI boleh masuk. Celah: **Bing hanya 5/83 halaman** (sumber ChatGPT Search & Copilot), merek

@@ -46,6 +46,11 @@ const galeri = [
 ];
 const kelompokUrl = new URL(`/produk#judul-${p.lini}`, Astro.site).href;
 const namaSaja = (g: Produk['warna'][number]) => g.daftar.every((w) => !w.hex && !fotoWarna(g.tekstur, w.nama));
+// SEO (docs/riset/serp-keyword-mudah-2026-12-14.md): halaman 1 "harga genteng aspal CTI", "genteng bitumen Victory", dst. isinya
+// listing toko. Judul memuat "Harga … per m²" dan deskripsi memuat "genteng aspal" + harga terpasang dari Ops (H1 tetap).
+const judulSeo = p.lini === 'atap' && hargaPasang ? p.judul.replace(/^Atap bitumen ([^:\s]+)/, 'Harga atap bitumen $1 per m²') : p.judul;
+const awalDeskripsi = p.lini === 'atap' && hargaPasang ? `Genteng aspal ${p.nama}: terpasang ${hargaPasang} di Jabodetabek, plus harga genteng saja per seri.` : '';
+const deskripsiSeo = !awalDeskripsi ? p.ringkas : `${awalDeskripsi} ${p.ringkas}`.length <= 160 ? `${awalDeskripsi} ${p.ringkas}` : awalDeskripsi;
 
 const schema = [
   {
@@ -90,7 +95,7 @@ const schema = [
 ];
 ---
 
-<Base title={`${p.judul} | Atapura`} description={p.ringkas} schema={schema}>
+<Base title={`${judulSeo} | Atapura`} description={deskripsiSeo} schema={schema}>
   <Header terang hitungHref={bisaDihitung ? `/hitung?merek=${encodeURIComponent(p.nama)}` : undefined} pesanWa={pesan} />
   <main class="pr">
     <section class="pr-buka">
