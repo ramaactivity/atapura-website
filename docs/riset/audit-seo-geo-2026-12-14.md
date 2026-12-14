@@ -59,3 +59,12 @@ lalu cron SEO dibuat bertindak sendiri — Tetra Ops DR-106). Data di bawah dita
 2. Rama: konfirmasi halaman Facebook "Atapura Karya Lestari" resmi → masuk sameAs + footer.
 3. Tautan dari situs lain (direktori, marketplace yang menautkan ke atapura.com) — ini yang membuat Bing & kata kunci uang bergerak.
 4. Cek ulang ±28 Des: jumlah halaman di Bing, status /panduan/cara-pasang-atap-bitumen, CTR artikel posisi 4–6 setelah tayangan > 50.
+
+## 6. Tindak lanjut 14 Des siang (DECISIONS 133)
+
+- ✅ Pantau Bing aktif di hermes (skrip + kunci disalin, md5 cocok). Baris pertama Senin 21 Des.
+- ✅ Facebook resmi → sameAs/footer/kontak/llms.txt. ✅ 3 deskripsi dipendekkan. ✅ "multiplek 9 mm" dibersihkan dari 7 artikel
+  (termasuk /panduan/cara-pasang-atap-bitumen yang belum terindeks; tanggal diperbarui → 14 Des).
+- ✅ Sitemap dikirim ulang ke Google & Bing; 12 URL berubah ke IndexNow + Bing.
+- Sengaja tidak diubah: /en/guides & /kontak (halaman daftar/kontak, sudah terindeks), 40 judul 61–70 karakter.
+- ⏳ Link toko Shopee/Tokopedia/TikTok Shop dari Rama; Google Business Profile; tautan dari situs lain.

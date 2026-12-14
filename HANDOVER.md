@@ -45,7 +45,13 @@
   `.env.local` (chmod 600); cadangan lama berakhiran `.bak-20261214`. Baris Bing pertama muncul di Ops saat cron Senin
   21 Des 06.00.
 - ⏳ SerpApi tinggal 3/250 bulan ini → peringkat mingguan dilewati sampai jatah terisi ulang.
-- ⏳ Tanya Rama: halaman Facebook "Atapura Karya Lestari" (halaman 1 Google untuk "atapura") resmi? Kalau ya → sameAs `bisnis.ts`.
+- ✅ Facebook "Atapura Karya Lestari" resmi (Rama 14 Des) → sameAs, footer, /kontak, llms.txt (DECISIONS 133).
+- ✅ 14 Des: "multiplek 9 mm" dibersihkan dari 7 artikel; 3 deskripsi > 160 karakter dipendekkan (DECISIONS 133).
+- ✅ 14 Des 14.34: sitemap dikirim ulang ke Google (API, 204) & Bing (SubmitFeed); 12 URL berubah ke IndexNow + Bing SubmitUrlBatch.
+- ⏳ Rama: kirim link toko Shopee, Tokopedia, TikTok Shop → isi `url` di `bisnis.sosial` (slot shopee/tokopedia sudah ada) +
+  `bisnis.sosmed`. Link tidak ditebak: Tokopedia /atapura, /atapuraid, /atapura-id = 410 (tidak ada); Shopee selalu 200.
+- ⏳ Rama: Xcode minta persetujuan lisensi (`sudo xcodebuild -license` di Terminal) — git/gh bawaan gagal; sementara pakai
+  `DEVELOPER_DIR=/Library/Developer/CommandLineTools`. Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node` (v26), bukan /usr/local/bin.
 
 ## Terbaru (10 Desember 2026) — panel chat WhatsApp (DECISIONS 131) + laporan website
 - Tombol Chat WhatsApp (menu atas) & tab Chat (HP) membuka panel topik (`ChatWa.astro`); pesan membawa halaman asal.
