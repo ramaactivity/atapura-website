@@ -4,7 +4,7 @@ ringkasan: 'Koefisien bahan dan contoh analisa harga satuan 1 m² atap bitumen (
 jawaban: 'Item AHSP PUPR untuk atap aspal/bitumen, juga di SE Dirjen Bina Konstruksi 182/SE/Dk/2025, menghitung lembaran 0,8 × 1 m di atas plywood 6 mm, bukan shingle. Untuk shingle, per m² atap dibutuhkan sekitar 1,10 m² genteng, 0,35 lembar multiplek 12 mm, 0,11 roll underlayer, dan 35 paku, ditambah flashing dan starter menurut keliling atap. Dengan harga Atapura, contoh CTI CT3 menghasilkan Rp400–450 ribu per m² terpasang.'
 kategori: 'Teknis'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-ahsp-3x2.jpg'
 sampulAlt: 'Ilustrasi meja estimator dari atas: gambar denah atap, sampel genteng aspal, potongan multiplek, gulungan underlayer, dan kalkulator'
 faq:
@@ -21,7 +21,7 @@ sumber:
     url: 'https://binakonstruksi.pu.go.id/?sdm_process_download=1&download_id=10205'
   - nama: 'Kementerian PUPR, AHSP Bidang Cipta Karya dan Perumahan, edisi sebelumnya (jdih.pu.go.id): A.4.5.2.33 genteng aspal 80 × 100 cm dan A.4.5.2.37 nok genteng aspal'
     url: 'https://maspetruk.dpupr.jatengprov.go.id/foto/Bagian%20IV%20AHSP%20BidCiptaKarya.pdf'
-  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: papan alas minimal 9 mm, sekrup tiap 300 mm, underlayment 1 × 10 m dengan sambungan 150 mm (10–15°) dan 100 mm (di atas 15°), starter, 4 paku per lembar'
+  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: papan alas di bawah genteng, sekrup tiap 300 mm, underlayment 1 × 10 m dengan sambungan 150 mm (10–15°) dan 100 mm (di atas 15°), starter, 4 paku per lembar'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
   - nama: 'CTI, halaman produk CT3: 1.000 × 333 mm, 21 lembar, 3 m² per bundel'
     url: 'https://www.ct-i.co.kr/portfolio-item/ct3-3-tab-asphalt-roofing-shingle-2/'
@@ -41,7 +41,7 @@ AHSP (analisa harga satuan pekerjaan) Bidang Cipta Karya yang berlaku sekarang, 
 
 Edisi sebelumnya (Bagian IV AHSP Bidang Cipta Karya dan Perumahan) memuat item yang sama dengan kode A.4.5.2.33 dan A.4.5.2.37; bedanya, kepala tukang di sana 0,003 OH per m² dan mandor nok 0,006 OH. OH adalah orang-hari: jumlah hari kerja satu orang untuk satu satuan pekerjaan.
 
-Shingle berukuran lain. CTI CT3, misalnya, 1.000 × 333 mm, 21 lembar per bundel 3 m² atau 7 lembar per m², dan panduan pemasangan CTI memintanya dipasang di atas papan minimal 9 mm dengan underlayer, flashing, dan starter. Item di atas tidak memuat underlayer, flashing, maupun starter, dan alasnya plywood 6 mm. Jadi RAB shingle yang memakainya tidak menggambarkan pekerjaan sesuai panduan pabrik.
+Shingle berukuran lain. CTI CT3, misalnya, 1.000 × 333 mm, 21 lembar per bundel 3 m² atau 7 lembar per m², dan panduan pemasangan CTI memintanya dipasang di atas papan alas (Atapura memakai multiplek 12 mm atau GRC 9 mm) dengan underlayer, flashing, dan starter. Item di atas tidak memuat underlayer, flashing, maupun starter, dan alasnya plywood 6 mm. Jadi RAB shingle yang memakainya tidak menggambarkan pekerjaan sesuai panduan pabrik.
 
 Pedomannya sendiri menyediakan jalur. Merujuk Permen PUPR 8/2023 Pasal 17 ayat (1), SE Dirjen Bina Konstruksi 182/SE/Dk/2025 menyebut bahwa bila AHSP yang diperlukan belum ada, dapat dipakai AHSP lain dalam Permen atau SE tersebut, referensi lain berdasarkan pendekatan SNI, atau perhitungan teknis dan analisis produktivitas yang diusulkan melalui Pimpinan Tinggi Madya kepada unit yang membidangi jasa konstruksi. Analisa di bawah adalah perhitungan teknis dari panduan pabrik dan angka hitung Atapura; untuk proyek pemerintah, pemakaiannya tetap mengikuti jalur usulan tersebut.
 
@@ -116,6 +116,6 @@ Di RAB, hasil analisa masuk sebagai satu baris: uraian "Penutup atap genteng asp
 
 ## Untuk pemilik rumah yang menerima RAB
 
-Cek empat hal di baris atap: alasnya multiplek atau GRC minimal 9 mm, bukan plywood 6 mm; underlayer, flashing, dan starter tertulis; volumenya luas atap miring, bukan luas lantai; rangka dan bongkar atap lama ditulis sebagai baris sendiri. Untuk membandingkan harganya, masukkan luas dan merek di [kalkulator atap bitumen](/hitung).
+Cek empat hal di baris atap: alasnya multiplek 12 mm atau GRC 9 mm, bukan plywood 6 mm; underlayer, flashing, dan starter tertulis; volumenya luas atap miring, bukan luas lantai; rangka dan bongkar atap lama ditulis sebagai baris sendiri. Untuk membandingkan harganya, masukkan luas dan merek di [kalkulator atap bitumen](/hitung).
 
 Spesifikasi teknis untuk RKS, dari rangka sampai nok, ada di [spesifikasi teknis atap bitumen](/panduan/spesifikasi-teknis-atap-bitumen-rks), dan urutan pekerjaannya di [cara pasang atap bitumen](/panduan/cara-pasang-atap-bitumen). Untuk proyek dengan volume besar, kirim gambar kerja atau BoQ (daftar volume per item pekerjaan) lewat WhatsApp; admin mengirim [penawaran tertulis](/perusahaan) yang merinci material, aksesoris, jasa, dan perkiraan hari kerja. Survey di Jabodetabek tanpa biaya; proyek di luar Jabodetabek dihitung bersama admin.

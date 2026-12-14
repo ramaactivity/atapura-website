@@ -4,7 +4,7 @@ ringkasan: 'Bahan atap gazebo dari genteng aspal, tanah liat, sirap kayu, sampai
 jawaban: 'Atap gazebo yang bagus mengikuti bentuk dan kekuatan rangkanya. Untuk gazebo limas atau segi delapan berangka ramping, genteng aspal di atas papan multiplek paling mudah dibentuk dan beratnya hanya 8,7–12,3 kg per m². Genteng tanah liat dan beton lebih panjang umurnya tetapi butuh rangka kuat, dan genteng keramik butuh sudut minimal 25–30°. Atap gazebo 3 × 3 m dengan teritis 50 cm dan sudut 30° luasnya sekitar 18,5 m².'
 kategori: 'Dasar'
 terbit: 2026-11-25
-diperbarui: 2026-12-06
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-gazebo-3x2.jpg'
 sampulAlt: 'Ilustrasi kolong atap gazebo limas dilihat dari bawah: empat jurai kayu bertemu di tiang puncak, kasau sejajar, papan multiplek dicat putih gading, lampu rotan, dan tepi tipis genteng aspal di pinggir atap'
 faq:
@@ -19,11 +19,11 @@ faq:
   - q: 'Apakah rangka gazebo boleh baja ringan?'
     a: 'Boleh. Pabrikan CTI menyarankan baja ringan atau baja kanal C untuk genteng aspal, dengan papan multiplek di atasnya. Gazebo berangka kayu juga bisa, asalkan kayunya lurus, kering, dan papan alasnya rata.'
   - q: 'Bagaimana agar bagian bawah atap gazebo terlihat rapi?'
-    a: 'Panduan CTI meminta multiplek minimal 15 mm, atau sekrupnya dicat, kalau rangka atap terlihat dari dalam; untuk atap biasa minimal 9 mm. Permukaan papannya bisa dicat atau dipelitur, atau ditutup plafon kalau ingin rata.'
+    a: 'Panduan CTI meminta multiplek minimal 15 mm, atau sekrupnya dicat, kalau rangka atap terlihat dari dalam; untuk atap yang tertutup plafon, Atapura memakai multiplek 12 mm. Permukaan papannya bisa dicat atau dipelitur, atau ditutup plafon kalau ingin rata.'
   - q: 'Berapa biaya atap gazebo bitumen?'
     a: 'Dihitung per komponen dengan genteng aspal Maxxi atau CTI dan multiplek 12 mm, atap gazebo 3 × 3 m seluas sekitar 18,5 m² berkisar Rp8,6–9,6 juta di Jabodetabek (harga 20 November 2026), belum termasuk rangka. Per m² ini lebih tinggi dari atap rumah karena atap kecil tetap butuh bundel, papan, dan flashing tepi yang utuh. Angka final kami tulis setelah survey.'
 sumber:
-  - nama: 'CTI, panduan pemasangan Rev. September 2024: multiplek minimal 9 mm, minimal 15 mm atau sekrup dicat bila rangka terlihat dari dalam; bidang atap segitiga dipasang mengacu garis as tengah; pemasangan nok (lembar dipotong tiga lalu dilipat); 6 paku dan sealant untuk daerah berangin kencang'
+  - nama: 'CTI, panduan pemasangan Rev. September 2024: multiplek minimal 15 mm atau sekrup dicat bila rangka terlihat dari dalam; bidang atap segitiga dipasang mengacu garis as tengah; pemasangan nok (lembar dipotong tiga lalu dilipat); 6 paku dan sealant untuk daerah berangin kencang'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
   - nama: 'CTI, tanya jawab: rangka baja ringan atau kanal C, garansi produk 30 tahun'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
@@ -71,7 +71,7 @@ Gazebo minimalis atau modern biasanya beratap pelana atau limas yang lebih landa
 
 ## Bagian bawah atap yang terlihat dari dalam
 
-Di rumah, papan alas tertutup plafon. Di gazebo, papan itu biasanya terlihat langsung dari bawah. Panduan CTI meminta multiplek minimal 15 mm, atau sekrupnya dicat, kalau rangka terlihat dari dalam. Untuk atap yang tertutup plafon, panduan yang sama memakai multiplek minimal 9 mm.
+Di rumah, papan alas tertutup plafon. Di gazebo, papan itu biasanya terlihat langsung dari bawah. Panduan CTI meminta multiplek minimal 15 mm, atau sekrupnya dicat, kalau rangka terlihat dari dalam. Untuk atap yang tertutup plafon, standar Atapura multiplek 12 mm.
 
 Permukaan papan bisa dicat, dipelitur, atau ditutup plafon kalau ingin rata. Kalau ingin kasau kayu tetap terlihat dari bawah, papan alas dipasang di atas kasau, lalu underlayer dan genteng aspal di atasnya.
 

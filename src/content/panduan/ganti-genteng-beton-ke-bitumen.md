@@ -4,12 +4,12 @@ ringkasan: 'Ganti genteng beton, keramik, atau tanah liat ke atap bitumen: bagia
 jawaban: 'Genteng beton, keramik, atau tanah liat bisa diganti atap bitumen tanpa membangun atap baru. Gentengnya dibongkar, rangka dan reng lama diperiksa, lalu papan alas disekrup di atas reng yang masih lurus dan sehat. Kemiringan atap genteng lama umumnya sudah cukup: genteng keramik misalnya butuh 25–30°, genteng aspal mulai 10–15° tergantung merek. Di Atapura (harga November 2026), atap bitumen terpasang di atas rangka lama Rp380–450 ribu per m².'
 kategori: 'Pemasangan'
 terbit: 2026-12-01
-diperbarui: 2026-12-01
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-ganti-genteng-beton-3x2.jpg'
 sampulAlt: 'Ilustrasi tangan tukang bersarung mengangkat satu genteng beton tua, memperlihatkan reng dan kasau kayu di bawahnya'
 faq:
   - q: 'Apakah reng genteng lama bisa dipakai untuk atap bitumen?'
-    a: 'Sering bisa. Reng genteng keramik dipasang rapat, misalnya 27 cm menurut lembar data salah satu produsen, sedangkan CTI memakai reng berjarak 40,5 cm untuk papan 9 mm dan 60,5 cm untuk papan 12 mm. Reng lama yang lurus, sehat, dan sebidang bisa langsung menjadi tumpuan papan alas. Reng yang lapuk atau tidak sebidang diganti, dan tepi papan yang tidak jatuh di reng diberi tumpuan tambahan.'
+    a: 'Sering bisa. Reng genteng keramik dipasang rapat, misalnya 27 cm menurut lembar data salah satu produsen, sedangkan CTI memakai reng berjarak 40,5 cm untuk GRC 9 mm dan 60,5 cm untuk papan 12 mm. Reng lama yang lurus, sehat, dan sebidang bisa langsung menjadi tumpuan papan alas. Reng yang lapuk atau tidak sebidang diganti, dan tepi papan yang tidak jatuh di reng diberi tumpuan tambahan.'
   - q: 'Apakah kemiringan atap genteng beton cukup untuk atap bitumen?'
     a: 'Umumnya cukup. Genteng keramik butuh kemiringan 25–30° menurut produsennya, sedangkan Maxxi mencantumkan 15–90° dan CTI punya cara khusus mulai 10°. Atap yang dulu memakai genteng hampir selalu lebih curam dari batas minimal genteng aspal, tetapi kemiringannya tetap diukur saat survey.'
   - q: 'Berapa biaya ganti genteng beton ke atap bitumen?'
@@ -24,9 +24,9 @@ sumber:
     url: 'https://eprints.umm.ac.id/id/eprint/15458/3/BAB%20II.pdf'
   - nama: 'Maxxiroof dan Promaxxi: 27 kg per bundel berisi 3,10 m² dan 2,32 m² (8,7 dan 11,6 kg/m²); rentang kemiringan 15–90°'
     url: 'https://maxxiroof.com/promaxxi/'
-  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: reng 405 mm, multiplek minimal 9 mm, sekrup tiap 300 mm, cara khusus 10–15°'
+  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: reng 405 mm, sekrup tiap 300 mm, cara khusus 10–15°'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
-  - nama: 'CTI, tanya jawab: jarak reng 40,5 cm untuk multiplek/GRC 9 mm dan 60,5 cm untuk 12 mm'
+  - nama: 'CTI, tanya jawab: jarak reng 40,5 cm untuk GRC 9 mm dan 60,5 cm untuk papan 12 mm'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
   - nama: 'ARMA: penyebab genteng aspal bergelombang, termasuk papan alas yang tidak rata atau basah'
     url: 'https://www.asphaltroofing.org/plain-facts-about-buckled-shingles/'
@@ -56,7 +56,7 @@ Yang selalu baru: papan alas (multiplek 12 mm atau GRC 9 mm), flashing, lapis ke
 
 ## Apakah reng genteng lama bisa jadi tumpuan papan alas?
 
-Sering bisa, dan ini yang membuat penggantian lebih hemat. Genteng keramik dipasang di reng yang rapat: lembar data salah satu produsen menulis jarak reng 27 cm. Panduan CTI memakai reng berjarak 40,5 cm di bawah papan 9 mm, dan tanya jawab CTI menyebut 60,5 cm untuk papan 12 mm. Artinya, reng genteng keramik sudah lebih rapat dari yang diminta pabrik genteng aspal. Reng genteng beton bisa lebih renggang, jadi jaraknya diukur dulu saat survey.
+Sering bisa, dan ini yang membuat penggantian lebih hemat. Genteng keramik dipasang di reng yang rapat: lembar data salah satu produsen menulis jarak reng 27 cm. Panduan CTI memakai reng berjarak 40,5 cm di bawah GRC 9 mm, dan tanya jawab CTI menyebut 60,5 cm untuk papan 12 mm. Artinya, reng genteng keramik sudah lebih rapat dari yang diminta pabrik genteng aspal. Reng genteng beton bisa lebih renggang, jadi jaraknya diukur dulu saat survey.
 
 Tiga hal yang kami periksa sebelum reng lama dipakai:
 

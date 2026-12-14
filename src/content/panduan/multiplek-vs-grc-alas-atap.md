@@ -4,7 +4,7 @@ ringkasan: 'Alas atap bitumen: multiplek 12 mm atau GRC 9 mm? Perbandingan harga
 jawaban: 'Alas atap bitumen yang Atapura pasang adalah multiplek 12 mm atau GRC 9 mm. Multiplek lebih hemat, sekitar Rp60 ribu/m² dibanding GRC Rp73 ribu/m², dan menurut CTI bisa dipasang di atas reng berjarak 605 mm. GRC 9 mm butuh reng lebih rapat, 405 mm, tetapi tidak berbahan kayu sehingga dipilih untuk lokasi lembap.'
 kategori: 'Perbandingan'
 terbit: 2026-12-18
-diperbarui: 2026-12-18
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/aksesoris-grc-3x2.jpg'
 sampulAlt: 'Ilustrasi tumpukan papan GRC dan bor di atas rangka baja ringan, sebagian papan sudah terpasang sebagai alas atap'
 faq:
@@ -19,7 +19,7 @@ faq:
 sumber:
   - nama: 'CTI, panduan pemasangan Rev. September 2024: reng 405 mm, sekrup tiap 300 mm, flashing keliling papan, rangka terekspos'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
-  - nama: 'CTI, tanya jawab: jarak reng 40,5 cm untuk papan 9 mm dan 60,5 cm untuk papan 12 mm'
+  - nama: 'CTI, tanya jawab: jarak reng 40,5 cm untuk GRC 9 mm dan 60,5 cm untuk papan 12 mm'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
   - nama: 'ARMA: celah papan minimal 1/8 inci, papan basah, dan genteng bergelombang'
     url: 'https://www.asphaltroofing.org/plain-facts-about-buckled-shingles/'
@@ -55,7 +55,7 @@ Berat per lembar sengaja tidak kami cantumkan, karena belum ada angka resmi dari
 
 ## Kenapa jarak reng untuk GRC 9 mm lebih rapat?
 
-CTI mengaitkan jarak reng dengan tebal papan. Di halaman tanya jawabnya, CTI menulis jarak reng standar 40,5 cm untuk papan 9 mm dan 60,5 cm untuk papan 12 mm. Panduan pemasangannya memakai reng 405 mm di atas kuda-kuda baja ringan berjarak 800–1.200 mm.
+CTI mengaitkan jarak reng dengan tebal papan. Di halaman tanya jawabnya, CTI menulis jarak reng standar 40,5 cm untuk papan 9 mm (di Atapura berarti GRC 9 mm) dan 60,5 cm untuk papan 12 mm. Panduan pemasangannya memakai reng 405 mm di atas kuda-kuda baja ringan berjarak 800–1.200 mm.
 
 Akibatnya, GRC 9 mm butuh baris reng sekitar 1,5 kali lebih banyak dibanding multiplek 12 mm pada bidang atap yang sama. Pada rumah dengan rangka lama, jarak reng yang sudah ada ikut menentukan papan mana yang bisa dipakai tanpa menambah reng. Pada rangka baru, jaraknya bisa disesuaikan sejak awal. Pilihan rangkanya dibahas di [rangka atap bitumen: baja ringan atau kayu](/panduan/rangka-atap-bitumen-baja-ringan-atau-kayu).
 

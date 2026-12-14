@@ -1391,3 +1391,20 @@ Masukan Bang Gilang lewat Rama ("tiap model masalahnya beda harga", lengkapi yan
   guides/x.md → /en/guides/x) + /panduan dikirim lewat `scripts/indexnow.mjs`. Hanya URL baru, sekali — kiriman ulang URL yang
   sama membuat kiriman diabaikan. Tanpa artikel hari itu = job dilewati.
 - Pemantauan jumlah halaman di Bing ada di Ops (Ops DECISIONS 300), tampil di Lainnya → SEO & GEO.
+
+## 133 · 14 Desember 2026 · Facebook resmi masuk sameAs; "multiplek 9 mm" dibersihkan dari 7 artikel
+
+Rama 14 Des: halaman Facebook "Atapura Karya Lestari" (facebook.com/p/Atapura-Karya-Lestari-61597139163620/, halaman 1 Google
+untuk "atapura") resmi milik Atapura, lalu "selesaikan dan perbaiki semua yang masih ❌" dari audit SEO/GEO 14 Des.
+- Facebook masuk `bisnis.sosmed` (JSON-LD sameAs, ikut llms.txt) dan `bisnis.sosial` (ikon footer + kartu /kontak). Ikon dari
+  Simple Icons (CC0), sama dengan ikon lain. Tujuan: Google & AI menyambungkan merek "atapura" ke profil yang sama.
+- Temuan sampingan audit: 7 artikel masih mengutip panduan CTI "multiplek minimal 9 mm" / "papan 9 mm", bertentangan dengan
+  aturan Rama 3 Nov (standar multiplek 12 mm; tipis = di bawah standar). Ditulis ulang: multiplek 12 mm atau GRC 9 mm;
+  jarak reng CTI 405 mm dikaitkan ke GRC 9 mm, 605 mm ke papan 12 mm; kutipan sumber tidak lagi menyebut multiplek 9 mm.
+  `diperbarui` artikel itu → 14 Des. Halaman internal kit marketplace tetap memuat SKU "Multiplek 9 mm" karena itu barang
+  jualan dari katalog Ops, bukan standar pasang.
+- 3 deskripsi > 160 karakter dipendekkan (/garansi, /produk/tegola, /produk/victory) supaya tidak dipotong Google.
+- Tidak diubah, dengan alasan: /en/guides dan /kontak "tipis" karena halaman daftar/kontak (sudah terindeks; teks pengisi = slop);
+  40 judul 61–70 karakter (Base.astro sudah membuang akhiran merek di atas 65).
+- Setelah deploy: sitemap dikirim ulang ke Google (Search Console) dan Bing, URL yang berubah ke IndexNow (Bing, Copilot,
+  ChatGPT Search) — izin Rama 14 Des.

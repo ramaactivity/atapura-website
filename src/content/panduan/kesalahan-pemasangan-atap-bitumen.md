@@ -4,7 +4,7 @@ ringkasan: 'Kesalahan pemasangan atap bitumen per tahap, dari papan alas sampai 
 jawaban: 'Kesalahan pemasangan atap bitumen yang paling berisiko membuat bocor ada di lapis yang nanti tertutup: flashing yang terlewat di tepi dan pertemuan dinding, sambungan underlayer yang kurang menumpuk, paku yang miring atau di luar posisinya, dan jurai dalam yang dipaku terlalu dekat garis jurai. Papan alas yang basah atau dipasang tanpa celah membuat genteng bergelombang. Panduan CTI memakai 4 paku per lembar dan sambungan underlayer 100 mm untuk atap di atas 15°.'
 kategori: 'Pemasangan'
 terbit: 2026-12-04
-diperbarui: 2026-12-04
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-kesalahan-pasang-3x2.jpg'
 sampulAlt: 'Ilustrasi makro jalur paku genteng aspal sebelum baris berikutnya dipasang: satu paku tertancap miring, dua paku menempel rata'
 faq:
@@ -13,13 +13,13 @@ faq:
   - q: 'Kenapa genteng aspal bergelombang setelah dipasang?'
     a: 'Menurut ARMA, gelombang yang mengikuti garis sambungan papan berasal dari papan alas yang bergerak setelah menyerap air atau dipasang tanpa celah, sedangkan gelombang acak berasal dari underlayer yang berkerut. ARMA menyarankan celah antar papan minimal 1/8 inci, sekitar 3 mm, dan papan kering saat ditutup.'
   - q: 'Bolehkah genteng aspal dipaku langsung ke reng tanpa papan alas?'
-    a: 'Tidak. Panduan CTI memakai papan alas minimal 9 mm yang disekrup tiap 300 mm dan 50 mm dari tepi. Genteng aspal lentur, jadi tanpa papan ia melendut mengikuti jarak reng dan paku tidak punya tempat menancap yang rata.'
+    a: 'Tidak. Panduan CTI memakai papan alas yang disekrup tiap 300 mm dan 50 mm dari tepi (Atapura: multiplek 12 mm atau GRC 9 mm). Genteng aspal lentur, jadi tanpa papan ia melendut mengikuti jarak reng dan paku tidak punya tempat menancap yang rata.'
   - q: 'Apakah kesalahan pemasangan ditanggung garansi?'
     a: 'Kesalahan pasang ditanggung garansi pemasangan dari pemasangnya, bila ada dan tertulis; cacat produk atau material diklaim lewat garansi pabrik masing-masing merek. Atap yang dipasang Atapura bergaransi pemasangan 5 tahun sejak serah terima untuk kebocoran akibat pemasangan dan pemasangan yang tidak sesuai panduan pabrik. Pekerjaan yang diubah atau diperbaiki pihak lain tidak termasuk.'
 sumber:
-  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: multiplek minimal 9 mm, sekrup tiap 300 mm dan 50 mm dari tepi, flashing keliling papan sebelum underlayment, sambungan underlayment 150 mm (10–15°) dan 100 mm (di atas 15°), starter, tumpang tindih baris 190 mm, 4 paku per lembar (6 atau lebih + sealant untuk angin kencang, sudut di atas 60°, atau mansard), jurai dalam, nok'
+  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: papan alas, sekrup tiap 300 mm dan 50 mm dari tepi, flashing keliling papan sebelum underlayment, sambungan underlayment 150 mm (10–15°) dan 100 mm (di atas 15°), starter, tumpang tindih baris 190 mm, 4 paku per lembar (6 atau lebih + sealant untuk angin kencang, sudut di atas 60°, atau mansard), jurai dalam, nok'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
-  - nama: 'CTI, tanya jawab: multiplek atau GRC 9 mm atau 12 mm'
+  - nama: 'CTI, tanya jawab: tebal papan alas multiplek atau GRC dan jarak reng'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
   - nama: 'Maxxiroof, halaman produk dan tanya jawab (rentang kemiringan 15°–90°)'
     url: 'https://maxxiroof.com/'
@@ -43,7 +43,7 @@ Daftar kesalahan pemasangan atap bitumen yang beredar biasanya berhenti di lima 
 |---|---|---|
 | Rangka | Rangka melendut atau tidak sejajar dibiarkan | Kelurusan dicek dulu; bagian yang melendut diganjal atau diganti, karena genteng aspal mengikuti bentuk papan di bawahnya |
 | Rangka | Atap lebih landai dari batas pabrik | Maxxi 15–90°; CTI punya cara khusus untuk 10–15° dengan sambungan underlayer 150 mm |
-| Papan alas | Genteng dipaku langsung ke reng tanpa papan | Multiplek minimal 9 mm (panduan CTI; tanya jawab CTI memakai multiplek atau GRC 9 atau 12 mm), disekrup tiap 300 mm dan 50 mm dari tepi |
+| Papan alas | Genteng dipaku langsung ke reng tanpa papan | Multiplek 12 mm atau GRC 9 mm, disekrup tiap 300 mm dan 50 mm dari tepi |
 | Papan alas | Papan dipasang rapat atau dalam keadaan basah | Celah antar papan minimal 1/8 inci (±3 mm) dan papan kering saat ditutup (ARMA) |
 | Flashing | Flashing tepi tidak dipasang | Flashing mengelilingi papan sebelum underlayer (CTI) |
 | Flashing | Pertemuan atap dengan dinding hanya ditambal sealant | Step flashing (pelat logam kecil berbentuk L) diselipkan di tiap baris genteng, dipaku ke atap, lalu ditutup counter flashing (ARMA) |

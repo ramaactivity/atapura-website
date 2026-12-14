@@ -8,6 +8,7 @@ import Logo from './Logo.astro';
 import ikonInstagram from '../assets/ikon/instagram.svg?raw';
 import ikonTiktok from '../assets/ikon/tiktok.svg?raw';
 import ikonThreads from '../assets/ikon/threads.svg?raw';
+import ikonFacebook from '../assets/ikon/facebook.svg?raw';
 import ikonX from '../assets/ikon/x.svg?raw';
 import ikonShopee from '../assets/ikon/shopee.svg?raw';
 import ikonTokopedia from '../assets/ikon/tokopedia.svg?raw';
@@ -20,7 +21,7 @@ const { lang = 'id' } = Astro.props;
 const en = lang === 'en';
 const waPesan = en ? 'Hi Atapura, I have a question about an asphalt shingle roof.' : 'Halo Atapura, saya mau tanya soal atap bitumen.';
 
-const ikon: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads, x: ikonX, shopee: ikonShopee, tokopedia: ikonTokopedia };
+const ikon: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads, facebook: ikonFacebook, x: ikonX, shopee: ikonShopee, tokopedia: ikonTokopedia };
 // Baris ikon = media sosial saja. WhatsApp & email sudah di kolom Kontak (juga kolomEn), tidak diulang sebagai ikon
 // (Hick's Law, DECISIONS 125).
 const sosial = [

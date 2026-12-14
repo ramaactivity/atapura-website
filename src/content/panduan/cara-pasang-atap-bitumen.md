@@ -1,19 +1,19 @@
 ---
 judul: 'Cara pemasangan atap bitumen: 9 langkah dari rangka sampai nok'
 ringkasan: 'Urutan pasang genteng aspal sesuai panduan pabrik: rangka dan jarak reng, papan alas, flashing, underlayer, starter, 4 paku per lembar, jurai dalam, dan nok.'
-jawaban: 'Atap bitumen (genteng aspal) dipasang dari bawah ke atas dalam sembilan langkah: rangka dan reng berjarak 405 mm, papan alas multiplek atau GRC minimal 9 mm yang disekrup tiap 300 mm, flashing di sekeliling papan, underlayer dengan sambungan 100–150 mm, starter di tepi bawah, genteng dengan tumpang tindih 190 mm dan 4 paku per lembar, jurai dalam, lalu nok dari lembar yang dipotong tiga.'
+jawaban: 'Atap bitumen (genteng aspal) dipasang dari bawah ke atas dalam sembilan langkah: rangka dan reng (605 mm untuk multiplek 12 mm, 405 mm untuk GRC 9 mm), papan alas yang disekrup tiap 300 mm, flashing di sekeliling papan, underlayer dengan sambungan 100–150 mm, starter di tepi bawah, genteng dengan tumpang tindih 190 mm dan 4 paku per lembar, jurai dalam, lalu nok dari lembar yang dipotong tiga.'
 kategori: 'Pemasangan'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-14
 sampul: '../../../assets/gambar/magnific/artikel-cara-pasang-3x2.jpg'
 sampulAlt: 'Ilustrasi atap setengah jadi: underlayer hitam, flashing di tepi, tiga baris genteng aspal, dan satu lembar genteng siap dipasang di samping palu'
 faq:
   - q: 'Bagaimana cara memasang atap bitumen?'
     a: 'Urutannya: pasang papan alas di atas reng dan sekrup tiap 300 mm, pasang flashing di sekeliling papan, tempel underlayer dari bawah ke atas, pasang starter di tepi bawah, lalu genteng baris demi baris dengan 4 paku per lembar. Terakhir jurai dalam dan nok.'
   - q: 'Rangka atap bitumen pakai apa?'
-    a: 'CTI merekomendasikan rangka baja ringan atau baja berat profil C, dengan kuda-kuda berjarak 800–1.200 mm. Jarak reng 405 mm untuk multiplek atau GRC 9 mm, dan 605 mm untuk papan 12 mm. Rangka kayu juga dipakai; kelebihan dan risikonya dibahas di artikel rangka atap bitumen.'
+    a: 'CTI merekomendasikan rangka baja ringan atau baja berat profil C, dengan kuda-kuda berjarak 800–1.200 mm. Jarak reng 605 mm untuk multiplek 12 mm dan 405 mm untuk GRC 9 mm. Rangka kayu juga dipakai; kelebihan dan risikonya dibahas di artikel rangka atap bitumen.'
   - q: 'Berapa jarak reng atap bitumen?'
-    a: 'Panduan CTI memakai reng berjarak 405 mm di bawah multiplek atau GRC 9 mm. Untuk papan 12 mm, tanya jawab CTI menyebut jarak reng 605 mm. Kuda-kuda baja ringan di bawahnya berjarak 800–1.200 mm.'
+    a: 'Tanya jawab CTI menyebut jarak reng 605 mm untuk papan 12 mm (standar Atapura: multiplek 12 mm) dan 405 mm untuk GRC 9 mm. Kuda-kuda baja ringan di bawahnya berjarak 800–1.200 mm.'
   - q: 'Bagaimana urutan dan susunan pemasangan atap bitumen?'
     a: 'Urutan pasangnya: rangka, reng, papan alas (multiplek atau GRC), flashing di sekeliling papan, underlayer (lapis kedap air), starter di tepi bawah, genteng aspal, lalu nok di puncak. Pertemuan atap dengan dinding diberi flashing tambahan.'
   - q: 'Berapa lama proses pemasangan atap bitumen?'
@@ -21,9 +21,9 @@ faq:
   - q: 'Bisa pasang atap bitumen sendiri?'
     a: 'Langkahnya bisa dipelajari dari panduan pabrik, tetapi kesalahan paling sering terjadi di bagian yang nanti tertutup: posisi paku, sambungan underlayer, dan flashing. Kesalahan itu baru terlihat saat atap bocor, dan pemasangan sendiri tidak punya garansi pemasangan yang menanggung perbaikannya. Pekerjaan ini juga dilakukan di ketinggian dan sebagian memakai torching gun (alat api), jadi butuh alat pengaman.'
 sumber:
-  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: perlengkapan, kuda-kuda 800–1.200 mm, reng 405 mm, multiplek minimal 9 mm, sekrup 300 mm dan 50 mm dari tepi, flashing keliling papan, underlayment 1 × 10 m dengan sambungan 150 mm (10–15°) dan 100 mm (di atas 15°), starter, tumpang tindih 190 mm, 4 paku per lembar (6 + sealant untuk angin kencang, sudut di atas 60°, atau mansard), arah pasang, nok, jurai anyam dan potong'
+  - nama: 'CTI, Petunjuk Pemasangan Rev. September 2024: perlengkapan, kuda-kuda 800–1.200 mm, reng 405 mm, sekrup 300 mm dan 50 mm dari tepi, flashing keliling papan, underlayment 1 × 10 m dengan sambungan 150 mm (10–15°) dan 100 mm (di atas 15°), starter, tumpang tindih 190 mm, 4 paku per lembar (6 + sealant untuk angin kencang, sudut di atas 60°, atau mansard), arah pasang, nok, jurai anyam dan potong'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
-  - nama: 'CTI, tanya jawab: rangka baja ringan atau baja profil C; jarak reng 40,5 cm untuk multiplek/GRC 9 mm dan 60,5 cm untuk 12 mm'
+  - nama: 'CTI, tanya jawab: rangka baja ringan atau baja profil C; jarak reng 40,5 cm untuk GRC 9 mm dan 60,5 cm untuk papan 12 mm'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
   - nama: 'CTI, video demo pemasangan CT3'
     url: 'https://www.youtube.com/watch?v=tZZjxBYU9FM'
@@ -43,11 +43,11 @@ Kalau ini penggantian atap, atap lama dibongkar per bagian, hanya seluas yang bi
 
 ## 1. Rangka dan jarak reng
 
-Panduan CTI memakai kuda-kuda baja ringan berjarak 800–1.200 mm. Di atasnya dipasang reng (batang melintang tempat papan alas disekrup) berjarak 405 mm untuk papan 9 mm. Untuk multiplek atau GRC 12 mm, tanya jawab CTI menyebut jarak reng 605 mm. Kemiringan atap minimal 10–15° tergantung merek; cara mengukurnya ada di [kemiringan atap bitumen minimal](/panduan/kemiringan-atap-bitumen-minimal), dan pilihan bahan rangkanya di [rangka atap bitumen: baja ringan atau kayu](/panduan/rangka-atap-bitumen-baja-ringan-atau-kayu).
+Panduan CTI memakai kuda-kuda baja ringan berjarak 800–1.200 mm. Di atasnya dipasang reng (batang melintang tempat papan alas disekrup) berjarak 605 mm untuk multiplek atau GRC 12 mm, dan 405 mm untuk GRC 9 mm (tanya jawab CTI). Kemiringan atap minimal 10–15° tergantung merek; cara mengukurnya ada di [kemiringan atap bitumen minimal](/panduan/kemiringan-atap-bitumen-minimal), dan pilihan bahan rangkanya di [rangka atap bitumen: baja ringan atau kayu](/panduan/rangka-atap-bitumen-baja-ringan-atau-kayu).
 
 ## 2. Papan alas multiplek atau GRC
 
-Multiplek atau GRC dipasang di atas reng. Panduan CTI menetapkan multiplek minimal 9 mm, dan tanya jawab CTI memakai ukuran 9 mm atau 12 mm untuk multiplek maupun GRC. Sekrupnya menembus papan sampai ke reng, berjarak 300 mm, dan sekrup terakhir 50 mm dari tepi atap. Kalau rangka atap terlihat dari dalam ruangan, CTI meminta multiplek minimal 15 mm atau sekrupnya dicat. Papan harus rata, karena genteng aspal lentur dan mengikuti permukaan di bawahnya.
+Papan alas dipasang di atas reng. Standar Atapura multiplek 12 mm atau GRC (papan semen) 9 mm; multiplek yang lebih tipis kami anggap di bawah standar. Sekrupnya menembus papan sampai ke reng, berjarak 300 mm, dan sekrup terakhir 50 mm dari tepi atap. Kalau rangka atap terlihat dari dalam ruangan, CTI meminta multiplek minimal 15 mm atau sekrupnya dicat. Papan harus rata, karena genteng aspal lentur dan mengikuti permukaan di bawahnya.
 
 ## 3. Flashing di sekeliling papan
 
@@ -94,7 +94,7 @@ Anda tidak perlu ikut naik ke atap. Ajukan pertanyaan ini ke pemasang, dan cocok
 
 | Saat | Tanyakan | Jawaban sesuai panduan CTI |
 |---|---|---|
-| Sebelum papan dipasang | Jarak reng dan tebal papan? | 405 mm untuk 9 mm, 605 mm untuk 12 mm |
+| Sebelum papan dipasang | Jarak reng dan tebal papan? | 605 mm untuk multiplek 12 mm, 405 mm untuk GRC 9 mm |
 | Sebelum genteng | Sambungan underlayer, ada sobekan? | 150 mm (10–15°) atau 100 mm; tanpa sobekan |
 | Saat genteng | Berapa paku per lembar? | 4 paku; 6 + sealant di daerah berangin |
 | Selesai | Jurai dalam, nok, flashing dinding? | Semua tertutup rapi |

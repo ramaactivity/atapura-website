@@ -7,6 +7,7 @@ import '../styles/halaman.css';
 import ikonInstagram from '../assets/ikon/instagram.svg?raw';
 import ikonTiktok from '../assets/ikon/tiktok.svg?raw';
 import ikonThreads from '../assets/ikon/threads.svg?raw';
+import ikonFacebook from '../assets/ikon/facebook.svg?raw';
 
 // Kontak (DECISIONS 075): nama, alamat, telepon sama persis dengan footer, JSON-LD, dan Google Business Profile (NAP).
 const situs = new URL('/', Astro.site).href;
@@ -15,8 +16,8 @@ const wa = bisnis.whatsapp;
 const waTampil = wa ? nomorTampil(wa) : null;
 const alamatPenuh = `${a.jalan}, ${a.kelurahan}, ${a.kecamatan}, ${a.kota}, ${a.provinsi} ${a.kodePos}`;
 const peta = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(alamatPenuh)}`;
-// Akun sosial yang sudah ada (url terisi di bisnis.ts); nama akun sama di semua platform (@atapura.id, 4 Des 2026).
-const ikonSosmed: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads };
+// Akun sosial yang sudah ada (url terisi di bisnis.ts); @atapura.id di Instagram/TikTok/Threads (4 Des 2026), Facebook bernama "Atapura Karya Lestari" (14 Des 2026).
+const ikonSosmed: Record<string, string> = { instagram: ikonInstagram, tiktok: ikonTiktok, threads: ikonThreads, facebook: ikonFacebook };
 const sosmed = bisnis.sosial.filter((x) => x.url && ikonSosmed[x.id]);
 const akun = sosmed[0] ? '@' + new URL(sosmed[0].url!).pathname.replaceAll('/', '').replace(/^@/, '') : null;
 const siapkan = [

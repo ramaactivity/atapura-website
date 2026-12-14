@@ -245,7 +245,7 @@ const semuaProduk: Produk[] = [
     harga: 'Tegola',
     nama: 'Tegola',
     judul: 'Atap bitumen Tegola: Eco Roof, Top Shingles, Premium, dan Master',
-    ringkas: 'Genteng aspal buatan Tegola Canadese, Italia, dalam empat seri: Eco Roof dan Top Shingles yang lebih hemat, Premium satu lapis dengan beberapa bentuk potongan, dan Master dua lapis.',
+    ringkas: 'Genteng aspal Tegola Canadese dari Italia, empat seri: Eco Roof dan Top Shingles yang lebih hemat, Premium satu lapis, dan Master dua lapis.',
     tentang: [
       'Tegola diproduksi Tegola Canadese di Vittorio Veneto, Italia. Lembarannya memakai aspal oksidasi, tulangan serat kaca, dan butiran basal berlapis keramik.',
       'Seri Premium tersedia dalam beberapa bentuk potongan: persegi, sisik, segi enam (Mosaik), dan persegi bertingkat (Gothik). Seri Master adalah genteng dua lapis yang lebih berat dan bertekstur.',
@@ -432,7 +432,7 @@ const semuaProduk: Produk[] = [
     nama: 'Victory',
     harga: 'Victory',
     judul: 'Atap bitumen Victory: Standar, Two Tone, dan Legend',
-    ringkas: 'Genteng aspal Victory dalam tiga seri: Standar satu warna dan Two Tone dua nada (3-tab), serta Legend dua lapis (laminated). Garansi pabrik menunggu dokumen resmi.',
+    ringkas: 'Genteng aspal Victory, tiga seri: Standar satu warna, Two Tone dua nada (3-tab), dan Legend dua lapis. Garansi pabrik menunggu dokumen resmi.',
     tentang: [
       'Seri Standar dan Two Tone adalah genteng aspal model 3-tab. Satu bundel berisi 21 lembar untuk 3 m² atap.',
       'Seri Standar berwarna rata, seri Two Tone memadukan dua nada warna di tiap lidah sehingga atap tampak berbayang. Seri Legend dibuat dua lapis (laminated) sehingga lebih tebal dan bertekstur; satu bundel 16 lembar untuk 2,3 m². Spesifikasi teknis dan syarat garansi pabrik kami tulis setelah dokumen resmi dari pemasok masuk.',
