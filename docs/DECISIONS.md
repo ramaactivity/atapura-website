@@ -1489,3 +1489,12 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   dan artikel menyebut /hitung menampilkan angka lebih rendah untuk atap sekecil ini.
 - Ops tidak punya aturan luas minimum atau biaya mobilisasi → tidak ditulis; dicatat sebagai pertanyaan untuk Rama/Yusuf.
 - Sampul memakai foto yang sudah ada (rumah genteng aspal + carport logam landai), tanpa kredit Magnific.
+
+## 140 · 15 Desember 2026 · "Atap bitumen datar": bagian baru di artikel kemiringan, bukan artikel baru
+- Pemicu: urutan DECISIONS 135; halaman 1 "atap bitumen datar" berisi terjemahan otomatis, listing, dan satu artikel.
+- Dipasang sebagai H2 + 2 FAQ di `/panduan/kemiringan-atap-bitumen-minimal` (31 tautan masuk) supaya tidak bersaing dengan
+  dirinya sendiri; judul tidak diubah agar frasa "minimal berapa derajat" tetap terjaga, ringkasan menyebut atap datar/dak.
+- Sinkron Ops: `PEKERJAAN` Ops tidak punya pelapis dak (membran torching di Ops hanya lapis kedap di bawah genteng), jadi
+  artikel menulis terang Atapura tidak mengerjakan membran dak dan menawarkan yang ada: atap miring berangka baja ringan di
+  atas dak, atau atap landai mulai 10° dengan CTI.
+- Fakta BaseMaster dari halaman CTI (dicek 15 Des): dak/kemiringan < 15°, primer, torching, overlap 15 cm, 1.000 × 10.000 mm.

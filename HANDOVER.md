@@ -58,7 +58,10 @@
   3×5 Rp7,05–7,95 jt, 6×5 Rp13,4–15,15 jt, belum rangka (+Rp195–230 rb/m²). Sampul `penerapan-javabitumen-rumah-3x2.jpg`
   (rumah genteng aspal + carport logam landai; juga dipakai halaman produk Javabitumen). 3 tautan masuk.
   PERTANYAAN untuk Rama/Yusuf (sama dengan gazebo, DECISIONS 114): ada biaya minimum/mobilisasi untuk pekerjaan kecil? Belum ada di Ops.
-- ⏳ Urutan berikutnya (satu per sesi): bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
+- ✅ Bagian "Bisakah atap bitumen untuk atap datar atau dak beton?" di `/panduan/kemiringan-atap-bitumen-minimal` (15 Des,
+  DECISIONS 140): tabel 3 produk bitumen, fakta CTI BaseMaster, tiga jalan (membran dak = TIDAK dikerjakan Atapura; atap miring
+  di atas dak; atap landai 10° CTI). Judul artikel sengaja tidak diubah.
+- ⏳ Urutan berikutnya: berkas detail DWG untuk arsitek; cek ulang SERP kelompok A ±28 Des.
 - ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, tidak berisik, kanopi-carport + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
   Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
