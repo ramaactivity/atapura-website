@@ -51,6 +51,13 @@
 - ✅ Toko Tokopedia "Atapura Atap Bitumen" (tokopedia.com/inaviro, dari Rama 14 Des) → footer, /kontak, sameAs, llms.txt.
 - ⏳ Shopee: slot `bisnis.sosial` shopee masih null — isi begitu toko punya listing (Ops belum mencentang satu pun tayang di Shopee).
   TikTok Shop menempel di akun TikTok @atapura.id yang sudah tertaut.
+- ✅ 14 Des: peringkat Google menyusul otomatis saat jatah SerpApi terisi ulang (22 Des) — cron hermes `10 6 * * *`
+  `pantau-seo.mjs --susulan` (Ops DECISIONS 301; md5 cocok, uji: dilewati karena jatah 2). Halaman Ops menyebut alasan bila dilewati.
+- Percepatan SEO/GEO 14 Des: GSC tayangan datar ±30–45/hari; Bing GetLinkCounts = **0 tautan masuk** → penahan utama = sinyal
+  luar, bukan isi. Rama izinkan daftar direktori (Indotrading, Indonetwork, Bing Places, Foursquare, lainnya):
+  ❌ Indotrading wajib NIB + NPWP perusahaan + KTP PIC → tunda sampai NIB/NPWP terbit.
+  ⏳ Indonetwork: tahap 1 terisi (email bisnis, nama Atapura, WA); Rama mengetik password sendiri (Claude tidak mengisi password).
+  ⏳ Bing Places, Foursquare, dan direktori lain menyusul dengan pola sama.
 - ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
   (v26), bukan /usr/local/bin/node (v22.12).
 
