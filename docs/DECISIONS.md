@@ -1381,3 +1381,13 @@ Masukan Bang Gilang lewat Rama ("tiap model masalahnya beda harga", lengkapi yan
 - Uji 10 Des (Chrome headless, klik asli): HP 390 /produk/cti dan laptop 1230 artikel + beranda; topik membuka
   api.whatsapp.com dengan pesan + halaman asal, ketik sendiri terkirim, kolom kosong tidak mengirim (fokus ke kolom),
   panel tertutup setelah memilih.
+
+## 132 · 14 Desember 2026 · Artikel terjadwal otomatis dikabari ke IndexNow saat tayang
+
+- Audit SEO & GEO 14 Des (`docs/riset/audit-seo-geo-2026-12-14.md`, permintaan Rama setelah audit Tetra): Google sehat (82/83
+  terindeks), tapi Bing baru menyimpan 5 dari 83 halaman, dan belum ada pengiriman otomatis ke Bing/IndexNow — artikel terjadwal
+  tayang tanpa dikabari.
+- `terbit-terjadwal.yml` menambah job `kabari` setelah deploy: alamat artikel yang tayang hari itu (panduan/x.md → /panduan/x,
+  guides/x.md → /en/guides/x) + /panduan dikirim lewat `scripts/indexnow.mjs`. Hanya URL baru, sekali — kiriman ulang URL yang
+  sama membuat kiriman diabaikan. Tanpa artikel hari itu = job dilewati.
+- Pemantauan jumlah halaman di Bing ada di Ops (Ops DECISIONS 300), tampil di Lainnya → SEO & GEO.

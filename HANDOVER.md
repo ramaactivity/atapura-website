@@ -35,6 +35,17 @@
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
 
+## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)
+- `docs/riset/audit-seo-geo-2026-12-14.md`: 480 tayang / 9 klik Google (29 Nov–12 Des, naik 3×), 82/83 terindeks Google,
+  teknis 83/83 bersih, bot AI boleh masuk. Celah: **Bing hanya 5/83 halaman** (sumber ChatGPT Search & Copilot), merek
+  "atapura" kalah dengan lagu Spotify (tanpa GBP), /panduan/cara-pasang-atap-bitumen "di-crawl tidak diindeks".
+- ✅ Artikel terjadwal kini otomatis dikabari ke IndexNow setelah tayang (job `kabari` di terbit-terjadwal.yml).
+- ✅ Ops `pantau-seo.mjs` mengukur halaman di Bing (commit Ops 10393f5). ⏳ Belum aktif di cron hermes: salin
+  `scripts/pantau-seo.mjs` + `src/lib/seo-pantau.ts` ke `hermes:~/atapura-seo` dan tambah `BING_WEBMASTER_KEY` ke `.env.local`
+  di sana (ditahan pengaman otomatis 14 Des, butuh izin Rama).
+- ⏳ SerpApi tinggal 3/250 bulan ini → peringkat mingguan dilewati sampai jatah terisi ulang.
+- ⏳ Tanya Rama: halaman Facebook "Atapura Karya Lestari" (halaman 1 Google untuk "atapura") resmi? Kalau ya → sameAs `bisnis.ts`.
+
 ## Terbaru (10 Desember 2026) — panel chat WhatsApp (DECISIONS 131) + laporan website
 - Tombol Chat WhatsApp (menu atas) & tab Chat (HP) membuka panel topik (`ChatWa.astro`); pesan membawa halaman asal.
   Ops menampilkan klik WA sejak awal/hari ini + "panel dibuka → lanjut ke WA" (Ops DECISIONS 299). Pantau ±2 minggu:

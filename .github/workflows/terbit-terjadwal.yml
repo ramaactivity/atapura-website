@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ada: ${{ steps.cek.outputs.ada }}
+      jalur: ${{ steps.cek.outputs.jalur }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,6 +36,9 @@ jobs:
           hari=$(TZ=Asia/Jakarta date +%F)
           daftar=$(grep -rlE "^terbit: '?${hari}'?\s*$" src/content || true)
           echo "Hari ini (WIB): $hari"; echo "${daftar:-tidak ada artikel terjadwal}"
+          # Alamat publik artikel hari ini (panduan/x.md → /panduan/x, guides/x.md → /en/guides/x) untuk IndexNow.
+          jalur=$(echo "$daftar" | sed -nE 's#^src/content/panduan/(.+)\.md$#/panduan/\1#p; s#^src/content/guides/(.+)\.md$#/en/guides/\1#p' | tr '\n' ' ')
+          echo "jalur=$jalur" >> "$GITHUB_OUTPUT"
           tahan=false
           if ! git diff --quiet -- src/data/artikel-ditahan.json; then
             tahan=true
@@ -51,3 +55,16 @@ jobs:
     if: needs.cek.outputs.ada == 'true'
     uses: ./.github/workflows/deploy.yml
     secrets: inherit
+
+  # Artikel baru tayang → kabari Bing lewat IndexNow (indeks Bing dipakai ChatGPT Search & Copilot). Hanya URL hari ini +
+  # daftar /panduan, sekali per artikel: kiriman ulang URL yang sama bikin kiriman diabaikan (scripts/indexnow.mjs).
+  kabari:
+    needs: [cek, deploy]
+    if: needs.cek.outputs.jalur != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs ${{ needs.cek.outputs.jalur }} /panduan
