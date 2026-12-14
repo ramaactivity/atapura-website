@@ -7,13 +7,15 @@ import ikonWhatsapp from '../assets/ikon/whatsapp.svg?raw';
 interface Props {
   /** Halaman berlatar terang (artikel): teks & logo gelap di semua ukuran layar. */
   terang?: boolean;
+  /** Halaman berhero foto gelap (/area): teks & logo putih juga di laptop sampai halaman digulir. */
+  gelap?: boolean;
   /** Bahasa label bilah tab HP (halaman /en untuk ekspat). */
   lang?: 'id' | 'en';
   /** Halaman produk: tab "Hitung" membuka kalkulator dengan merek ini, tab "Chat" membawa pesan merek ini. */
   hitungHref?: string;
   pesanWa?: string;
 }
-const { terang = false, lang = 'id', hitungHref, pesanWa } = Astro.props;
+const { terang = false, gelap = false, lang = 'id', hitungHref, pesanWa } = Astro.props;
 const label = lang === 'en'
   ? { beranda: 'Home', hitung: 'Estimate', chat: 'Chat', merek: 'Products', garansi: 'Warranty' }
   : { beranda: 'Beranda', hitung: 'Hitung', chat: 'Chat', merek: 'Produk', garansi: 'Garansi' };
@@ -67,7 +69,7 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
 
 {/* Lompat ke isi untuk pengguna keyboard & pembaca layar (DECISIONS 083): muncul hanya saat difokus. */}
 <a class="lompat-isi no-print" href="#isi">{lang === 'en' ? 'Skip to content' : 'Langsung ke isi'}</a>
-<header class:list={["kepala no-print", { "kepala-terang": terang }]}>
+<header class:list={["kepala no-print", { "kepala-terang": terang, "kepala-gelap": gelap }]}>
   <div class="wrap kepala-isi">
     <a href="/" class="merek-kata" aria-label={t.beranda}><Logo tinggi="1.3rem" /></a>
     <nav aria-label="Utama" class="kepala-nav">
@@ -248,6 +250,9 @@ const kini = (href: string) => (href === '/' ? jalur === '/' : jalur === href ||
     .merek-kata { filter: none; }
     .kepala-nav { display: flex; }
     .kepala-wa { margin-left: 0; }
+    .kepala-gelap:not(.kepala-gulir) { color: var(--color-putih); }
+    .kepala-gelap:not(.kepala-gulir) .merek-kata { filter: drop-shadow(0 1px 8px rgb(0 0 0 / 0.3)); }
+    .kepala-gelap:not(.kepala-gulir) .kepala-wa { background: var(--color-putih); color: var(--color-pinus); }
       .kepala-menu { display: none; }
   }
   /* Laptop kecil (1024–1199 px): tujuh tautan + tombol WA, jarak dirapatkan. Dulu gap 1rem + padding 0.75rem membuat

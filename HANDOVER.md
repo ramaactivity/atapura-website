@@ -1,5 +1,8 @@
 # Handover
 
+- **14 Des 2026 — /area lebih visual (DECISIONS 134)**: hero foto sinematik Magnific (135 kredit, sisa ±2.864 s.d. reset 19 Des),
+  kartu daerah berfoto + label Hujan/Angin/Panas/Aturan berikon, Header prop `gelap`. Sampul Kota Bekasi & Palembang diganti (kembar).
+
 - **atapura.com LIVE 23 Nov 2026**: dibeli Rama di Hostinger (hPanel, nameserver bawaan dns-parking.com). DNS: A `@`
   216.198.79.1 (TTL 3600), CNAME `www` → atapura.com (ikut ke IP Vercel; Vercel verified). Sertifikat HTTPS diterbitkan manual
   via API `POST /v8/certs` (autoRenew). `https://atapura.com` 200, `www` 308 → apex. Dibuka untuk Google 23 Nov (DECISIONS 070,

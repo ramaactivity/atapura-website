@@ -11,8 +11,8 @@ sorotJenis: 'hujan'
 ringkasan: 'Palembang mencatat 3.275 mm hujan dalam 207 hari hujan pada 2025, lebih dari separuh tahun. Yang perlu diperhatikan pada atap di Palembang.'
 jawaban: 'Atapura melayani pemasangan atap bitumen di Palembang; tim pemasang kami sudah pernah mengerjakan atap di Sumatra. Stasiun Klimatologi Sumatera Selatan mencatat 3.275 mm hujan dalam 207 hari hujan sepanjang 2025, artinya hujan turun lebih dari separuh hari dalam setahun. Harga dihitung bersama admin karena ada akomodasi tukang dan pengiriman material.'
 diperbarui: 2026-11-03
-sampul: '../../../assets/gambar/magnific/hujan-desktop.jpg'
-sampulAlt: 'Ilustrasi hujan lebat membasahi atap rumah'
+sampul: '../../../assets/gambar/magnific/artikel-berisik-hujan-3x2.jpg'
+sampulAlt: 'Ilustrasi hujan deras mengalir dari tepi atap genteng aspal di bawah langit badai'
 faq:
   - q: 'Apakah Atapura bisa memasang atap di Palembang?'
     a: 'Bisa. Tim pemasang kami sudah pernah mengerjakan atap di Sumatra. Harga dihitung bersama admin karena ada akomodasi tukang dan pengiriman material.'

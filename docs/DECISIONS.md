@@ -1411,3 +1411,16 @@ untuk "atapura") resmi milik Atapura, lalu "selesaikan dan perbaiki semua yang m
 - Susulan 14 Des: toko Tokopedia "Atapura Atap Bitumen" (https://www.tokopedia.com/inaviro, diberikan Rama, judul toko dicek)
   masuk sameAs + footer + /kontak. Shopee belum: Ops `marketplace_tayang` belum punya satu pun listing Shopee. TikTok Shop
   menempel di profil TikTok @atapura.id yang sudah tertaut, jadi tidak ditambah terpisah.
+
+## 134 · 14 Desember 2026 · /area: hero foto sinematik + kartu daerah berfoto dan berlabel
+
+Rama 14 Des (screenshot /area): "akan lebih menarik kalau ada gambar, ilustrasi, icon?" lalu "di paling atas hero foto lebar
+yang sinematik", "kalau kurang generate di Magnific".
+- Hero: foto udara perumahan Jabodetabek senja, tirai hujan di kejauhan, gunung berkabut (Magnific, `area-hero-jabodetabek-3x2.jpg`)
+  = isi judul "dengan hujan dan udaranya sendiri" dalam satu gambar. Foto hujan yang ada (`hujan-*`) tidak dipakai: kembar dengan
+  sampul Kota Bogor di kartu tepat di bawahnya. Teks putih di kiri bawah, label "Ilustrasi, bukan proyek Atapura".
+- Header prop baru `gelap`: teks & logo putih juga di laptop selama belum digulir (sebelumnya menu hijau tua tak terbaca di foto gelap).
+- Kartu daerah: foto `sampul` yang sudah ada di tiap daerah + label jenis sorotan (Hujan/Angin/Panas/Aturan, warna sama dengan
+  tabel daerah beranda, DECISIONS 095) dengan ikon garis buatan sendiri. HP: foto 2:1 supaya 17 kartu tidak terlalu panjang.
+- Sampul kembar diganti: Kota Bekasi (sama dengan Kota Tangerang) → foto udara perumahan; Palembang (adegan sama dengan Kota Bogor)
+  → hujan deras dari tepi atap. Kabupaten Tangerang & Kabupaten Bekasi masih mirip (dua varian drone tukang) — dibiarkan.

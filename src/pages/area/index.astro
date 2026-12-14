@@ -3,10 +3,21 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { Image } from 'astro:assets';
+import Foto from '../../components/Foto.astro';
 import { bisnis, waLink } from '../../data/bisnis';
+import hero from '../../../assets/gambar/magnific/area-hero-jabodetabek-3x2.jpg';
 
 const semua = (await getCollection('area')).sort((a, b) => a.data.urut - b.data.urut);
 const kelompok = (['Jabodetabek', 'Luar Jabodetabek'] as const).map((w) => ({ w, isi: semua.filter((a) => a.data.wilayah === w) }));
+// Label fakta di kartu = jenis sorotan (sama dengan tabel daerah di beranda, DECISIONS 095), ikon garis buatan sendiri.
+const labelSorot = { hujan: 'Hujan', angin: 'Angin', panas: 'Panas', aturan: 'Aturan' } as const;
+const ikonSorot = {
+  hujan: 'M7 15.5a4 4 0 1 1 1.2-7.8A5 5 0 0 1 17.6 9a3.25 3.25 0 0 1-.6 6.5H7ZM8.5 18.5l-.8 2M12.5 18.5l-.8 2M16.5 18.5l-.8 2',
+  angin: 'M3 9h10.5a2.5 2.5 0 1 0-2.5-2.5M3 13h15.5a2.5 2.5 0 1 1-2.5 2.5M3 17h7',
+  panas: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4',
+  aturan: 'M7 3h7l4 4v14H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM14 3v4h4M9.5 12h6M9.5 16h4',
+} as const;
 const situs = new URL('/', Astro.site).href;
 const schema = [
   {
@@ -30,22 +41,34 @@ const schema = [
   description={`Atapura memasang atap bitumen di seluruh Jabodetabek dan melayani proyek di luar Jabodetabek. Kondisi iklim dan atap tiap daerah.`}
   schema={schema}
 >
-  <Header terang />
+  <Header gelap />
   <main class="ae">
-    <div class="wrap">
-      <div class="kartu-buka">
-      <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Area layanan</span></nav>
-      <div class="ae-kepala">
-        <h1 class="ae-judul">Atap di daerah Anda, <span class="redup">dengan hujan dan udaranya sendiri.</span></h1>
+    <section class="ae-hero" aria-labelledby="ae-judul">
+      <Foto desktop={hero} alt="Ilustrasi foto udara perumahan Jabodetabek saat senja, hujan turun di kejauhan dan gunung berkabut di cakrawala" class="ae-hero-foto" eager />
+      <div class="wrap ae-hero-isi">
+        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Area layanan</span></nav>
+        <h1 id="ae-judul" class="ae-judul">Atap di daerah Anda, <span class="redup">dengan hujan dan udaranya sendiri.</span></h1>
         <p class="ae-lead">Curah hujan, ketinggian, dan jarak ke laut berbeda tiap daerah, begitu juga yang perlu diperhatikan pada atapnya. Survey gratis di Jabodetabek; di luar itu harga dihitung bersama admin.</p>
       </div>
-      </div>
+      <p class="ae-ilustrasi">Ilustrasi, bukan proyek Atapura</p>
+    </section>
+    <div class="wrap">
       {kelompok.filter((k) => k.isi.length).map((k) => (
         <section class="ae-grup" id={k.w.toLowerCase().replace(/ /g, '-')} aria-label={k.w}>
           <h2 class="ae-grup-judul">{k.w}</h2>
           <ul class="ae-daftar">
             {k.isi.map((a) => (
-              <li><a href={`/area/${a.id}`}><b>{a.data.nama}</b><span>{a.data.ringkasan}</span></a></li>
+              <li>
+                <a href={`/area/${a.id}`}>
+                  <div class="ae-foto">
+                    <Image src={a.data.sampul} alt={a.data.sampulAlt} widths={[400, 640, 880]} sizes="(min-width: 60rem) 25vw, (min-width: 40rem) 50vw, 100vw" />
+                    <span class:list={['ae-label', `ae-${a.data.sorotJenis}`]}>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ikonSorot[a.data.sorotJenis]} /></svg>{labelSorot[a.data.sorotJenis]}
+                    </span>
+                  </div>
+                  <div class="ae-isi"><b>{a.data.nama}</b><span>{a.data.ringkasan}</span></div>
+                </a>
+              </li>
             ))}
           </ul>
         </section>
@@ -66,21 +89,40 @@ const schema = [
 </Base>
 
 <style>
-  .ae { background: var(--color-embun); color: var(--color-tinta); padding: 120px 0 6rem; }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
+  .ae { background: var(--color-embun); color: var(--color-tinta); padding: 0 0 6rem; }
+  /* Hero sinematik: foto selebar layar, teks putih di kiri bawah di atas bayangan gelap (pola hero beranda HP). */
+  .ae-hero { position: relative; min-height: clamp(34rem, 78svh, 48rem); display: flex; align-items: flex-end; overflow: clip; isolation: isolate; background: #3a3226; color: var(--color-putih); }
+  .ae-hero :global(picture) { position: absolute; inset: 0; z-index: -2; }
+  :global(.ae-hero-foto) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+  .ae-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgb(12 14 12 / 0.9) 0%, rgb(12 14 12 / 0.55) 42%, rgb(12 14 12 / 0.1) 75%), linear-gradient(90deg, rgb(12 14 12 / 0.55) 0%, transparent 60%); }
+  .ae-hero-isi { width: 100%; padding-top: 120px; padding-bottom: clamp(3rem, 8vh, 5rem); display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 60rem) { .ae-hero-isi { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } .remah { grid-column: 1 / -1; } }
+  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: rgb(255 255 255 / 0.75); }
   .remah a { color: inherit; }
-  .ae-kepala { margin: 2rem 0 3rem; display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .ae-kepala { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } }
-  .ae-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 16ch; }
+  .ae-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 16ch; text-wrap: balance; }
   .redup { opacity: 0.55; }
-  .ae-lead { font-size: var(--fs-18); color: var(--color-lumut); max-width: 42ch; }
-  .ae-grup { margin-top: 3rem; }
+  .ae-hero .redup { opacity: 0.62; }
+  .ae-lead { font-size: var(--fs-18); color: rgb(255 255 255 / 0.82); max-width: 42ch; }
+  .ae-ilustrasi { position: absolute; right: var(--gutter); bottom: 0.9rem; font-size: var(--fs-13); color: rgb(255 255 255 / 0.7); }
+  .ae-grup { margin-top: clamp(3rem, 6vw, 4.5rem); }
   .ae-grup-judul { font-size: var(--t-h3); font-weight: var(--bobot-judul); letter-spacing: -0.011em; margin-bottom: 1rem; line-height: 1.27; }
-  .ae-daftar { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
-  .ae-daftar a { display: grid; gap: 0.4rem; height: 100%; padding: 1.25rem 1.4rem; border-radius: 16px; background: var(--color-putih); color: inherit; text-decoration: none; transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out); }
+  .ae-daftar { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+  .ae-daftar a { display: flex; flex-direction: column; height: 100%; padding: 6px; border-radius: 20px; background: var(--color-putih); color: inherit; text-decoration: none; transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out); }
   .ae-daftar a:hover { transform: translateY(-3px); box-shadow: 0 20px 36px -24px rgb(16 35 30 / 0.35); }
+  .ae-daftar a:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
+  .ae-foto { position: relative; aspect-ratio: 16 / 10; border-radius: 14px; overflow: clip; background: var(--color-garis); }
+  .ae-foto :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--ease-out); }
+  .ae-daftar a:hover .ae-foto :global(img) { transform: scale(1.04); }
+  /* Label jenis sorotan, warna sama dengan tabel daerah beranda. */
+  .ae-label { position: absolute; left: 0.6rem; top: 0.6rem; display: inline-flex; align-items: center; gap: 0.3rem; min-height: 26px; padding: 0 0.65rem 0 0.5rem; border-radius: 999px; font-size: var(--fs-13); font-weight: 500; color: var(--color-pinus); box-shadow: 0 2px 8px -2px rgb(0 0 0 / 0.25); }
+  .ae-label svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .ae-hujan { background: #dcebe2; }
+  .ae-angin { background: var(--color-tunas-pucat); }
+  .ae-panas { background: #f7e3c6; }
+  .ae-aturan { background: #e3e8ee; }
+  .ae-isi { display: grid; gap: 0.4rem; padding: 0.9rem 0.9rem 1rem; }
   .ae-daftar b { font-size: var(--t-title); font-weight: var(--bobot-judul-kartu); letter-spacing: -0.006em; line-height: 1.4; }
-  .ae-daftar span { color: var(--color-lumut); font-size: var(--fs-15); line-height: 1.45; }
+  .ae-isi span { color: var(--color-lumut); font-size: var(--fs-15); line-height: 1.45; }
 
   .ae-penutup { margin-top: clamp(3.5rem, 7vw, 5.5rem); padding-top: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--color-garis); display: grid; gap: 1.25rem 5rem; grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 60rem) { .ae-penutup { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: start; } }
@@ -91,7 +133,11 @@ const schema = [
   .ae-aksi a:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
 
   @media (max-width: 47.99rem) {
-    .ae { padding-top: 96px; padding-bottom: 8px; }
+    .ae { padding-bottom: 8px; }
+    .ae-hero { min-height: 88svh; }
+    :global(.ae-hero-foto) { object-position: 62% 40%; }
+    .ae-hero-isi { padding-top: 96px; padding-bottom: 3.25rem; }
+    .ae-ilustrasi { bottom: 1rem; }
     .ae-penutup { margin: 1.25rem calc(8px - var(--gutter)) 0; padding: 2rem var(--gutter); border-top: 0; border-radius: 28px; background: var(--color-embun); }
     .ae-penutup-judul { font-size: var(--hp-t1); line-height: 1.23; letter-spacing: -0.024em; }
     .ae-penutup p { font-size: var(--fs-16); }
@@ -100,10 +146,9 @@ const schema = [
     .ae-lead { font-size: var(--fs-16); }
     .ae-grup-judul { font-size: var(--hp-t2); }
     .ae-daftar b { font-size: var(--hp-t4); }
-    .ae-daftar span { font-size: var(--fs-15); }
-    /* Pola kartu HP sama dengan beranda. */
+    .ae-isi span { font-size: var(--fs-15); }
+    .ae-grup { margin-top: 2.25rem; }
+    .ae-foto { aspect-ratio: 2 / 1; }
     .ae { background: #dde2dc; }
-    .kartu-buka { margin: 0 calc(8px - var(--gutter)) 1.25rem; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
-    .kartu-buka .ae-kepala { margin-bottom: 1.5rem; }
   }
 </style>
