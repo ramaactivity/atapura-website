@@ -71,7 +71,9 @@
   Ubah angka → jalankan ulang skrip DXF, lalu konversi ulang DWG-nya. Ada laporan gagal buka → cabut tautan DWG, sisakan DXF.
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, tidak berisik, kanopi-carport + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
-  Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.
+  Tidak ada antrean otomatis. 15 Des 00.45 dicoba: jatah masih 0. Dijadwalkan 07.07 WIB lewat pengingat sesi (hilang kalau
+  sesi ditutup). Kalau belum ✅: kirim 17 artikel yang berubah sejak 14 Des —
+  `git log --since=2026-12-14 --name-only --pretty=format: -- src/content/panduan` (kecuali yang `terbit` > hari ini).
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)
