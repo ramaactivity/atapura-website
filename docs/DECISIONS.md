@@ -1423,4 +1423,6 @@ yang sinematik", "kalau kurang generate di Magnific".
 - Kartu daerah: foto `sampul` yang sudah ada di tiap daerah + label jenis sorotan (Hujan/Angin/Panas/Aturan, warna sama dengan
   tabel daerah beranda, DECISIONS 095) dengan ikon garis buatan sendiri. HP: foto 2:1 supaya 17 kartu tidak terlalu panjang.
 - Sampul kembar diganti: Kota Bekasi (sama dengan Kota Tangerang) → foto udara perumahan; Palembang (adegan sama dengan Kota Bogor)
-  → hujan deras dari tepi atap. Kabupaten Tangerang & Kabupaten Bekasi masih mirip (dua varian drone tukang) — dibiarkan.
+  → hujan deras dari tepi atap. Kabupaten Bekasi (mirip Kabupaten Tangerang, dua varian drone tukang) → foto Magnific baru
+  `area-kabupaten-bekasi-3x2.jpg`: rumah satu lantai di dataran rendah, angin kencang menjelang badai, pabrik samar = sorotan
+  "puting beliung" daerah itu (permintaan Rama 14 Des).

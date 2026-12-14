@@ -11,8 +11,8 @@ sorotJenis: 'angin'
 ringkasan: 'Puting beliung tercatat di 14 desa Kabupaten Bekasi (2023–2024), dan 10 desa di utara berada di tepi laut. Yang perlu diperhatikan pada atapnya.'
 jawaban: 'Atapura memasang atap bitumen (genteng aspal) di Kabupaten Bekasi dengan survey gratis. BPS mencatat angin puting beliung di 14 desa dan kelurahan dalam periode Januari 2023 sampai April 2024, dan 10 desa di Muaragembong, Tarumajaya, dan Babelan berada di tepi laut. Kawasan permukiman seperti Tambun dan Cikarang berada di dataran rendah sekitar 15–35 m.'
 diperbarui: 2026-11-03
-sampul: '../../../assets/gambar/magnific/cara-kerja-drone-16x9.jpg'
-sampulAlt: 'Ilustrasi kawasan perumahan dilihat dari udara'
+sampul: '../../../assets/gambar/magnific/area-kabupaten-bekasi-3x2.jpg'
+sampulAlt: 'Ilustrasi rumah beratap genteng aspal di perumahan dataran rendah saat angin kencang menjelang badai, kawasan pabrik di kejauhan'
 faq:
   - q: 'Apakah survey ke Cikarang dan Tambun gratis?'
     a: 'Ya. Seluruh Kabupaten Bekasi termasuk wilayah survey gratis Atapura.'
