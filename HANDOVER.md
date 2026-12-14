@@ -40,9 +40,10 @@
   teknis 83/83 bersih, bot AI boleh masuk. Celah: **Bing hanya 5/83 halaman** (sumber ChatGPT Search & Copilot), merek
   "atapura" kalah dengan lagu Spotify (tanpa GBP), /panduan/cara-pasang-atap-bitumen "di-crawl tidak diindeks".
 - ✅ Artikel terjadwal kini otomatis dikabari ke IndexNow setelah tayang (job `kabari` di terbit-terjadwal.yml).
-- ✅ Ops `pantau-seo.mjs` mengukur halaman di Bing (commit Ops 10393f5). ⏳ Belum aktif di cron hermes: salin
-  `scripts/pantau-seo.mjs` + `src/lib/seo-pantau.ts` ke `hermes:~/atapura-seo` dan tambah `BING_WEBMASTER_KEY` ke `.env.local`
-  di sana (ditahan pengaman otomatis 14 Des, butuh izin Rama).
+- ✅ Ops `pantau-seo.mjs` mengukur halaman di Bing (commit Ops 10393f5). ✅ Aktif di hermes 14 Des
+  (izin Rama): kedua file disalin ke `~/atapura-seo` (md5 cocok dengan Ops 10393f5), `BING_WEBMASTER_KEY` ditambah ke
+  `.env.local` (chmod 600); cadangan lama berakhiran `.bak-20261214`. Baris Bing pertama muncul di Ops saat cron Senin
+  21 Des 06.00.
 - ⏳ SerpApi tinggal 3/250 bulan ini → peringkat mingguan dilewati sampai jatah terisi ulang.
 - ⏳ Tanya Rama: halaman Facebook "Atapura Karya Lestari" (halaman 1 Google untuk "atapura") resmi? Kalau ya → sameAs `bisnis.ts`.
 
