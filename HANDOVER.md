@@ -58,8 +58,13 @@
   ❌ Indotrading wajib NIB + NPWP perusahaan + KTP PIC → tunda sampai NIB/NPWP terbit.
   ❌ Indonetwork: tahap 1–2 terisi (nama Atapura, deskripsi = isian GBP, alamat, titik Cibeureum, WA, logo), tapi tahap 3 wajib
   scan KTP + salah satu SIUP/SPPKP/NIB → tunda sampai NIB terbit (KTP = keputusan Rama).
-  ⏳ Bing Places: login Google, tapi Chrome Rama belum masuk akun bisnis atapurakaryalestari@gmail.com (hanya akun pribadi) →
-  Rama login akun bisnis di Chrome dulu; berlaku juga untuk Foursquare & GBP. Logo siap di ~/Downloads/atapura-logo-1080.png.
+  ⏳ Bing Places: listing "Atapura" dibuat 14 Des (akun Google bisnis atapurakaryalestari@gmail.com, kategori Roofing,
+  alamat Jl. Raya Puncak Kp. Cibeureum … 16750, +62 896-1138-4767, https://atapura.com, bizid 9e302995-152b-4aa0-ba91-6ec90fef813a).
+  Satu-satunya verifikasi = PIN lewat pos ke alamat itu (5–6 hari kerja) → Rama masukkan PIN di bing.com/forbusiness.
+  Setelah terverifikasi: tambah email, foto/logo (~/Downloads/atapura-logo-1080.png). Jam kerja jangan diisi selama
+  bisnis.jamKerja masih null.
+  ❌ Foursquare: web hanya bisa login; akun baru wajib dibuat di aplikasi Swarm (HP) dan login pakai kode → perlu Rama.
+  ⏳ GBP (docs/gbp-isian.md) butuh video verifikasi dari Rama.
 - ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
   (v26), bukan /usr/local/bin/node (v22.12).
 
