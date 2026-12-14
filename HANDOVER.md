@@ -2,7 +2,7 @@
 
 - **14 Des 2026 — hero foto sinematik di semua halaman dalam (DECISIONS 136)**: komponen `HeroFoto.astro` + `<Header gelap />`
   di /cara-kerja /garansi /tentang /kontak /perusahaan /produk /panduan /en/guides /area. 2 foto baru Magnific (tentang, produk).
-  Kredit Magnific sisa ±2.459 s.d. reset 19 Des.
+  Foto produk diulang (rangka rapi). Kredit Magnific sisa ±2.189 s.d. reset 19 Des.
 - **14 Des 2026 — /area lebih visual (DECISIONS 134)**: hero foto sinematik Magnific (+ sampul baru Kab. Bekasi; 270 kredit, sisa ±2.729 s.d. reset 19 Des),
   kartu daerah berfoto + label Hujan/Angin/Panas/Aturan berikon, Header prop `gelap`. Sampul Kota Bekasi & Palembang diganti (kembar), Kab. Bekasi foto baru.
 

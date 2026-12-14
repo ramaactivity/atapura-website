@@ -1454,6 +1454,7 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   kembar dengan daftar artikel di bawahnya); en/guides = villa Puncak berkabut.
 - Generate baru (Magnific, 2 × 135 kredit): /tentang = tim menurunkan bundel genteng & underlayer dari mobil bak pagi berkabut;
   /produk = atap setengah jadi dari kiri ke kanan rangka baja ringan → multiplek → underlayer → genteng aspal ("dari rangka
-  sampai genteng"). Catatan jujur: rangka baja di foto produk agak ramai khas AI; area itu tertutup bayangan di belakang judul.
+  sampai genteng"). Versi pertama rangkanya berantakan khas AI → diulang atas permintaan Rama (2 varian, dipilih yang kaso
+  & rengnya sejajar berjarak sama, tanpa batang nyasar); HP memusatkan foto ke rangka + multiplek.
 - Tidak diberi hero: /hitung (halaman alat, kalkulator harus langsung terlihat), 404, halaman merek & aksesoris (sudah punya
   foto produk sendiri), artikel & halaman daerah (sudah bersampul).
