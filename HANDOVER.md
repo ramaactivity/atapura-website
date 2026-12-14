@@ -71,7 +71,7 @@
   jam tidak dicantumkan) → review Cybo beberapa hari. Nomor 0896-1138-4767 juga dipakai "Partner Organizer" (Jl. Kartini
   Cisarua) = bisnis Rama sendiri → tetap pakai nomor ini di semua direktori. Nomor cadangan Rama +62 851-7788-2403 (belum dipakai).
   ⏳ Infobel (paket Basic gratis, akun atapurakaryalestari@gmail.com): terkirim sebagai usaha perorangan (PT masih proses
-  pendirian → tidak klaim nama PT), kategori Covering (Roofing), FB. Tunggu email konfirmasi Infobel → Rama klik tautannya.
+  pendirian → tidak klaim nama PT), kategori Covering (Roofing), FB. Email dikonfirmasi Rama 14 Des → tunggu diproses Infobel.
   ❌ IndonesiaYP: berbayar (mulai 28 USD).
 - ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
   (v26), bukan /usr/local/bin/node (v22.12).
