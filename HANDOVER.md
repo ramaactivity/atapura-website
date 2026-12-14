@@ -56,8 +56,10 @@
 - Percepatan SEO/GEO 14 Des: GSC tayangan datar ±30–45/hari; Bing GetLinkCounts = **0 tautan masuk** → penahan utama = sinyal
   luar, bukan isi. Rama izinkan daftar direktori (Indotrading, Indonetwork, Bing Places, Foursquare, lainnya):
   ❌ Indotrading wajib NIB + NPWP perusahaan + KTP PIC → tunda sampai NIB/NPWP terbit.
-  ⏳ Indonetwork: tahap 1 terisi (email bisnis, nama Atapura, WA); Rama mengetik password sendiri (Claude tidak mengisi password).
-  ⏳ Bing Places, Foursquare, dan direktori lain menyusul dengan pola sama.
+  ❌ Indonetwork: tahap 1–2 terisi (nama Atapura, deskripsi = isian GBP, alamat, titik Cibeureum, WA, logo), tapi tahap 3 wajib
+  scan KTP + salah satu SIUP/SPPKP/NIB → tunda sampai NIB terbit (KTP = keputusan Rama).
+  ⏳ Bing Places: login Google, tapi Chrome Rama belum masuk akun bisnis atapurakaryalestari@gmail.com (hanya akun pribadi) →
+  Rama login akun bisnis di Chrome dulu; berlaku juga untuk Foursquare & GBP. Logo siap di ~/Downloads/atapura-logo-1080.png.
 - ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
   (v26), bukan /usr/local/bin/node (v22.12).
 
