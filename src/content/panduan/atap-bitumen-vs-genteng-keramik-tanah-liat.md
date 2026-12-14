@@ -4,7 +4,7 @@ ringkasan: 'Genteng aspal 8,7–12,3 kg/m², genteng keramik 39–46 kg/m². Ban
 jawaban: 'Genteng aspal (atap bitumen) jauh lebih ringan: 8,7–12,3 kg per m², sedangkan genteng keramik sekitar 39–46 kg per m² menurut data distributor, atau 3–5 kali lebih berat. Genteng aspal bisa dipasang mulai kemiringan 10–15°, genteng keramik butuh 25–30°. Genteng keramik dan tanah liat dipasang langsung di reng dan unggul di tampilan klasik. Genteng aspal butuh papan alas dan cocok untuk rangka lama atau atap yang lebih landai.'
 kategori: 'Perbandingan'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/artikel-bitumen-vs-keramik-3x2.jpg'
 sampulAlt: 'Ilustrasi atap dari atas yang terbelah diagonal: genteng keramik merah berglasir dan genteng aspal abu arang'
 faq:
@@ -75,7 +75,7 @@ Bedanya ada di komponen lain. Genteng aspal butuh papan alas, underlayer, dan fl
 - **Retak rambut pada genteng berglasir.** Produsen genteng keramik menyebut retak rambut (crazing) pada lapisan glasir sebagai kondisi alami, bukan cacat. Kalau Anda melihatnya di genteng lama, itu belum tentu tanda bocor.
 - **Genteng aspal bergantung pada pemasangnya.** Papan alas, underlayer, dan flashing tertutup setelah genteng terpasang. Urutan lapisannya ada di [lima lapis pemasangan atap bitumen](/panduan/lima-lapis-pemasangan-atap-bitumen).
 - **Lumut di sisi teduh.** Keduanya bisa ditumbuhi lumut di bawah pohon. Untuk genteng aspal, cara mencegahnya ada di [atap villa di Puncak dan Bogor](/panduan/atap-villa-puncak-bogor).
-- **Panas dan suara hujan** lebih banyak ditentukan warna, ventilasi, plafon, dan lapisan di bawah atap. Penjelasannya ada di [apakah atap bitumen panas](/panduan/apakah-atap-bitumen-panas) dan [apakah atap bitumen berisik saat hujan](/panduan/atap-bitumen-berisik-saat-hujan).
+- **Panas dan suara hujan** lebih banyak ditentukan warna, ventilasi, plafon, dan lapisan di bawah atap. Penjelasannya ada di [apakah atap bitumen panas](/panduan/apakah-atap-bitumen-panas) dan [atap rumah yang tidak berisik saat hujan](/panduan/atap-rumah-tidak-berisik-saat-hujan).
 
 ## Jadi, pilih yang mana?
 

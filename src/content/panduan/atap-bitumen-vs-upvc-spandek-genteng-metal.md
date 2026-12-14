@@ -4,7 +4,7 @@ ringkasan: 'Perbandingan atap bitumen dengan UPVC, spandek, dan genteng metal: d
 jawaban: 'Atap bitumen dipasang di atas papan rata, sehingga suara hujan teredam dan bisa mengikuti bentuk atap yang rumit, tetapi butuh kemiringan minimal 10–15 derajat tergantung merek. Lembaran logam seperti spandek bisa dipasang jauh lebih landai dan langsung di rangka. Soal panas, warna dan plafon lebih menentukan daripada jenis bahannya.'
 kategori: 'Perbandingan'
 terbit: 2026-11-03
-diperbarui: 2026-11-03
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/rumah-ruko.jpg'
 sampulAlt: 'Ilustrasi deretan ruko dengan berbagai jenis atap'
 faq:
@@ -29,7 +29,7 @@ Anda sudah menyempitkan pilihan ke atap ringan, lalu bingung karena tiap toko me
 ## Perbandingan singkat
 
 - **Dudukan.** Atap bitumen: papan rata di atas rangka. Spandek dan UPVC: langsung di gording. Genteng metal berpasir: reng.
-- **Suara hujan.** Atap bitumen: teredam papan. Spandek: lebih berisik tanpa peredam. UPVC: tergantung produk. Genteng metal berpasir: tergantung dudukan dan peredam. Data uji laboratorium dan cara meredam atap logam ada di [apakah atap bitumen berisik saat hujan](/panduan/atap-bitumen-berisik-saat-hujan).
+- **Suara hujan.** Atap bitumen: teredam papan. Spandek: lebih berisik tanpa peredam. UPVC: tergantung produk. Genteng metal berpasir: tergantung dudukan dan peredam. Data uji laboratorium dan cara meredam atap logam ada di [apakah atap bitumen berisik saat hujan](/panduan/atap-bitumen-berisik-saat-hujan); urutan jenis atap menurut uji hujan ada di [atap rumah yang tidak berisik saat hujan](/panduan/atap-rumah-tidak-berisik-saat-hujan).
 - **Kemiringan.** Atap bitumen: mulai 10–15°, tergantung merek. Spandek: beberapa produk sampai 2–3°. UPVC dan genteng metal berpasir: cek batas pabrik.
 - **Bentuk atap rumit.** Atap bitumen: sangat lentur, bisa sampai dinding. Spandek dan UPVC: terbatas. Genteng metal berpasir: sedang.
 - **Tampilan.** Atap bitumen: tekstur sirap, rata. Spandek dan UPVC: bergelombang. Genteng metal berpasir: seperti genteng.

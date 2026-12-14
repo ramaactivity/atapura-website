@@ -49,7 +49,11 @@
 - ✅ Sampul sendiri dari Magnific (`artikel-ganti-tanpa-bongkar-3x2.jpg`, v2; 270 kredit, sisa ±1.919).
 - ✅ Warna genteng aspal (DECISIONS 137): `/panduan/warna-atap-bitumen-rumah-minimalis` (URL tetap) kini dibuka katalog
   91 warna dari 5 merek per keluarga warna (`KatalogWarna.astro`, `alat: 'katalog-warna'`), judul baru mengincar frasa itu.
-- ⏳ Urutan berikutnya (satu per sesi): atap tidak berisik saat hujan (frasa umum) → kanopi & carport
+- ✅ Artikel baru `/panduan/atap-rumah-tidak-berisik-saat-hujan` (15 Des, DECISIONS 138): urutan jenis atap dari uji hujan
+  terbuka (Austria 2025: genteng beton 30,9 vs aluminium 44,1 dB(A) di atap yang sama; BRE; Brasil; Unram). Sampul memakai
+  `hujan-biru-3x2.jpg` (belum dipakai artikel lain; juga di area Balikpapan). 3 tautan masuk.
+- Catatan alat: `node tools/artikel/cek.mjs` TANPA nama file tidak memeriksa apa pun (keluar 0). Selalu beri path artikelnya.
+- ⏳ Urutan berikutnya (satu per sesi): kanopi & carport
   (cek Ops luas minimum dulu) → bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
 - ⏳ Bing API jatah 14 Des habis: artikel warna + 6 URL sore tadi baru lewat IndexNow (Bing juga membaca IndexNow).
   Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.

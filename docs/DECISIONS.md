@@ -1469,3 +1469,13 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
 - Artikel `/panduan/warna-atap-bitumen-rumah-minimalis`: URL tetap (sudah terindeks), judul/ringkasan/jawaban mengincar
   "warna genteng aspal", FAQ "Genteng aspal ada warna apa saja?". Isi panduan memilih tidak diubah.
 - Batas: jumlah warna (91) dihitung saat build, jadi ikut berubah kalau katalog merek berubah; tidak ditulis mati di teks.
+
+## 138 · 15 Desember 2026 · "Atap rumah yang tidak berisik saat hujan": artikel pembanding antarjenis atap
+- Pemicu: urutan DECISIONS 135. Halaman 1 frasa umum ini berisi halaman merek UPVC, listicle, dan Quora; artikel kita
+  `atap-bitumen-berisik-saat-hujan` menjawab pertanyaan khusus bitumen, jadi tidak di-retitle (niat pencariannya beda).
+- Isi hanya dari uji hujan buatan yang terbuka dan sudah dibaca langsung: Stenitzer dkk. 2025 (Forum Acusticum, DOI
+  10.61782/fa.2025.0725; satu-satunya yang membandingkan penutup di atap yang sama), BRE IP 2/06, Wittmann dkk. 2022, Qiram &
+  Rubiono 2016. Makalah IOA "rain noise from agricultural roofing" (seng vs fiber semen) 404 → angkanya tidak dipakai.
+- UPVC, genteng metal berpasir, genteng aspal, tanah liat, dan keramik sengaja TIDAK diberi peringkat: belum ada uji hujan
+  terbuka; klaim produsen ("meredam 20%") tidak dipakai. Ditulis terang di artikel.
+- Angka beda laboratorium tidak dibandingkan langsung; artikel menjelaskan bahwa angka lab bukan suara di kamar.

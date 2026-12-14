@@ -4,7 +4,7 @@ ringkasan: 'Kenapa atap seng dan spandek berisik saat hujan, kenapa genteng aspa
 jawaban: 'Genteng aspal (atap bitumen shingle) termasuk tenang saat hujan karena selalu dipasang menempel di atas papan alas dan underlayer, tidak berupa lembaran tipis yang bergetar bebas di rangka. Uji hujan buatan khusus genteng aspal belum ada yang terbuka. Sebagai pembanding, di laboratorium atap logam trapesium tunggal memancarkan bunyi 74 dB, lalu turun ke 52 dB setelah dibuat dua lapis berisi glasswool dan pita karet.'
 kategori: 'Dasar'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/artikel-berisik-hujan-3x2.jpg'
 sampulAlt: 'Ilustrasi tirai air hujan deras jatuh dari tepi atap genteng aspal, dipotret dari bawah teritis dengan jendela rumah yang menyala hangat'
 faq:
@@ -54,6 +54,8 @@ dB (desibel) adalah satuan kekerasan suara: makin besar angkanya, makin bising.
 Semua angka di tabel adalah tingkat intensitas bunyi yang dipancarkan permukaan atap di laboratorium, diukur saat hujan buatan sangat lebat. Angka ini berguna untuk membandingkan susunan atap, tetapi bukan kebisingan yang terdengar di kamar Anda, karena itu ikut ditentukan luas atap, besar ruangan, dan ada tidaknya plafon. Angka dari dua laboratorium yang berbeda juga tidak bisa dibandingkan persis.
 
 Selisih 22 dB pada atap logam didapat tanpa mengganti bahan: lembaran logam ditambah satu lapis lagi, ruang di antaranya diisi glasswool, dan dudukannya diberi pita karet. Penelitian di Indonesia (Qiram dan Rubiono, 2016) yang menyemprotkan hujan buatan ke atap seng dan plastik gelombang pada kemiringan 10°, 20°, 30°, dan 40° menemukan dua hal yang sejalan: atap seng lebih bising daripada atap plastik gelombang, dan makin landai atapnya, makin keras bising hujannya.
+
+Perbandingan antarjenis atap pada satu uji yang sama, termasuk genteng beton dan lembaran aluminium, ada di [atap rumah yang tidak berisik saat hujan](/panduan/atap-rumah-tidak-berisik-saat-hujan).
 
 Uji dengar lain memakai rekaman hujan di atap logam pada model ruang kelas: makin keras bising hujan dibanding suara orang berbicara, makin banyak ucapan yang salah ditangkap. Dampaknya untuk bangunan yang dipakai bersama dibahas di [atap sekolah, masjid, dan gereja](/panduan/atap-sekolah-masjid-gereja).
 
