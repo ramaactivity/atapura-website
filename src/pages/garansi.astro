@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
+import HeroFoto from '../components/HeroFoto.astro';
+import heroFoto from '../../assets/gambar/magnific/faq-teras-hujan-16x9.jpg';
 import Footer from '../components/Footer.astro';
 import GaransiBayar from '../components/GaransiBayar.astro';
 import KlaimGaransi from '../components/KlaimGaransi.astro';
@@ -45,17 +47,11 @@ const schema = [
   description={`Garansi pemasangan atap bitumen ${n} tahun tertulis, terpisah dari garansi pabrik. Jasa pasang dibayar bertahap ${bisnis.pembayaran.jasa.map((t) => t.persen).join('/')}, klaim cukup lewat WhatsApp.`}
   schema={schema}
 >
-  <Header terang />
+  <Header gelap />
   <main class="gr">
-    <div class="wrap">
-      <div class="kartu-buka">
-        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Garansi</span></nav>
-        <div class="gr-kepala">
-          <h1 class="gr-judul">Garansi pemasangan {n} tahun, <span class="redup">terpisah dari garansi pabrik.</span></h1>
-          <p class="gr-lead">Hasil pemasangan kami jamin tertulis sejak serah terima. Jasa pasang dibayar bertahap mengikuti kemajuan pekerjaan{TAMPIL_FOTO_PROGRES ? ', setiap termin disertai foto progres' : ''}.</p>
-        </div>
-      </div>
-    </div>
+    <HeroFoto foto={heroFoto} alt="Ilustrasi hujan deras dilihat dari ruang tamu yang tetap kering dan hangat" remah="Garansi" judul={`Garansi pemasangan ${n} tahun,`} redup="terpisah dari garansi pabrik." posisi="50% 50%" posisiHp="55% 50%">
+      <p>Hasil pemasangan kami jamin tertulis sejak serah terima. Jasa pasang dibayar bertahap mengikuti kemajuan pekerjaan{TAMPIL_FOTO_PROGRES ? ', setiap termin disertai foto progres' : ''}.</p>
+    </HeroFoto>
 
     <section id="bayar" class="gr-sek gr-putih" aria-label="Cara pembayaran dan garansi pemasangan">
       <div class="wrap"><GaransiBayar /></div>
@@ -87,14 +83,8 @@ const schema = [
 </Base>
 
 <style>
-  .gr { background: var(--color-embun); color: var(--color-tinta); padding-top: 120px; }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
-  .remah a { color: inherit; }
+  .gr { background: var(--color-embun); color: var(--color-tinta); }
   .redup { opacity: 0.55; }
-  .gr-kepala { margin: 2rem 0 3rem; display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .gr-kepala { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } }
-  .gr-judul { font-family: var(--font-merek); font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 17ch; text-wrap: balance; }
-  .gr-lead { font-size: var(--fs-18); color: var(--color-lumut); max-width: 42ch; line-height: 1.5; }
   .gr-h2 { font-family: var(--font-merek); font-size: var(--t-h1); font-weight: var(--bobot-judul); letter-spacing: -0.025em; line-height: 1.1; }
 
   .gr-sek { padding-block: clamp(3.5rem, 7vw, 6rem); }
@@ -121,11 +111,8 @@ const schema = [
   @media (min-width: 64rem) { .gr-daftar details p { font-size: var(--fs-18); } }
 
   @media (max-width: 47.99rem) {
-    .gr { background: #dde2dc; padding-top: 96px; }
-    .kartu-buka { margin: 0 calc(8px - var(--gutter)) 8px; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
-    .gr-kepala { margin: 1.5rem 0; }
-    .gr-judul { font-size: var(--hp-display); line-height: 1.05; }
-    .gr-lead, .gr-daftar details p { font-size: var(--fs-16); }
+    .gr { background: #dde2dc; }
+    .gr-daftar details p { font-size: var(--fs-16); }
     .gr-h2 { font-size: var(--hp-t1); line-height: 1.23; letter-spacing: -0.024em; }
     .gr-daftar summary { font-size: var(--hp-t4); line-height: 1.4; letter-spacing: -0.006em; }
     .gr-sek, .gr-pita { margin: 0 8px 8px; padding: 2rem 0; border-radius: 28px; overflow: clip; }

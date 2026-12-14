@@ -3,6 +3,9 @@ import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
+import HeroFoto from '../../components/HeroFoto.astro';
+import heroFoto from '../../../assets/gambar/magnific/hujan-desktop.jpg';
+import heroFotoHp from '../../../assets/gambar/magnific/hujan-hp.jpg';
 import Footer from '../../components/Footer.astro';
 
 const artikel = (await getCollection('panduan')).sort((a, b) => b.data.diperbarui.getTime() - a.data.diperbarui.getTime());
@@ -34,19 +37,15 @@ const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 
   description="Jawaban langsung soal atap bitumen (genteng aspal): istilah, beban rangka, cara pasang, biaya, dan perawatan, untuk pemilik bangunan dan pelaku proyek."
   schema={[remah]}
 >
-  <Header terang />
+  <Header gelap />
   <main class="pd">
+    <HeroFoto foto={heroFoto} fotoHp={heroFotoHp} alt="Ilustrasi hujan deras di tepi atap genteng aspal saat senja" remah="Panduan" judul="Panduan atap bitumen," redup="dijawab langsung." posisi="65% 50%" posisiHp="50% 40%">
+      <p>Pertanyaan yang biasa muncul sebelum mengganti atap: istilah, beban, cara pasang, biaya, dan perawatan. Setiap artikel dibuka dengan jawaban singkat. <a href="/en/guides" hreflang="en" lang="en">Guides in English</a></p>
+    </HeroFoto>
     <div class="wrap">
-      <div class="kartu-buka">
-      <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Panduan</span></nav>
-      <div class="pd-kepala">
-        <h1 class="pd-judul">Panduan atap bitumen, <span class="redup">dijawab langsung.</span></h1>
-        <p class="pd-lead">Pertanyaan yang biasa muncul sebelum mengganti atap: istilah, beban, cara pasang, biaya, dan perawatan. Setiap artikel dibuka dengan jawaban singkat. <a href="/en/guides" class="pd-en" hreflang="en" lang="en">Guides in English</a></p>
-      </div>
       <nav class="lompat" aria-label="Lompat ke kategori">
         {kelompok.map((g) => <a href={`#${g.id}`}>{g.k}<span>{g.isi.length}</span></a>)}
       </nav>
-      </div>
       {grup.map((g) => (
         <section class="pd-grup" aria-labelledby={g.id}>
           <h2 id={g.id} class="pd-h2">{g.k}</h2>
@@ -72,15 +71,9 @@ const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 
 </Base>
 
 <style>
-  .pd { background: var(--color-embun); color: var(--color-tinta); padding: 120px 0 6rem; }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
-  .remah a { color: inherit; }
-  .pd-kepala { margin: 2rem 0 3rem; display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .pd-kepala { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } }
-  .pd-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 14ch; }
+  .pd { background: var(--color-embun); color: var(--color-tinta); padding-bottom: 6rem; }
   .redup { opacity: 0.55; }
-  .pd-lead { font-size: 1.15rem; color: var(--color-lumut); max-width: 40ch; }
-  .pd-en { color: var(--color-pinus); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  .pd .lompat { margin: 2.5rem 0; }
   .pd-grup + .pd-grup { margin-top: clamp(2.5rem, 5vw, 4rem); }
   .pd-h2 { scroll-margin-top: 96px; font-size: var(--t-h3); font-weight: var(--bobot-judul); letter-spacing: -0.011em; margin-bottom: 1rem; line-height: 1.27; }
   .pd-daftar { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
@@ -95,13 +88,10 @@ const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 
   .pd-tgl { font-size: var(--fs-13); color: var(--color-lumut); }
 
   @media (max-width: 47.99rem) {
-    .pd { padding-top: 96px; }
-    .pd-judul { font-size: var(--hp-display); line-height: 1.05; }
-    .pd-lead { font-size: var(--fs-16); }
     .pd-h2 { font-size: var(--hp-t2); }
     /* HP: baris ringkas (foto kecil + judul + tanggal), seperti daftar artikel di aplikasi berita. */
     .pd-daftar { gap: 0.5rem; }
-    .kartu-buka .lompat { margin: 0 0 1.5rem; }
+    .pd .lompat { margin: 1.25rem 0 1.5rem; }
     .pd-tautan { grid-template-rows: none; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 0.9rem; padding: 0.6rem; border-radius: 18px; }
     .pd-foto { aspect-ratio: 1; border-radius: 12px; }
     .pd-isi { padding: 0.2rem 0.4rem 0.2rem 0; gap: 0.3rem; }
@@ -109,7 +99,5 @@ const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 
     .pd-ringkas { display: none; }
     /* Pola kartu HP sama dengan beranda. */
     .pd { background: #dde2dc; }
-    .kartu-buka { margin: 0 calc(8px - var(--gutter)) 1.25rem; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
-    .kartu-buka .pd-kepala { margin-bottom: 1.5rem; }
   }
 </style>

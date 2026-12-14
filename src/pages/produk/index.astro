@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
+import HeroFoto from '../../components/HeroFoto.astro';
+import heroFoto from '../../../assets/gambar/magnific/hero-produk-lapisan-3x2.jpg';
 import Footer from '../../components/Footer.astro';
 import { LINI, produk, layanan, type Lini } from '../../data/produk';
 import KartuProduk from '../../components/KartuProduk.astro';
@@ -41,21 +43,17 @@ const schema = [
     : 'Supplier atap bitumen di Jabodetabek: genteng aspal, rangka baja ringan, dan aksesoris, beli material saja atau sekalian dipasang, dengan harga per m².'}
   schema={schema}
 >
-  <Header terang />
+  <Header gelap />
   <main class="pk">
+    <HeroFoto foto={heroFoto} alt="Ilustrasi atap yang sedang dibangun saat senja, dari kiri ke kanan: rangka baja ringan, papan multiplek, underlayer, lalu genteng aspal jadi" remah="Produk & layanan" judul={TAMPIL_PLAFON ? 'Dari rangka sampai plafon,' : 'Dari rangka sampai genteng,'} redup="satu tim yang pasang." posisi="55% 50%" posisiHp="42% 50%">
+      <p>{TAMPIL_PLAFON ? 'Atap bitumen, plafon PVC, dan rangka baja ringan' : 'Atap bitumen dan rangka baja ringan'} dari merek yang kami pasang sendiri. Harga terpasang per m² tertulis di tiap produk.</p>
+    </HeroFoto>
     <div class="wrap">
-      <div class="kartu-buka">
-        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Produk &amp; layanan</span></nav>
-        <div class="pk-kepala">
-          <h1 class="pk-judul">{TAMPIL_PLAFON ? 'Dari rangka sampai plafon,' : 'Dari rangka sampai genteng,'} <span class="redup">satu tim yang pasang.</span></h1>
-          <p class="pk-lead">{TAMPIL_PLAFON ? 'Atap bitumen, plafon PVC, dan rangka baja ringan' : 'Atap bitumen dan rangka baja ringan'} dari merek yang kami pasang sendiri. Harga terpasang per m² tertulis di tiap produk.</p>
-        </div>
-        <nav class="lompat" aria-label="Lompat ke jenis produk">
+      <nav class="lompat" aria-label="Lompat ke jenis produk">
           <a href="#judul-layanan">Layanan<span>{layanan.length}</span></a>
           {kelompok.map(({ l, daftar }) => <a href={`#judul-${l}`}>{LINI[l].nama}<span>{daftar.length}</span></a>)}
           <a href="#judul-aksesoris">Aksesoris<span>{aksesoris.length}</span></a>
         </nav>
-      </div>
 
       <!-- Layanan dulu, baru produk (Rama 6 Des 2026, DECISIONS 123): orang datang membawa pekerjaan, merek dipilih sesudahnya. -->
       <section aria-labelledby="judul-layanan" class="pk-layanan">
@@ -93,14 +91,9 @@ const schema = [
 </Base>
 
 <style>
-  .pk { background: var(--color-embun); color: var(--color-tinta); padding: 120px 0 6rem; }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
-  .remah a { color: inherit; }
+  .pk { background: var(--color-embun); color: var(--color-tinta); padding-bottom: 6rem; }
   .redup { opacity: 0.55; }
-  .pk-kepala { margin: 2rem 0 3.5rem; display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .pk-kepala { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } }
-  .pk-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 14ch; }
-  .pk-lead { font-size: var(--fs-18); color: var(--color-lumut); max-width: 42ch; line-height: 1.5; }
+  .pk .lompat { margin: 2.5rem 0; }
   .pk-h2 { font-size: var(--t-h2); font-weight: var(--bobot-judul); letter-spacing: -0.024em; line-height: 1.23; }
   .pk-lini + .pk-lini { margin-top: 4rem; }
   .pk-h2 { scroll-margin-top: 96px; }
@@ -133,11 +126,8 @@ const schema = [
   .pk-wa { margin-top: 2.5rem; }
 
   @media (max-width: 47.99rem) {
-    .pk { background: #dde2dc; padding-top: 96px; }
-    .kartu-buka { margin: 0 calc(8px - var(--gutter)) 1.25rem; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
-    .kartu-buka .pk-kepala { margin-bottom: 1.5rem; }
-    .pk-judul { font-size: var(--hp-display); line-height: 1.05; }
-    .pk-lead { font-size: var(--fs-16); }
+    .pk { background: #dde2dc; }
+    .pk .lompat { margin: 1.25rem 0 1.5rem; }
     .pk-h2 { font-size: var(--hp-t1); }
     .katalog { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
   }

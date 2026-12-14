@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { Image } from 'astro:assets';
-import Foto from '../../components/Foto.astro';
+import HeroFoto from '../../components/HeroFoto.astro';
 import { bisnis, waLink } from '../../data/bisnis';
 import hero from '../../../assets/gambar/magnific/area-hero-jabodetabek-3x2.jpg';
 
@@ -43,15 +43,9 @@ const schema = [
 >
   <Header gelap />
   <main class="ae">
-    <section class="ae-hero" aria-labelledby="ae-judul">
-      <Foto desktop={hero} alt="Ilustrasi foto udara perumahan Jabodetabek saat senja, hujan turun di kejauhan dan gunung berkabut di cakrawala" class="ae-hero-foto" eager />
-      <div class="wrap ae-hero-isi">
-        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Area layanan</span></nav>
-        <h1 id="ae-judul" class="ae-judul">Atap di daerah Anda, <span class="redup">dengan hujan dan udaranya sendiri.</span></h1>
-        <p class="ae-lead">Curah hujan, ketinggian, dan jarak ke laut berbeda tiap daerah, begitu juga yang perlu diperhatikan pada atapnya. Survey gratis di Jabodetabek; di luar itu harga dihitung bersama admin.</p>
-      </div>
-      <p class="ae-ilustrasi">Ilustrasi, bukan proyek Atapura</p>
-    </section>
+    <HeroFoto foto={hero} alt="Ilustrasi foto udara perumahan Jabodetabek saat senja, hujan turun di kejauhan dan gunung berkabut di cakrawala" remah="Area layanan" judul="Atap di daerah Anda," redup="dengan hujan dan udaranya sendiri." posisi="50% 45%" posisiHp="62% 40%">
+      <p>Curah hujan, ketinggian, dan jarak ke laut berbeda tiap daerah, begitu juga yang perlu diperhatikan pada atapnya. Survey gratis di Jabodetabek; di luar itu harga dihitung bersama admin.</p>
+    </HeroFoto>
     <div class="wrap">
       {kelompok.filter((k) => k.isi.length).map((k) => (
         <section class="ae-grup" id={k.w.toLowerCase().replace(/ /g, '-')} aria-label={k.w}>
@@ -90,20 +84,7 @@ const schema = [
 
 <style>
   .ae { background: var(--color-embun); color: var(--color-tinta); padding: 0 0 6rem; }
-  /* Hero sinematik: foto selebar layar, teks putih di kiri bawah di atas bayangan gelap (pola hero beranda HP). */
-  .ae-hero { position: relative; min-height: clamp(34rem, 78svh, 48rem); display: flex; align-items: flex-end; overflow: clip; isolation: isolate; background: #3a3226; color: var(--color-putih); }
-  .ae-hero :global(picture) { position: absolute; inset: 0; z-index: -2; }
-  :global(.ae-hero-foto) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
-  .ae-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgb(12 14 12 / 0.9) 0%, rgb(12 14 12 / 0.55) 42%, rgb(12 14 12 / 0.1) 75%), linear-gradient(90deg, rgb(12 14 12 / 0.55) 0%, transparent 60%); }
-  .ae-hero-isi { width: 100%; padding-top: 120px; padding-bottom: clamp(3rem, 8vh, 5rem); display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .ae-hero-isi { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } .remah { grid-column: 1 / -1; } }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: rgb(255 255 255 / 0.75); }
-  .remah a { color: inherit; }
-  .ae-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 16ch; text-wrap: balance; }
   .redup { opacity: 0.55; }
-  .ae-hero .redup { opacity: 0.62; }
-  .ae-lead { font-size: var(--fs-18); color: rgb(255 255 255 / 0.82); max-width: 42ch; }
-  .ae-ilustrasi { position: absolute; right: var(--gutter); bottom: 0.9rem; font-size: var(--fs-13); color: rgb(255 255 255 / 0.7); }
   .ae-grup { margin-top: clamp(3rem, 6vw, 4.5rem); }
   .ae-grup-judul { font-size: var(--t-h3); font-weight: var(--bobot-judul); letter-spacing: -0.011em; margin-bottom: 1rem; line-height: 1.27; }
   .ae-daftar { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
@@ -134,16 +115,10 @@ const schema = [
 
   @media (max-width: 47.99rem) {
     .ae { padding-bottom: 8px; }
-    .ae-hero { min-height: 88svh; }
-    :global(.ae-hero-foto) { object-position: 62% 40%; }
-    .ae-hero-isi { padding-top: 96px; padding-bottom: 3.25rem; }
-    .ae-ilustrasi { bottom: 1rem; }
     .ae-penutup { margin: 1.25rem calc(8px - var(--gutter)) 0; padding: 2rem var(--gutter); border-top: 0; border-radius: 28px; background: var(--color-embun); }
     .ae-penutup-judul { font-size: var(--hp-t1); line-height: 1.23; letter-spacing: -0.024em; }
     .ae-penutup p { font-size: var(--fs-16); }
     .ae-aksi .pill { width: 100%; }
-    .ae-judul { font-size: var(--hp-display); line-height: 1.05; }
-    .ae-lead { font-size: var(--fs-16); }
     .ae-grup-judul { font-size: var(--hp-t2); }
     .ae-daftar b { font-size: var(--hp-t4); }
     .ae-isi span { font-size: var(--fs-15); }

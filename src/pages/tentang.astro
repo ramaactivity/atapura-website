@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
+import HeroFoto from '../components/HeroFoto.astro';
+import heroFoto from '../../assets/gambar/magnific/hero-tentang-3x2.jpg';
 import Footer from '../components/Footer.astro';
 import { bisnis, TAMPIL_FOTO_PROGRES, TAMPIL_LEGALITAS } from '../data/bisnis';
 import { merekTermurah as merek } from '../data/produk';
@@ -34,16 +36,12 @@ const schema = [
   description={`Atapura (${bisnis.namaLegal}, ${bisnis.statusLegal}): aplikator atap bitumen di Jabodetabek dan kota lain. Didirikan oleh ${daftar(bisnis.pendiri)}.`}
   schema={schema}
 >
-  <Header terang />
-  <main class="hl">
+  <Header gelap />
+  <main class="hl hl-hero">
+    <HeroFoto foto={heroFoto} alt="Ilustrasi dua tukang menurunkan bundel genteng aspal dan gulungan underlayer dari mobil bak di depan rumah, pagi berkabut" remah="Tentang" judul="Atapura, aplikator atap bitumen Jabodetabek." redup="Harga, lapisan, dan garansi tertulis." posisi="60% 55%" posisiHp="66% 55%">
+      <p>Kami memasang atap bitumen (genteng aspal) untuk rumah, villa, kafe, dan proyek, di Jabodetabek dan kota lain.</p>
+    </HeroFoto>
     <div class="wrap">
-      <div class="hl-kartu-buka">
-        <nav class="hl-remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Tentang</span></nav>
-        <div class="hl-kepala">
-          <h1 class="hl-judul">Atapura, aplikator atap bitumen Jabodetabek. <span class="hl-redup">Harga, lapisan, dan garansi tertulis.</span></h1>
-          <p class="hl-lead">Kami memasang atap bitumen (genteng aspal) untuk rumah, villa, kafe, dan proyek, di Jabodetabek dan kota lain.</p>
-        </div>
-      </div>
 
       <section class="hl-sek" aria-labelledby="judul-identitas">
         <div>

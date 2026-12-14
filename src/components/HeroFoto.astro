@@ -1,0 +1,60 @@
+---
+// Hero sinematik halaman dalam (DECISIONS 134–135): foto selebar layar, teks putih di kiri bawah di atas bayangan gelap.
+// Pasangkan dengan <Header gelap /> supaya menu laptop terbaca di atas foto. Kalimat pembuka masuk lewat slot.
+import type { ImageMetadata } from 'astro';
+import Foto from './Foto.astro';
+
+interface Props {
+  foto: ImageMetadata;
+  fotoHp?: ImageMetadata;
+  alt: string;
+  /** Nama halaman ini di remah roti. */
+  remah: string;
+  judul: string;
+  /** Lanjutan judul yang diredupkan. */
+  redup?: string;
+  /** object-position foto (laptop, lalu HP). */
+  posisi?: string;
+  posisiHp?: string;
+  lang?: 'id' | 'en';
+}
+const { foto, fotoHp, alt, remah, judul, redup, posisi = '50% 50%', posisiHp, lang = 'id' } = Astro.props;
+const en = lang === 'en';
+---
+
+<section class="hf" aria-labelledby="hf-judul" style={`--hf-pos: ${posisi}; --hf-pos-hp: ${posisiHp ?? posisi}`}>
+  <Foto desktop={foto} hp={fotoHp} alt={alt} class="hf-foto" eager />
+  <div class="wrap hf-isi">
+    <nav class="hf-remah" aria-label={en ? 'Breadcrumb' : 'Remah roti'}><a href="/">{en ? 'Home' : 'Beranda'}</a><span aria-hidden="true">/</span><span>{remah}</span></nav>
+    <h1 id="hf-judul" class="hf-judul">{judul}{redup && <> <span class="hf-redup">{redup}</span></>}</h1>
+    <div class="hf-lead"><slot /></div>
+  </div>
+  <p class="hf-ilustrasi">{en ? 'Illustration, not an Atapura project' : 'Ilustrasi, bukan proyek Atapura'}</p>
+</section>
+
+<style>
+  .hf { position: relative; min-height: clamp(32rem, 74svh, 46rem); display: flex; align-items: flex-end; overflow: clip; isolation: isolate; background: #3a3226; color: var(--color-putih); }
+  /* Foto lahir di komponen Foto, jadi selektornya global; <picture> dijadikan lapisan latar. */
+  .hf :global(picture) { position: absolute; inset: 0; z-index: -2; }
+  .hf :global(.hf-foto) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--hf-pos); }
+  .hf::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgb(12 14 12 / 0.9) 0%, rgb(12 14 12 / 0.55) 42%, rgb(12 14 12 / 0.1) 75%), linear-gradient(90deg, rgb(12 14 12 / 0.55) 0%, transparent 60%); }
+  /* Bayangan atas tipis supaya logo & menu tetap terbaca di foto yang langitnya terang. */
+  .hf::after { content: ''; position: absolute; inset: 0 0 auto; height: 160px; z-index: -1; background: linear-gradient(180deg, rgb(12 14 12 / 0.4), transparent); }
+  .hf-isi { width: 100%; padding-top: 120px; padding-bottom: clamp(3rem, 8vh, 5rem); display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 60rem) { .hf-isi { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } .hf-remah { grid-column: 1 / -1; } }
+  .hf-remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: rgb(255 255 255 / 0.75); }
+  .hf-remah a { color: inherit; }
+  .hf-judul { font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 17ch; text-wrap: balance; }
+  .hf-redup { opacity: 0.62; }
+  .hf-lead { font-size: var(--fs-18); line-height: 1.5; color: rgb(255 255 255 / 0.82); max-width: 44ch; }
+  .hf-lead :global(a) { color: var(--color-putih); text-decoration: underline; text-underline-offset: 3px; }
+  .hf-ilustrasi { position: absolute; right: var(--gutter); bottom: 0.9rem; font-size: var(--fs-13); color: rgb(255 255 255 / 0.7); }
+  @media (max-width: 47.99rem) {
+    .hf { min-height: 82svh; }
+    .hf :global(.hf-foto) { object-position: var(--hf-pos-hp); }
+    .hf-isi { padding-top: 96px; padding-bottom: 3.25rem; }
+    .hf-judul { font-size: var(--hp-display); line-height: 1.05; }
+    .hf-lead { font-size: var(--fs-16); }
+    .hf-ilustrasi { bottom: 1rem; }
+  }
+</style>

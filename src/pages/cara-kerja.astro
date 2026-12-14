@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
+import HeroFoto from '../components/HeroFoto.astro';
+import heroFoto from '../../assets/gambar/magnific/cara-kerja-drone-16x9.jpg';
 import Footer from '../components/Footer.astro';
 import CaraKerja from '../components/CaraKerja.astro';
 import Lapisan from '../components/Lapisan.astro';
@@ -25,17 +27,11 @@ const schema = [{
     : `Enam tahap dari survey gratis sampai pelunasan dan lima lapis Standar Pasang AKAL, dari alas sampai nok. Garansi pemasangan ${bisnis.garansiPemasanganTahun} tahun.`}
   schema={schema}
 >
-  <Header terang />
+  <Header gelap />
   <main class="cj">
-    <div class="wrap">
-      <div class="kartu-buka">
-        <nav class="remah" aria-label="Remah roti"><a href="/">Beranda</a><span aria-hidden="true">/</span><span>Cara kerja</span></nav>
-        <div class="cj-kepala">
-          <h1 class="cj-judul">Dari survey sampai serah terima, <span class="redup">semua tertulis.</span></h1>
-          <p class="cj-lead">{TAMPIL_FOTO_PROGRES ? 'Enam tahap kerja, lima lapis pemasangan yang difoto sebelum tertutup, dan Rapor Proyek yang Anda simpan setelah atap selesai.' : 'Enam tahap kerja dan lima lapis pemasangan, dari survey sampai atap Anda terima.'}</p>
-        </div>
-      </div>
-    </div>
+    <HeroFoto foto={heroFoto} alt="Ilustrasi dua tukang memasang genteng aspal di atas papan atap rumah, dilihat dari udara saat matahari sore" remah="Cara kerja" judul="Dari survey sampai serah terima," redup="semua tertulis." posisi="50% 40%" posisiHp="42% 50%">
+      <p>{TAMPIL_FOTO_PROGRES ? 'Enam tahap kerja, lima lapis pemasangan yang difoto sebelum tertutup, dan Rapor Proyek yang Anda simpan setelah atap selesai.' : 'Enam tahap kerja dan lima lapis pemasangan, dari survey sampai atap Anda terima.'}</p>
+    </HeroFoto>
 
     <section id="tahap" class="cj-pita" aria-labelledby="judul-tahap">
       <div class="wrap">
@@ -83,14 +79,8 @@ const schema = [{
 </Base>
 
 <style>
-  .cj { background: var(--color-embun); color: var(--color-tinta); padding-top: 120px; }
-  .remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
-  .remah a { color: inherit; }
+  .cj { background: var(--color-embun); color: var(--color-tinta); }
   .redup { opacity: 0.55; }
-  .cj-kepala { margin: 2rem 0 3rem; display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
-  @media (min-width: 60rem) { .cj-kepala { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; } }
-  .cj-judul { font-family: var(--font-merek); font-size: var(--t-d2); font-weight: var(--bobot-judul); letter-spacing: -0.035em; line-height: 1.04; max-width: 17ch; text-wrap: balance; }
-  .cj-lead { font-size: var(--fs-18); color: var(--color-lumut); max-width: 42ch; line-height: 1.5; }
 
   .cj-h2 { font-family: var(--font-merek); font-size: var(--t-h1); font-weight: var(--bobot-judul); letter-spacing: -0.025em; line-height: 1.1; max-width: 20ch; }
   .cj-sek-kepala { display: grid; gap: 1rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
@@ -112,11 +102,8 @@ const schema = [{
   @media (min-width: 64rem) { .cj-sek-kepala p { font-size: var(--fs-18); } }
 
   @media (max-width: 47.99rem) {
-    .cj { background: #dde2dc; padding-top: 96px; }
-    .kartu-buka { margin: 0 calc(8px - var(--gutter)) 8px; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
-    .cj-kepala { margin: 1.5rem 0; }
-    .cj-judul { font-size: var(--hp-display); line-height: 1.05; }
-    .cj-lead, .cj-sek-kepala p { font-size: var(--fs-16); }
+    .cj { background: #dde2dc; }
+    .cj-sek-kepala p { font-size: var(--fs-16); }
     .cj-h2 { font-size: var(--hp-t1); line-height: 1.23; letter-spacing: -0.024em; }
     /* Tiap bagian jadi kartu membulat di atas latar abu, seperti beranda HP. */
     .cj-pita, .cj-sek { margin: 0 8px 8px; padding: 2rem 0; border-radius: 28px; overflow: clip; }

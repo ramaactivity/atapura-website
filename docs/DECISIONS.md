@@ -1442,3 +1442,18 @@ yang sinematik", "kalau kurang generate di Magnific".
   artikel izin) sampai Rama setuju satu gambar Magnific.
 - Tidak dikerjakan: menggemukkan "kelebihan dan kekurangan" — artikel kita sudah lebih padat (2 tabel, 5 sumber) dari pemenang
   halaman 1 (±800 kata, tanpa tabel). Panjang bukan tujuannya.
+
+## 135 · 14 Desember 2026 · Hero foto sinematik di semua halaman dalam (komponen HeroFoto)
+
+Rama 14 Des: "terapin juga hero foto sinematik di halaman lain". Kepala teks dalam kartu (`kartu-buka`) di halaman dalam
+diganti komponen `src/components/HeroFoto.astro` (pola /area, DECISIONS 134) + `<Header gelap />`: /cara-kerja, /garansi,
+/tentang, /kontak, /perusahaan, /produk, /panduan, /en/guides, dan /area sendiri. Remah, judul (bagian redup), kalimat pembuka,
+label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat (/produk, /panduan) pindah ke bawah hero.
+- Foto dipakai ulang bila cocok (hemat kredit): cara kerja = drone tukang memasang; garansi = hujan dari ruang tamu yang kering;
+  perusahaan = drone cluster seragam; kontak = villa senja; panduan = hujan di tepi atap (bukan sampul artikel, supaya tidak
+  kembar dengan daftar artikel di bawahnya); en/guides = villa Puncak berkabut.
+- Generate baru (Magnific, 2 × 135 kredit): /tentang = tim menurunkan bundel genteng & underlayer dari mobil bak pagi berkabut;
+  /produk = atap setengah jadi dari kiri ke kanan rangka baja ringan → multiplek → underlayer → genteng aspal ("dari rangka
+  sampai genteng"). Catatan jujur: rangka baja di foto produk agak ramai khas AI; area itu tertutup bayangan di belakang judul.
+- Tidak diberi hero: /hitung (halaman alat, kalkulator harus langsung terlihat), 404, halaman merek & aksesoris (sudah punya
+  foto produk sendiri), artikel & halaman daerah (sudah bersampul).

@@ -2,6 +2,7 @@
    Satu kerangka: kartu pembuka (remah, judul dengan satu frasa redup, pengantar), bagian bergaris, slip identitas bertitik.
    HP: tiap bagian jadi kartu membulat 28px di atas latar #dde2dc, seperti beranda HP. */
 .hl { background: var(--color-embun); color: var(--color-tinta); padding-top: 120px; }
+.hl.hl-hero { padding-top: 0; } /* halaman ber-HeroFoto: foto mengisi ruang di bawah header */
 .hl-remah { display: flex; gap: 0.5rem; font-size: var(--fs-14); color: var(--color-lumut); }
 .hl-remah a { color: inherit; }
 .hl-redup { opacity: 0.55; }
@@ -55,6 +56,7 @@
 
 @media (max-width: 47.99rem) {
   .hl { background: #dde2dc; padding-top: 96px; }
+  .hl.hl-hero { padding-top: 0; }
   .hl-kartu-buka { margin: 0 calc(8px - var(--gutter)) 8px; padding: 1.5rem var(--gutter) 0.25rem; border-radius: 28px; background: var(--color-embun); }
   .hl-kepala { margin: 1.5rem 0; }
   .hl-judul { font-size: var(--hp-display); line-height: 1.05; }
