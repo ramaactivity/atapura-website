@@ -51,8 +51,8 @@
 - ✅ Toko Tokopedia "Atapura Atap Bitumen" (tokopedia.com/inaviro, dari Rama 14 Des) → footer, /kontak, sameAs, llms.txt.
 - ⏳ Shopee: slot `bisnis.sosial` shopee masih null — isi begitu toko punya listing (Ops belum mencentang satu pun tayang di Shopee).
   TikTok Shop menempel di akun TikTok @atapura.id yang sudah tertaut.
-- ⏳ Rama: Xcode minta persetujuan lisensi (`sudo xcodebuild -license` di Terminal) — git/gh bawaan gagal; sementara pakai
-  `DEVELOPER_DIR=/Library/Developer/CommandLineTools`. Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node` (v26), bukan /usr/local/bin.
+- ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
+  (v26), bukan /usr/local/bin/node (v22.12).
 
 ## Terbaru (10 Desember 2026) — panel chat WhatsApp (DECISIONS 131) + laporan website
 - Tombol Chat WhatsApp (menu atas) & tab Chat (HP) membuka panel topik (`ChatWa.astro`); pesan membawa halaman asal.
