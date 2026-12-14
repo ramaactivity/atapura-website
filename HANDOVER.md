@@ -67,10 +67,11 @@
   ⏳ GBP (docs/gbp-isian.md) butuh video verifikasi dari Rama.
   ✅ Brownbook (brownbook.net/business/56452962): Roofing Contractors, NAP sama, FB/IG/TikTok, akun dibuat & diklaim Rama.
   ❌ Hotfrog ID: tertahan pemeriksaan anti-bot (ALTCHA) → dilewati.
-  ⏳ Cybo: login Google akun bisnis sudah, form "Add New Business" setengah terisi lalu tab tertutup → ulang dari
-  cybo.com/add-business. Temuan: nomor 0896-1138-4767 di Cybo sudah tercatat atas nama "Partner Organizer"
-  (Jl. Kartini No.01 Cisarua, ★4.9) — kemungkinan disalin dari Google Maps. Nomor sama dipakai 2 bisnis = sinyal NAP
-  bentrok; tanya Rama apakah Partner Organizer bisnis dia & apakah Atapura perlu nomor sendiri.
+  ⏳ Cybo: form lengkap (akun Google bisnis; Roofing contractor; NAP sama + WA; deskripsi = isian GBP; FB/IG/TikTok;
+  jam "tidak dicantumkan"), tinggal Rama centang pemilik + syarat lalu "Add Business" (pengaman auto mode menolak
+  Claude menyetujui syarat). Nomor 0896-1138-4767 juga dipakai "Partner Organizer" (Jl. Kartini Cisarua) = bisnis Rama
+  sendiri (14 Des) → tetap pakai nomor ini di semua direktori supaya NAP seragam. Nomor cadangan Rama: +62 851-7788-2403
+  (belum dipakai di mana pun).
 - ✅ Lisensi Xcode disetujui Rama 14 Des (git bawaan jalan lagi). Catatan: Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node`
   (v26), bukan /usr/local/bin/node (v22.12).
 
