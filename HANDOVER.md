@@ -66,9 +66,9 @@
   `uv run -q --with ezdxf python -I tools/detail/buat-dxf.py` (ubah angka di skrip, jangan edit DXF). Ditautkan dari
   `/panduan/detail-atap-bitumen` (bagian "Unduh file CAD", FAQ DWG, judul baru). Salinan di ~/Downloads. Belum diuji di
   AutoCAD asli (tidak ada di Mac ini) — ezdxf audit 0 galat, dirender ulang & dicek visual.
-- ⏳ DWG (15 Des, DECISIONS 142): dibuat dengan CADCraft CLI v0.21.0 (`cadcraft-cli convert <dxf> <dwg>`), identik dengan DXF
-  menurut CADCraft, tapi BELUM dibuka di AutoCAD asli → belum ditayangkan. Salinan "Atapura - detail atap bitumen (CAD) - uji
-  AutoCAD.dwg" di ~/Downloads. Kalau Yusuf/arsitek bilang terbuka bersih: taruh di `public/unduh/detail/`, tautkan di artikel.
+- ✅ DWG (15 Des, DECISIONS 142): dibuat dengan CADCraft CLI v0.21.0 (`cadcraft-cli convert <dxf> <dwg>`, identik dengan DXF
+  menurut CADCraft), tayang di `/unduh/detail/detail-atap-bitumen-atapura.dwg` atas keputusan Rama walau belum diuji AutoCAD asli.
+  Ubah angka → jalankan ulang skrip DXF, lalu konversi ulang DWG-nya. Ada laporan gagal buka → cabut tautan DWG, sisakan DXF.
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, tidak berisik, kanopi-carport + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
   Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.

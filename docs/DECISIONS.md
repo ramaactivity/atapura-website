@@ -1519,5 +1519,8 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   pada berkas sintetis). AutoCAD asli tidak ada di Mac ini. Jadi DWG TIDAK ditayangkan di situs; DXF tetap berkas utama.
   Salinan DWG di ~/Downloads untuk dicoba di AutoCAD (Yusuf/arsitek). Kalau terbuka bersih (tanpa pesan "recover", dimensi &
   teks utuh), baru taruh di `public/unduh/detail/` dan tambahkan tautannya di artikel.
+- Update 15 Des (malam): Rama memutuskan "aman langsung pasang" tanpa menunggu uji AutoCAD. DWG ditayangkan di
+  `/unduh/detail/detail-atap-bitumen-atapura.dwg` berdampingan dengan DXF; FAQ & bagian unduh di artikel menyebut keduanya.
+  Kalau ada laporan DWG gagal dibuka, cabut tautan DWG-nya dan arahkan ke DXF (isi sama).
 - Sekalian dirapikan di skrip: baris dimensi paku dipindah (tak menabrak "terlihat 143"), offset dimensi multiplek, garis
   penunjuk berhenti di tepi lingkaran nomor (tak mencoret angkanya).
