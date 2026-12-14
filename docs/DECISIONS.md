@@ -1498,3 +1498,14 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   artikel menulis terang Atapura tidak mengerjakan membran dak dan menawarkan yang ada: atap miring berangka baja ringan di
   atas dak, atau atap landai mulai 10° dengan CTI.
 - Fakta BaseMaster dari halaman CTI (dicek 15 Des): dak/kemiringan < 15°, primer, torching, overlap 15 cm, 1.000 × 10.000 mm.
+
+## 141 · 15 Desember 2026 · File CAD detail atap bitumen (DXF, bukan DWG)
+- Pemicu: urutan DECISIONS 135; GSC menunjukkan pencarian "detail atap bitumen dwg" dan halaman 1 diisi salinan Scribd/SketchUp.
+- DXF dipilih karena format terbuka yang dibuka langsung AutoCAD (lalu Save As DWG); DWG butuh konverter berlisensi/tak tersedia
+  di Mac ini. Dibuat dengan ezdxf dari skrip `tools/detail/buat-dxf.py` yang disimpan di repo (SVG lama DECISIONS 111 dibuat
+  sekali pakai, skripnya hilang — jangan terulang).
+- Isi hanya angka CTI yang sudah tayang di artikel (reng 605, sekrup 50 dari tepi, flashing 50/80, starter 190, CT3 333/143,
+  paku 25, nok 150 per sisi tiap 130). Yang tidak dicantumkan pabrik digambar skematis dan ditulis terang di kepala gambar
+  dan artikel: tebal genteng 3 mm, profil reng/kuda-kuda, plat flashing 0,5 mm; underlayer 1,5 mm (produk Atapura 1–1,5 mm).
+  Letak paku nok sepanjang bubungan tidak digambar (tidak ada angka sumber).
+- Ditandai "detail tipikal, bukan gambar kerja; rangka dihitung perencana struktur".

@@ -61,7 +61,12 @@
 - ✅ Bagian "Bisakah atap bitumen untuk atap datar atau dak beton?" di `/panduan/kemiringan-atap-bitumen-minimal` (15 Des,
   DECISIONS 140): tabel 3 produk bitumen, fakta CTI BaseMaster, tiga jalan (membran dak = TIDAK dikerjakan Atapura; atap miring
   di atas dak; atap landai 10° CTI). Judul artikel sengaja tidak diubah.
-- ⏳ Urutan berikutnya: berkas detail DWG untuk arsitek; cek ulang SERP kelompok A ±28 Des.
+- ✅ File CAD `public/unduh/detail/detail-atap-bitumen-atapura.dxf` (15 Des, DECISIONS 141): potongan tepi bawah, potongan nok
+  30°, tampak atas nok; 1:1 mm, 10 layer, teks untuk cetak 1:5. Dibuat ulang dengan
+  `uv run -q --with ezdxf python -I tools/detail/buat-dxf.py` (ubah angka di skrip, jangan edit DXF). Ditautkan dari
+  `/panduan/detail-atap-bitumen` (bagian "Unduh file CAD", FAQ DWG, judul baru). Salinan di ~/Downloads. Belum diuji di
+  AutoCAD asli (tidak ada di Mac ini) — ezdxf audit 0 galat, dirender ulang & dicek visual.
+- ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, tidak berisik, kanopi-carport + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
   Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).

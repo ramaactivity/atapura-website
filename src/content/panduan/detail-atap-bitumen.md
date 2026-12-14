@@ -1,10 +1,10 @@
 ---
-judul: 'Detail atap bitumen: gambar potongan, jarak reng, dan ukurannya'
-ringkasan: 'Gambar potongan tepi atap dan nok atap bitumen dengan ukurannya: reng 605 mm, multiplek 12 mm, underlayer, starter, tumpukan 190 mm, paku, dan nok tiap 130 mm.'
+judul: 'Detail atap bitumen: gambar potongan, file CAD, dan jarak reng'
+ringkasan: 'Gambar potongan tepi atap dan nok atap bitumen, plus file CAD (DXF) berskala 1:1: reng 605 mm, multiplek 12 mm, starter, tumpukan 190 mm, nok tiap 130 mm.'
 jawaban: 'Detail atap bitumen dari bawah ke atas: kuda-kuda baja ringan berjarak 800–1.200 mm, reng berjarak 605 mm untuk multiplek 12 mm (405 mm untuk GRC 9 mm), multiplek disekrup tiap 300 mm, flashing di tepi papan, underlayer dengan sambungan 100–150 mm, starter, lalu genteng aspal yang bertumpuk 190 mm dan dipaku empat per lembar. Nok dibuat dari genteng yang dipotong tiga.'
 kategori: 'Teknis'
 terbit: 2026-11-25
-diperbarui: 2026-12-14
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/artikel-detail-atap-3x2.jpg'
 sampulAlt: 'Ilustrasi potongan contoh atap bitumen tampak samping: reng baja, multiplek, underlayer hitam, genteng aspal bertingkat, dan flashing logam membungkus tepi papan'
 sampulFokus: '70% 50%'
@@ -18,7 +18,7 @@ faq:
   - q: 'Alas atap bitumen pakai apa?'
     a: 'Atapura memasang multiplek 12 mm atau GRC 9 mm; multiplek yang lebih tipis kami anggap di bawah standar. Papan disekrup ke reng tiap 300 mm, sekrup terakhir 50 mm dari tepi. Kalau rangka terlihat dari dalam ruangan, CTI meminta multiplek minimal 15 mm atau sekrupnya dicat.'
   - q: 'Apakah ada file DWG detail atap bitumen?'
-    a: 'Kami belum menyediakan DWG. Dua gambar potongan di halaman ini bisa diunduh sebagai file SVG (gambar vektor) dan dipakai sebagai acuan susunan dan ukuran. Tebal lapisannya dibesarkan supaya terbaca, jadi gambar ini bukan gambar berskala penuh. Untuk proyek, gambar kerja disesuaikan dengan bentuk atap dan merek yang dipilih setelah survey.'
+    a: 'Ada dalam format DXF, bukan DWG. DXF adalah format CAD terbuka yang dibuka langsung oleh AutoCAD dan bisa disimpan sebagai DWG dari sana. File kami berisi potongan tepi bawah, potongan nok, dan tampak atas nok, berskala 1:1 dalam milimeter dengan layer per material. Ukurannya mengikuti panduan CTI untuk seri CT3; bagian yang tidak dicantumkan pabrik digambar skematis.'
 sumber:
   - nama: 'CTI, panduan pemasangan Rev. September 2024: jarak reng standar 405 mm, kuda-kuda 800–1.200 mm, sekrup tiap 300 mm dan 50 mm dari tepi, detail flashing, underlayment, starter 190 mm, paku 25 mm di atas celah daun dan 250 mm antarpaku, tumpukan 190 mm, nok CT3 30 × 13 cm berjarak 130 mm, lembah anyam dan potong'
     url: 'https://www.ct-i.co.kr/wp-content/uploads/2024/12/CTI-Installation-Guide-Rev.-September-2024-Ind.pdf'
@@ -93,6 +93,18 @@ Starter dipasang lebih dulu di tepi bawah, di atas underlayer, lalu baris pertam
 4. **Underlayer, multiplek, reng, dan kuda-kuda** dengan ukuran yang sama seperti gambar tepi di atas. Underlayer menerus melewati puncak, sedangkan papan di kedua sisi berhenti sebelum puncak.
 
 Potongan nok dipasang tiap 130 mm sepanjang bubungan, masing-masing menutup paku potongan sebelumnya. Di daerah berangin kencang, atap lebih curam dari 60°, atau atap mansard, panduan CTI memakai 6 paku atau lebih per lembar dan menganjurkan sealant bitumen. Penjelasannya ada di [nok, flashing, dan talang](/panduan/nok-flashing-talang-atap-bitumen).
+
+## Unduh file CAD detail atap bitumen (DXF)
+
+Satu file berisi tiga gambar: potongan tepi bawah, potongan nok pada contoh atap 30°, dan tampak atas nok. Semuanya berskala 1:1 dalam milimeter, dengan layer terpisah untuk rangka, reng, papan alas, flashing, underlayer, starter, genteng, paku dan sekrup, ukuran, dan teks. Tinggi teksnya disiapkan untuk dicetak 1:5.
+
+<a href="/unduh/detail/detail-atap-bitumen-atapura.dxf" download>Unduh detail-atap-bitumen-atapura.dxf</a> (78 KB)
+
+DXF adalah format CAD terbuka. AutoCAD membukanya langsung dan bisa menyimpannya sebagai DWG; program CAD lain yang mendukung DXF juga bisa membukanya. Sebelum dipakai di gambar kerja, perhatikan tiga hal:
+
+1. **Ukurannya untuk CTI CT3**: lembar 1.000 × 333 mm, 143 mm terlihat, nok 30 cm. Merek dan seri lain mengikuti panduan pemasangannya masing-masing.
+2. **Bagian yang tidak dicantumkan pabrik digambar skematis**: tebal genteng 3 mm, profil reng dan kuda-kuda, dan tebal plat flashing 0,5 mm. Underlayer digambar 1,5 mm, sesuai underlayer self-adhesive yang kami pasang.
+3. **Ini detail tipikal untuk bidang atap biasa, bukan gambar kerja.** Ukuran rangka dihitung perencana struktur, dan kemiringan dicek terhadap batas merek.
 
 ## Detail lembah, jurai, dan pertemuan dinding
 
