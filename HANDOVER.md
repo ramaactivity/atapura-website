@@ -59,7 +59,7 @@
   (rumah genteng aspal + carport logam landai; juga dipakai halaman produk Javabitumen). 3 tautan masuk.
   PERTANYAAN untuk Rama/Yusuf (sama dengan gazebo, DECISIONS 114): ada biaya minimum/mobilisasi untuk pekerjaan kecil? Belum ada di Ops.
 - ⏳ Urutan berikutnya (satu per sesi): bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
-- ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, artikel tidak berisik + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
+- ⏳ Bing API jatah habis (reset tengah malam UTC = 07.00 WIB): artikel warna, tidak berisik, kanopi-carport + 6 URL 14 Des baru lewat IndexNow (Bing juga membaca IndexNow).
   Tidak ada antrean otomatis; kalau mau dobel, jalankan `node scripts/bing-kirim.mjs <url…>` 15 Des.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
