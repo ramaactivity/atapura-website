@@ -5,8 +5,8 @@ jawaban: 'Bisa. Saat ganti ke atap bitumen, plafon tidak dibongkar karena semua 
 kategori: 'Pemasangan'
 terbit: 2026-12-14
 diperbarui: 2026-12-14
-sampul: '../../../assets/gambar/magnific/ganti-atap-per-bagian-3x2.jpg'
-sampulAlt: 'Ilustrasi atap rumah dua lantai yang diganti per bagian, tukang memakai helm dan tali pengaman, jemuran tetap di balkon'
+sampul: '../../../assets/gambar/magnific/artikel-ganti-tanpa-bongkar-3x2.jpg'
+sampulAlt: 'Ilustrasi ruang tamu dengan plafon dan lampu gantung utuh, sofa dan meja ditutup plastik, papan alas dan bundel genteng aspal menunggu di halaman'
 faq:
   - q: 'Apakah ganti atap harus membongkar plafon?'
     a: 'Tidak, untuk penggantian ke atap bitumen. Papan alas, lapis kedap air, dan genteng aspal dipasang dari atas rangka, sedangkan plafon menggantung di bawahnya. Plafon tetap terpasang selama pekerjaan; yang perlu dijaga adalah debu yang bisa jatuh lewat celah dan lubang lampu.'
