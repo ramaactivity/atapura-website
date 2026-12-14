@@ -1,6 +1,6 @@
 # Handover
 
-- **14 Des 2026 — hero foto sinematik di semua halaman dalam (DECISIONS 135)**: komponen `HeroFoto.astro` + `<Header gelap />`
+- **14 Des 2026 — hero foto sinematik di semua halaman dalam (DECISIONS 136)**: komponen `HeroFoto.astro` + `<Header gelap />`
   di /cara-kerja /garansi /tentang /kontak /perusahaan /produk /panduan /en/guides /area. 2 foto baru Magnific (tentang, produk).
   Kredit Magnific sisa ±2.459 s.d. reset 19 Des.
 - **14 Des 2026 — /area lebih visual (DECISIONS 134)**: hero foto sinematik Magnific (+ sampul baru Kab. Bekasi; 270 kredit, sisa ±2.729 s.d. reset 19 Des),

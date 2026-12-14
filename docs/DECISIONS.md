@@ -1443,7 +1443,7 @@ yang sinematik", "kalau kurang generate di Magnific".
 - Tidak dikerjakan: menggemukkan "kelebihan dan kekurangan" — artikel kita sudah lebih padat (2 tabel, 5 sumber) dari pemenang
   halaman 1 (±800 kata, tanpa tabel). Panjang bukan tujuannya.
 
-## 135 · 14 Desember 2026 · Hero foto sinematik di semua halaman dalam (komponen HeroFoto)
+## 136 · 14 Desember 2026 · Hero foto sinematik di semua halaman dalam (komponen HeroFoto)
 
 Rama 14 Des: "terapin juga hero foto sinematik di halaman lain". Kepala teks dalam kartu (`kartu-buka`) di halaman dalam
 diganti komponen `src/components/HeroFoto.astro` (pola /area, DECISIONS 134) + `<Header gelap />`: /cara-kerja, /garansi,

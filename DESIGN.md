@@ -269,7 +269,7 @@ Token di `global.css` (`:root`): `--bobot-judul` 600, `--t-d1 … --t-title`. Ti
 - **Visual dalam jawaban** (DECISIONS 091): permukaan level 0 = putih + garis 1 px `--color-garis` + sudut 12 px; tabel harga bergaris tipis; batang termin sebanding persen; dua kartu garansi (pabrik putih vs Atapura Pinus). Teks lengkapnya wajib tetap di FAQPage schema.
 - **Angka besar** (Inter 600, proporsional): estimasi di slip; "Rp" dan satuan mengecil dengan `max(var(--fs-13), …em)`.
 
-**Kepala halaman dalam = `HeroFoto`** (DECISIONS 134–135): foto sinematik selebar layar (laptop 74svh, HP 82svh), teks putih kiri bawah di atas bayangan gelap, remah + judul display-2 + kalimat pembuka, label ilustrasi di kanan bawah, dipasangkan dengan `<Header gelap />`. Foto tidak boleh kembar dengan gambar lain di halaman yang sama. Halaman alat (/hitung) tetap tanpa hero.
+**Kepala halaman dalam = `HeroFoto`** (DECISIONS 134, 136): foto sinematik selebar layar (laptop 74svh, HP 82svh), teks putih kiri bawah di atas bayangan gelap, remah + judul display-2 + kalimat pembuka, label ilustrasi di kanan bawah, dipasangkan dengan `<Header gelap />`. Foto tidak boleh kembar dengan gambar lain di halaman yang sama. Halaman alat (/hitung) tetap tanpa hero.
 
 ### Named Rules
 **The Satu Frasa Rule.** Paling banyak satu frasa diredupkan per judul; tidak pernah untuk paragraf.
