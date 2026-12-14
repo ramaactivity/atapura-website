@@ -1509,3 +1509,15 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   dan artikel: tebal genteng 3 mm, profil reng/kuda-kuda, plat flashing 0,5 mm; underlayer 1,5 mm (produk Atapura 1–1,5 mm).
   Letak paku nok sepanjang bubungan tidak digambar (tidak ada angka sumber).
 - Ditandai "detail tipikal, bukan gambar kerja; rangka dihitung perencana struktur".
+
+## 142 · 15 Desember 2026 · DWG lewat CADCraft: dibuat, belum ditayangkan sampai dibuka di AutoCAD asli
+- Rama minta dicoba (repo storytold/cadcraft). Diunduh rilis resmi CLI v0.21.0 macOS universal; SHA256 cocok dengan
+  SHA256SUMS rilis, codesign Developer ID "Learning Machines LLC (DJ6XS33FX8)", notarized, diterima Gatekeeper.
+- `cadcraft-cli convert detail.dxf detail.dwg` → DWG AC1024 (R2010), 26 KB. Dibaca ulang dengan `cadcraft-cli info`: jumlah
+  entitas (124), jenis, layer, dan batas gambar identik dengan DXF; render PNG dari DXF dan dari DWG md5-nya sama persis.
+- Batasnya: yang memeriksa DWG hanya CADCraft sendiri (pembuatnya menyebut kesetaraan format ±30% dan penulisan DWG 2010 diuji
+  pada berkas sintetis). AutoCAD asli tidak ada di Mac ini. Jadi DWG TIDAK ditayangkan di situs; DXF tetap berkas utama.
+  Salinan DWG di ~/Downloads untuk dicoba di AutoCAD (Yusuf/arsitek). Kalau terbuka bersih (tanpa pesan "recover", dimensi &
+  teks utuh), baru taruh di `public/unduh/detail/` dan tambahkan tautannya di artikel.
+- Sekalian dirapikan di skrip: baris dimensi paku dipindah (tak menabrak "terlihat 143"), offset dimensi multiplek, garis
+  penunjuk berhenti di tepi lingkaran nomor (tak mencoret angkanya).

@@ -3,6 +3,8 @@
 # Jalankan dari akar repo:
 #   uv run -q --with ezdxf python -I tools/detail/buat-dxf.py
 # Hasil: public/unduh/detail/detail-atap-bitumen-atapura.dxf (ubah angka di sini, jangan edit DXF-nya).
+# DWG (DECISIONS 142): cadcraft-cli convert <dxf> <dwg> dari rilis resmi storytold/cadcraft (cek SHA256SUMS dulu);
+# DWG ikut versi DXF (R2010, AC1024). Cek: cadcraft-cli info pada keduanya harus sama jumlah entitas & batas gambarnya.
 import math
 import sys
 from pathlib import Path
@@ -70,8 +72,12 @@ def ukur(a, b, jarak, sudut=0, ubah=None, teks="<>"):
 
 
 def label(no, ujung, x, y):
-    garis(ujung, (x, y), "TEKS")
-    msp.add_circle((x, y + TEKS * 0.4), TEKS * 0.9, dxfattribs={"layer": "TEKS"})
+    # Garis penunjuk berhenti di tepi lingkaran supaya tidak mencoret angkanya.
+    cx, cy, r = x, y + TEKS * 0.4, TEKS * 0.9
+    dx, dy = ujung[0] - cx, ujung[1] - cy
+    k = r / math.hypot(dx, dy)
+    garis(ujung, (cx + dx * k, cy + dy * k), "TEKS")
+    msp.add_circle((cx, cy), r, dxfattribs={"layer": "TEKS"})
     teks(str(no), x, y, rata=TextEntityAlignment.CENTER)
 
 
@@ -111,13 +117,13 @@ garis((SEKRUP_TEPI - 4, PAPAN), (SEKRUP_TEPI + 4, PAPAN), "PAKU-SEKRUP")
 atas = y0 + 3 * TG
 ukur((0, atas), (STARTER, atas), 60, teks="starter <>")
 ukur((0, atas), (TERLIHAT, atas), 120, teks="terlihat <>")
-ukur((TERLIHAT, atas), (TERLIHAT + PAKU, atas), 120, teks="paku <>")
+ukur((TERLIHAT, atas), (TERLIHAT + PAKU, atas), 300, teks="paku <>")
 ukur((TERLIHAT, atas), (LEMBAR, atas), 180, teks="tumpukan <>")
 ukur((0, atas), (LEMBAR, atas), 240, teks="lembar CT3 <>")
 ukur((-PLAT, -RENG_H - KK_H), (SEKRUP_TEPI, -RENG_H - KK_H), -60, teks="sekrup <>")
 ukur((SEKRUP_TEPI, -RENG_H - KK_H), (SEKRUP_TEPI + RENG, -RENG_H - KK_H), -60, teks="jarak reng <>")
 ukur((-PLAT, -RENG_H - KK_H), (FL_BAWAH, -RENG_H - KK_H), -120, teks="flashing <>")
-ukur((PANJANG, 0), (PANJANG, PAPAN), 60, sudut=90, teks="multiplek <>")
+ukur((PANJANG, 0), (PANJANG, PAPAN), 110, sudut=90, teks="multiplek <>")
 for no, ujung, x in [
     (1, (900, y0 + 4), 900), (2, (TERLIHAT + PAKU, y0 + 6), 520), (3, (1150, y0 + 0.7), 1150),
     (4, (1250, PAPAN / 2), 1250), (5, (-PLAT, PAPAN / 2), -120), (6, (SEKRUP_TEPI + RENG, -RENG_H / 2), 700),
