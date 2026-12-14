@@ -1458,3 +1458,14 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   & rengnya sejajar berjarak sama, tanpa batang nyasar); HP memusatkan foto ke rangka + multiplek.
 - Tidak diberi hero: /hitung (halaman alat, kalkulator harus langsung terlihat), 404, halaman merek & aksesoris (sudah punya
   foto produk sendiri), artikel & halaman daerah (sudah bersampul).
+
+## 137 · 14 Desember 2026 · "Warna genteng aspal": katalog lintas merek di awal artikel warna
+- Pemicu: urutan DECISIONS 135 ("lanjut warna genteng aspal", Rama 14 Des). Halaman 1 frasa ini berisi daftar warna satu–dua
+  merek per halaman (situs distributor/toko); belum ada yang mengumpulkan semua merek per keluarga warna.
+- Dikerjakan: komponen `src/components/KatalogWarna.astro` membaca semua warna atap dari `src/data/produk.ts` (satu sumber dengan
+  halaman merek), mengelompokkannya ke 6 keluarga (hitam, coklat, merah, hijau, biru, abu) dari NAMA warna pabrik; hex hanya
+  cadangan untuk nama tanpa warna (mis. Krakow). Tiap warna menaut ke `/produk/{merek}#judul-warna`. Dipasang lewat slot "awal"
+  dengan `alat: 'katalog-warna'` (pola sama dengan diagnosa bocor, DECISIONS 106) + entri daftar isi "Daftar warna per merek".
+- Artikel `/panduan/warna-atap-bitumen-rumah-minimalis`: URL tetap (sudah terindeks), judul/ringkasan/jawaban mengincar
+  "warna genteng aspal", FAQ "Genteng aspal ada warna apa saja?". Isi panduan memilih tidak diubah.
+- Batas: jumlah warna (91) dihitung saat build, jadi ikut berubah kalau katalog merek berubah; tidak ditulis mati di teks.

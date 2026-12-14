@@ -47,7 +47,9 @@
 - ✅ Artikel ukuran: subjudul/FAQ "1 dus (bundel) isi berapa" dan "ketebalan genteng aspal".
 - ✅ Artikel baru `/panduan/ganti-atap-tanpa-bongkar-plafon` (tayang 14 Des, 3 tautan masuk).
 - ✅ Sampul sendiri dari Magnific (`artikel-ganti-tanpa-bongkar-3x2.jpg`, v2; 270 kredit, sisa ±1.919).
-- ⏳ Urutan berikutnya (satu per sesi): warna genteng aspal → atap tidak berisik saat hujan (frasa umum) → kanopi & carport
+- ✅ Warna genteng aspal (DECISIONS 137): `/panduan/warna-atap-bitumen-rumah-minimalis` (URL tetap) kini dibuka katalog
+  91 warna dari 5 merek per keluarga warna (`KatalogWarna.astro`, `alat: 'katalog-warna'`), judul baru mengincar frasa itu.
+- ⏳ Urutan berikutnya (satu per sesi): atap tidak berisik saat hujan (frasa umum) → kanopi & carport
   (cek Ops luas minimum dulu) → bagian "atap datar" di artikel kemiringan → berkas detail DWG untuk arsitek.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 

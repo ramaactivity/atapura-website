@@ -1,13 +1,16 @@
 ---
-judul: 'Warna atap bitumen untuk rumah minimalis: cara memilihnya'
-ringkasan: 'Hitam dan abu gelap untuk kesan modern, coklat untuk hangat, merah dan hijau untuk tropis klasik. Cara mencocokkan warna atap dengan dinding, kusen, dan panas.'
-jawaban: 'Untuk rumah minimalis modern, hitam dan abu gelap memberi kesan tegas dan bersih. Coklat memberi kesan hangat dan cocok dengan kayu. Merah dan hijau cocok untuk rumah tropis atau villa. Warna gelap menyerap lebih banyak panas, jadi pertimbangkan juga ventilasi di bawah atap, dan selalu pilih dari sampel fisik.'
+judul: 'Warna genteng aspal per merek, dan cara memilih untuk rumah minimalis'
+ringkasan: 'Daftar warna genteng aspal Maxxi, CTI, Javabitumen, Tegola, dan Victory per keluarga warna, plus cara mencocokkannya dengan dinding, kusen, dan panas.'
+jawaban: 'Genteng aspal tersedia dalam keluarga hitam dan arang, coklat, merah dan terakota, hijau, biru, serta abu-abu; tiap merek punya nama warnanya sendiri. Untuk rumah minimalis, hitam dan abu gelap memberi kesan tegas, coklat terasa hangat dengan kayu. Warna gelap menyerap lebih banyak panas. Pilih dari sampel fisik, bukan dari layar.'
 kategori: 'Dasar'
 terbit: 2026-11-03
-diperbarui: 2026-11-03
+diperbarui: 2026-12-14
+alat: 'katalog-warna'
 sampul: '../../../assets/gambar/magnific/tekstur-coklat.jpg'
 sampulAlt: 'Ilustrasi tekstur butiran genteng aspal warna coklat'
 faq:
+  - q: 'Genteng aspal ada warna apa saja?'
+    a: 'Hitam dan arang, coklat dan emas, merah dan terakota, hijau, biru, serta abu-abu. Nama dan jumlah warnanya berbeda tiap merek dan seri; daftar lengkap per merek ada di awal artikel ini.'
   - q: 'Warna atap rumah apa yang paling bagus?'
     a: 'Yang paling cocok dengan warna dinding, kusen, dan lingkungan sekitarnya. Untuk rumah minimalis, hitam, abu, dan coklat paling aman. Untuk villa dan rumah tropis, coklat, merah, dan hijau.'
   - q: 'Apakah atap warna hitam membuat rumah panas?'
@@ -29,7 +32,7 @@ sumber:
     url: 'https://maxxiroof.com/'
 ---
 
-Anda sudah yakin memakai atap bitumen. Sekarang pertanyaan yang ternyata paling lama diputuskan: warnanya apa?
+Daftar di atas menjawab warna apa saja yang ada. Bagian berikut membantu memilih satu.
 
 ## Warna dan kesan yang dihasilkan
 
@@ -41,7 +44,7 @@ Anda sudah yakin memakai atap bitumen. Sekarang pertanyaan yang ternyata paling 
 | Merah | Klasik, tropis | Rumah tradisional, dinding putih |
 | Hijau | Menyatu dengan alam | Villa, rumah di antara pepohonan |
 
-Tabel ini panduan kesan warna, bukan daftar stok. Warna yang tersedia berbeda tiap merek dan seri, baik [3-tab maupun laminasi](/panduan/atap-bitumen-genteng-aspal-sirap-shingle), dan kami tunjukkan lewat sampel saat survey.
+Tabel ini panduan kesan warna. Warna yang tersedia berbeda tiap merek dan seri, baik [3-tab maupun laminasi](/panduan/atap-bitumen-genteng-aspal-sirap-shingle); lihat daftar per merek di awal artikel, lalu cocokkan dengan sampel fisik saat survey.
 
 ## Tiga cara memilih yang tidak salah
 

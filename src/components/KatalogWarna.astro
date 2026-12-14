@@ -1,0 +1,104 @@
+---
+// Katalog warna genteng aspal lintas merek di awal /panduan/warna-atap-bitumen-rumah-minimalis (DECISIONS 137).
+// Halaman 1 "warna genteng aspal" hanya memuat daftar warna satu–dua merek; di sini semua warna dari src/data/produk.ts
+// (satu sumber dengan halaman merek) dikelompokkan per keluarga warna. Keluarga ditentukan dari NAMA warna pabrik;
+// hex (perkiraan layar) hanya cadangan untuk nama yang tidak menyebut warna, mis. "Krakow".
+import { Image } from 'astro:assets';
+import { fotoWarna, produk } from '../data/produk';
+
+const KELUARGA = [
+  { id: 'hitam', nama: 'Hitam & arang', pola: /black|hitam|midnight|charcoal/i },
+  { id: 'coklat', nama: 'Coklat & emas', pola: /brown|coklat|bark|coffee|cedar|wood|gold|emas|sienna|hickory/i },
+  { id: 'merah', nama: 'Merah & terakota', pola: /red|merah|terracotta|coppo|brick|garnet/i },
+  { id: 'hijau', nama: 'Hijau', pola: /green|hijau/i },
+  { id: 'biru', nama: 'Biru', pola: /blue|biru|sapphire/i },
+  { id: 'abu', nama: 'Abu-abu', pola: /gr[ae]y|abu|slate|stone/i },
+] as const;
+type Id = (typeof KELUARGA)[number]['id'];
+
+/** Cadangan dari hex: rona merah–oranye gelap → merah, kuning-coklat → coklat, hijau, biru, sisanya abu/hitam. */
+const dariHex = (hex: string): Id => {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const maks = Math.max(r, g, b), min = Math.min(r, g, b), d = maks - min;
+  if (d < 0.08) return maks < 0.25 ? 'hitam' : 'abu';
+  const h = (maks === r ? ((g - b) / d) % 6 : maks === g ? (b - r) / d + 2 : (r - g) / d + 4) * 60;
+  const rona = (h + 360) % 360;
+  return rona < 20 || rona >= 330 ? 'merah' : rona < 50 ? 'coklat' : rona < 170 ? 'hijau' : rona < 260 ? 'biru' : 'merah';
+};
+
+type Item = { nama: string; merek: string; href: string; foto?: ImageMetadata; hex?: string };
+const kelompok = new Map<Id, Item[]>(KELUARGA.map((k) => [k.id, []]));
+const atap = produk.filter((p) => p.lini === 'atap');
+for (const p of atap) {
+  const sudah = new Set<string>();
+  for (const g of p.warna) for (const w of g.daftar) {
+    if (sudah.has(w.nama)) continue; // CTI memakai nama yang sama di CT3, CT5, CT6
+    sudah.add(w.nama);
+    const id = KELUARGA.find((k) => k.pola.test(w.nama))?.id ?? (w.hex ? dariHex(w.hex) : 'abu');
+    kelompok.get(id)!.push({ nama: w.nama, merek: p.nama, href: `/produk/${p.slug}#judul-warna`, foto: fotoWarna(g.tekstur, w.nama), hex: w.hex });
+  }
+}
+const total = [...kelompok.values()].reduce((n, x) => n + x.length, 0);
+---
+
+<section class="kw" aria-labelledby="daftar-warna">
+  <h2 id="daftar-warna">Daftar warna genteng aspal per merek</h2>
+  <p class="kw-lead">{total} warna dari {atap.length} merek yang kami pasang ({atap.map((p) => p.nama).join(', ')}), dikelompokkan per keluarga warna. Pilih satu warna untuk melihat seri dan foto lengkapnya di halaman mereknya.</p>
+  {KELUARGA.map((k, i) => {
+    const isi = kelompok.get(k.id)!;
+    return isi.length > 0 && (
+      <details class="kw-grup" open={i === 0}>
+        <summary>
+          <span class="kw-judul">{k.nama}</span>
+          <span class="kw-jumlah">{isi.length} warna</span>
+          <span class="kw-intip" aria-hidden="true">{isi.slice(0, 5).map((w) => <span style={`--w: ${w.hex ?? 'transparent'}`}></span>)}</span>
+          <svg class="kw-tanda" viewBox="0 0 20 20" aria-hidden="true"><path d="m5.5 8 4.5 4.5L14.5 8" /></svg>
+        </summary>
+        <ul class="kw-daftar">
+          {isi.map((w) => (
+            <li><a href={w.href}>
+              {w.foto
+                ? <Image src={w.foto} alt={`Contoh warna genteng aspal ${w.merek} ${w.nama}`} widths={[160, 320]} sizes="8rem" class="kw-contoh" loading="lazy" />
+                : <span class="kw-contoh" style={`--w: ${w.hex}`} aria-hidden="true"></span>}
+              <span class="kw-nama">{w.nama}</span>
+              <span class="kw-merek">{w.merek}</span>
+            </a></li>
+          ))}
+        </ul>
+      </details>
+    );
+  })}
+  <p class="kw-catatan">Nama warna dari katalog resmi tiap merek; foto dari brosur dan ubin contoh pabrik, kotak polos adalah perkiraan warna di layar. Warna asli bisa berbeda, jadi kami membawa sampel fisik saat survey.</p>
+</section>
+
+<style>
+  .kw { margin-bottom: 2.5rem; }
+  /* Sama dengan .prosa h2 di Artikel.astro supaya katalog terbaca sebagai bagian pertama artikel. */
+  .kw h2 { font-size: var(--t-h2); font-weight: var(--bobot-judul); letter-spacing: -0.024em; line-height: 1.23; scroll-margin-top: 5rem; }
+  @media (max-width: 47.99rem) { .kw h2 { font-size: var(--hp-t2); line-height: 1.27; letter-spacing: -0.011em; } }
+  .kw-lead { margin-top: 0.75rem; line-height: 1.55; max-width: 62ch; }
+  .kw-grup { border-bottom: 1px solid var(--color-garis); }
+  .kw-grup:first-of-type { margin-top: 1.25rem; border-top: 1px solid var(--color-garis); }
+  .kw-grup summary { display: flex; align-items: center; gap: 0.75rem; min-height: 3rem; padding: 0.6rem 0; cursor: pointer; list-style: none; }
+  .kw-grup summary::-webkit-details-marker { display: none; }
+  .kw-judul { font-weight: 500; }
+  .kw-jumlah { font-size: var(--fs-13); color: var(--color-lumut); font-variant-numeric: tabular-nums; }
+  .kw-intip { display: flex; margin-left: auto; }
+  .kw-intip span { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--w); box-shadow: 0 0 0 2px var(--color-embun, #f3f3ef); }
+  .kw-intip span + span { margin-left: -0.3rem; }
+  .kw-tanda { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.6; transition: transform 0.2s ease; }
+  .kw-grup[open] .kw-tanda { transform: rotate(180deg); }
+  .kw-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 7.5rem), 1fr)); gap: 1rem 0.75rem; padding: 0.25rem 0 1.25rem; }
+  @media (max-width: 47.99rem) { .kw-daftar { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem 0.6rem; } }
+  .kw-daftar a { display: grid; gap: 0.2rem; color: inherit; text-decoration: none; border-radius: 0.75rem; }
+  .kw-daftar a:focus-visible { outline: 2px solid var(--color-pinus); outline-offset: 3px; }
+  .kw-daftar a:hover .kw-nama { text-decoration: underline; text-underline-offset: 3px; }
+  .kw-contoh {
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.65rem; background-color: var(--w);
+    box-shadow: inset 0 0 0 1px rgb(16 35 30 / 0.1), 0 10px 18px -14px rgb(16 35 30 / 0.5);
+  }
+  .kw-nama { margin-top: 0.3rem; font-size: var(--fs-14, 0.875rem); font-weight: 500; line-height: 1.3; }
+  .kw-merek { font-size: var(--fs-13); color: var(--color-lumut); }
+  .kw-catatan { margin-top: 1rem; font-size: var(--fs-13); color: var(--color-lumut); line-height: 1.5; max-width: 62ch; }
+  @media (prefers-reduced-motion: reduce) { .kw-tanda { transition: none; } }
+</style>
