@@ -50,7 +50,7 @@ Daftar plus-minusnya secara lengkap ada di [kelebihan dan kekurangan atap bitume
 
 ## Kapan bahan lain lebih tepat
 
-- **Kanopi, carport, dan teras yang sangat landai:** lembaran logam yang dirancang untuk kemiringan rendah lebih praktis. Batas genteng aspal dijelaskan di [kemiringan atap bitumen](/panduan/kemiringan-atap-bitumen-minimal).
+- **Kanopi, carport, dan teras yang sangat landai:** lembaran logam yang dirancang untuk kemiringan rendah lebih praktis. Batas genteng aspal dijelaskan di [kemiringan atap bitumen](/panduan/kemiringan-atap-bitumen-minimal). Syarat dan biaya kanopi berpenutup genteng aspal ada di [kanopi dan carport atap bitumen](/panduan/atap-bitumen-kanopi-carport).
 - **Gudang dan bangunan bentang lebar beratap landai:** lembaran logam dipasang langsung di gording tanpa papan alas.
 
 ## Soal panas

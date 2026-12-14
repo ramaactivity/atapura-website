@@ -1479,3 +1479,13 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
 - UPVC, genteng metal berpasir, genteng aspal, tanah liat, dan keramik sengaja TIDAK diberi peringkat: belum ada uji hujan
   terbuka; klaim produsen ("meredam 20%") tidak dipakai. Ditulis terang di artikel.
 - Angka beda laboratorium tidak dibandingkan langsung; artikel menjelaskan bahwa angka lab bukan suara di kamar.
+
+## 139 · 15 Desember 2026 · Artikel "kanopi dan carport atap bitumen"
+- Pemicu: urutan DECISIONS 135; halaman 1 "atap bitumen kanopi" berisi blog toko umum, Pinterest, dan listing.
+- Sudut: kemiringan adalah penentu (Maxxi ≥15°, CTI 10–15° cara khusus, ARMA <2:12 dilarang), diterjemahkan jadi beda tinggi
+  pangkal–ujung per panjang kanopi (tan sudut) karena itu yang bisa diukur pemilik rumah. Ukuran carport memakai satuan ruang
+  parkir Kepdirjen Hubdat 272/HK.105/DRJD/96 (dikutip karya ilmiah UPJ).
+- Biaya dihitung per komponen (`hitungEstimasi`, Maxxi/CTI, multiplek 12 mm, sudut 15°), sama dengan pola gazebo (DECISIONS 114),
+  dan artikel menyebut /hitung menampilkan angka lebih rendah untuk atap sekecil ini.
+- Ops tidak punya aturan luas minimum atau biaya mobilisasi → tidak ditulis; dicatat sebagai pertanyaan untuk Rama/Yusuf.
+- Sampul memakai foto yang sudah ada (rumah genteng aspal + carport logam landai), tanpa kredit Magnific.

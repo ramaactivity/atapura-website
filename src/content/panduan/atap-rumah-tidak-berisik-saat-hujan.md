@@ -76,4 +76,4 @@ Atapura mengerjakan jalan kedua. Genteng aspal dipasang menempel di papan alas m
 
 Membandingkan dari sisi lain juga perlu: berat, panas, dan umur. Perbandingannya ada di [atap bitumen vs UPVC, spandek, dan genteng metal](/panduan/atap-bitumen-vs-upvc-spandek-genteng-metal) dan [atap bitumen vs genteng keramik dan tanah liat](/panduan/atap-bitumen-vs-genteng-keramik-tanah-liat).
 
-Survey di Jabodetabek tanpa biaya. Saat survey kami mengukur kemiringan dan memeriksa rangka, dan kalau kanopi atau talang ikut berisik, tunjukkan sekalian supaya jelas bagian mana yang ikut diganti. Perkiraan biayanya bisa dilihat dulu di [Hitung AKAL](/hitung).
+Survey di Jabodetabek tanpa biaya. Saat survey kami mengukur kemiringan dan memeriksa rangka, dan kalau kanopi atau talang ikut berisik, tunjukkan sekalian supaya jelas bagian mana yang ikut diganti; syarat kanopi untuk genteng aspal ada di [kanopi dan carport atap bitumen](/panduan/atap-bitumen-kanopi-carport). Perkiraan biayanya bisa dilihat dulu di [Hitung AKAL](/hitung).

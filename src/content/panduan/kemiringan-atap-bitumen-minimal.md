@@ -4,7 +4,7 @@ ringkasan: 'Maxxi mensyaratkan kemiringan mulai 15°, CTI punya cara pasang khus
 jawaban: 'Batasnya berbeda per merek. Maxxi mencantumkan rentang pasang 15–90 derajat. Panduan pemasangan CTI punya cara khusus untuk atap 10–15 derajat, dengan sambungan underlayment dilebihkan menjadi 150 mm. Di bawah batas pabrik atau di dak datar, genteng aspal tidak dipakai; pilihannya membran bitumen untuk dak atau menaikkan kemiringan rangka.'
 kategori: 'Pemasangan'
 terbit: 2026-11-03
-diperbarui: 2026-11-03
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/cara-kerja-drone-16x9.jpg'
 sampulAlt: 'Ilustrasi atap rumah dilihat dari atas dengan beberapa bidang miring'
 faq:
@@ -65,7 +65,7 @@ Contoh: bentang rumah 8 m, tinggi bubungan 1,5 m. Jarak datarnya 4 m, jadi 1,5 �
 - **Dak beton atau atap datar:** pakai membran bitumen yang menutup seluruh permukaan.
 - **Atap 10–15°:** bisa dengan merek yang mengizinkan dan underlayment yang sambungannya dilebihkan. Maxxi tidak dipakai di rentang ini.
 - **Atap di bawah 10°:** pertimbangkan menaikkan kemiringan rangka. Pada atap ringan seperti bitumen, ini sering bisa dilakukan dengan [rangka baja ringan](/panduan/rangka-atap-bitumen-baja-ringan-atau-kayu) baru.
-- **Kanopi atau teras yang sangat landai:** lembaran logam seperti spandek bisa dipasang jauh lebih landai. Lihat [perbandingannya](/panduan/atap-bitumen-vs-upvc-spandek-genteng-metal).
+- **Kanopi atau teras yang sangat landai:** lembaran logam seperti spandek bisa dipasang jauh lebih landai. Lihat [perbandingannya](/panduan/atap-bitumen-vs-upvc-spandek-genteng-metal), dan beda tinggi yang dibutuhkan per panjang kanopi di [kanopi dan carport atap bitumen](/panduan/atap-bitumen-kanopi-carport).
 
 ## Kemiringan dan luas atap
 
