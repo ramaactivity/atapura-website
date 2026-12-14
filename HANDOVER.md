@@ -48,8 +48,9 @@
 - ✅ Facebook "Atapura Karya Lestari" resmi (Rama 14 Des) → sameAs, footer, /kontak, llms.txt (DECISIONS 133).
 - ✅ 14 Des: "multiplek 9 mm" dibersihkan dari 7 artikel; 3 deskripsi > 160 karakter dipendekkan (DECISIONS 133).
 - ✅ 14 Des 14.34: sitemap dikirim ulang ke Google (API, 204) & Bing (SubmitFeed); 12 URL berubah ke IndexNow + Bing SubmitUrlBatch.
-- ⏳ Rama: kirim link toko Shopee, Tokopedia, TikTok Shop → isi `url` di `bisnis.sosial` (slot shopee/tokopedia sudah ada) +
-  `bisnis.sosmed`. Link tidak ditebak: Tokopedia /atapura, /atapuraid, /atapura-id = 410 (tidak ada); Shopee selalu 200.
+- ✅ Toko Tokopedia "Atapura Atap Bitumen" (tokopedia.com/inaviro, dari Rama 14 Des) → footer, /kontak, sameAs, llms.txt.
+- ⏳ Shopee: slot `bisnis.sosial` shopee masih null — isi begitu toko punya listing (Ops belum mencentang satu pun tayang di Shopee).
+  TikTok Shop menempel di akun TikTok @atapura.id yang sudah tertaut.
 - ⏳ Rama: Xcode minta persetujuan lisensi (`sudo xcodebuild -license` di Terminal) — git/gh bawaan gagal; sementara pakai
   `DEVELOPER_DIR=/Library/Developer/CommandLineTools`. Astro butuh Node ≥ 22.23 → pakai `~/.local/bin/node` (v26), bukan /usr/local/bin.
 

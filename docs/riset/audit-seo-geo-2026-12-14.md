@@ -67,4 +67,4 @@ lalu cron SEO dibuat bertindak sendiri — Tetra Ops DR-106). Data di bawah dita
   (termasuk /panduan/cara-pasang-atap-bitumen yang belum terindeks; tanggal diperbarui → 14 Des).
 - ✅ Sitemap dikirim ulang ke Google & Bing; 12 URL berubah ke IndexNow + Bing.
 - Sengaja tidak diubah: /en/guides & /kontak (halaman daftar/kontak, sudah terindeks), 40 judul 61–70 karakter.
-- ⏳ Link toko Shopee/Tokopedia/TikTok Shop dari Rama; Google Business Profile; tautan dari situs lain.
+- ✅ Toko Tokopedia (tokopedia.com/inaviro) tertaut. ⏳ Shopee (belum ada listing); Google Business Profile; tautan dari situs lain.

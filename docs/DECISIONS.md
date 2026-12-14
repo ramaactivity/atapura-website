@@ -1408,3 +1408,6 @@ untuk "atapura") resmi milik Atapura, lalu "selesaikan dan perbaiki semua yang m
   40 judul 61–70 karakter (Base.astro sudah membuang akhiran merek di atas 65).
 - Setelah deploy: sitemap dikirim ulang ke Google (Search Console) dan Bing, URL yang berubah ke IndexNow (Bing, Copilot,
   ChatGPT Search) — izin Rama 14 Des.
+- Susulan 14 Des: toko Tokopedia "Atapura Atap Bitumen" (https://www.tokopedia.com/inaviro, diberikan Rama, judul toko dicek)
+  masuk sameAs + footer + /kontak. Shopee belum: Ops `marketplace_tayang` belum punya satu pun listing Shopee. TikTok Shop
+  menempel di profil TikTok @atapura.id yang sudah tertaut, jadi tidak ditambah terpisah.

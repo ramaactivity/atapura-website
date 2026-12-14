@@ -87,7 +87,7 @@ export const bisnis = {
   kataJabodetabek: ['jakarta', 'bogor', 'depok', 'tangerang', 'bekasi', 'tangsel', 'cibubur', 'bintaro', 'serpong', 'cikarang', 'cibinong', 'ciputat', 'pamulang', 'cileungsi', 'jaksel', 'jaktim', 'jakbar', 'jakut', 'jakpus', 'bsd',
     // Kawasan Bogor yang sering ditulis tanpa 'Bogor'; Cicurug (Kab. Sukabumi) dilayani seperti Bogor (Rama 25 Nov 2026).
     'sentul', 'citeureup', 'ciawi', 'cisarua', 'puncak', 'rancamaya', 'tajur', 'cicurug'],
-  sosmed: ['https://www.instagram.com/atapura.id/', 'https://www.threads.com/@atapura.id', 'https://www.tiktok.com/@atapura.id', 'https://www.facebook.com/p/Atapura-Karya-Lestari-61597139163620/'] as string[], // URL profil resmi untuk JSON-LD sameAs (Instagram dibuat Rama 4 Des 2026; Facebook dikonfirmasi resmi oleh Rama 14 Des 2026)
+  sosmed: ['https://www.instagram.com/atapura.id/', 'https://www.threads.com/@atapura.id', 'https://www.tiktok.com/@atapura.id', 'https://www.facebook.com/p/Atapura-Karya-Lestari-61597139163620/', 'https://www.tokopedia.com/inaviro'] as string[], // URL profil resmi untuk JSON-LD sameAs (Instagram dibuat Rama 4 Des 2026; Facebook & toko Tokopedia "Atapura Atap Bitumen" dari Rama 14 Des 2026)
   // Ikon sosial di footer. url null = akun belum ada: ikon tampil redup tanpa tautan ("segera").
   sosial: [
     { id: 'instagram', nama: 'Instagram', url: 'https://www.instagram.com/atapura.id/' },
@@ -96,7 +96,7 @@ export const bisnis = {
     { id: 'facebook', nama: 'Facebook', url: 'https://www.facebook.com/p/Atapura-Karya-Lestari-61597139163620/' },
     { id: 'x', nama: 'X (Twitter)', url: null },
     { id: 'shopee', nama: 'Shopee', url: null },
-    { id: 'tokopedia', nama: 'Tokopedia', url: null },
+    { id: 'tokopedia', nama: 'Tokopedia', url: 'https://www.tokopedia.com/inaviro' },
   ] as { id: string; nama: string; url: string | null }[],
   area: [
     'Jakarta Selatan',
