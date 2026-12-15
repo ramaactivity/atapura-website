@@ -10,6 +10,8 @@ sampulAlt: 'Ilustrasi atap genteng aspal coklat saat angin kencang, satu ujung l
 faq:
   - q: 'Apakah genteng aspal mudah terbang kena angin?'
     a: 'Lembar yang terpasang benar ditahan paku dan lem perekat yang sudah merekat ke lembar di bawahnya. Risiko terbesar ada pada atap yang baru dipasang sebelum lemnya merekat oleh panas matahari, dan pada lembar yang pakunya kurang atau salah posisi. Ketahanan angin resmi berbeda per seri, misalnya Promaxxi mencantumkan 130 km/jam.'
+  - q: 'Genteng aspal pakai lem apa?'
+    a: 'Lemnya sudah ada di setiap lembar: perekat berbahan aspal yang dioleskan pabrik dan aktif oleh panas serta sinar UV matahari, sehingga tepi lembar menempel ke lembar di bawahnya. Menurut ARMA, plastik tipis di lembar itu tidak perlu dikelupas. Lem tambahan dipakai bila panduan merek memintanya; panduan CTI menganjurkan sealant untuk daerah berangin kencang, kemiringan di atas 60°, atau atap mansard.'
   - q: 'Berapa paku per lembar genteng aspal di daerah angin kencang?'
     a: 'Panduan pemasangan CTI memakai 6 paku per lembar atau lebih untuk daerah berangin kencang, kemiringan di atas 60°, atau atap mansard, dan menganjurkan sealant tambahan. Untuk kondisi umum dipakai 4 paku per lembar di area yang nanti tertutup lembar berikutnya.'
   - q: 'Genteng aspal yang terangkat angin bisa direkatkan lagi?'
@@ -17,7 +19,7 @@ faq:
   - q: 'Apakah garansi menanggung genteng aspal yang lepas karena angin?'
     a: 'Garansi pemasangan Atapura 5 tahun mencakup genteng yang terlepas atau bergeser bukan karena bencana. Angin di atas batas ketahanan pabrik termasuk pengecualian. Cacat produk diklaim lewat garansi pabrik masing-masing merek.'
 sumber:
-  - nama: 'ARMA: lem perekat genteng aspal aktif oleh panas matahari; genteng rentan angin sebelum merekat'
+  - nama: 'ARMA: lem perekat genteng aspal berbahan aspal, dioleskan pabrik, aktif oleh panas dan UV matahari; plastik di lembar tidak perlu dikelupas; genteng rentan angin sebelum merekat'
     url: 'https://www.asphaltroofing.org/sealants-the-magic-touch/'
   - nama: 'ARMA: pemakuan genteng aspal (minimal 4 paku, posisi di bawah lem, akibat paku yang salah)'
     url: 'https://www.asphaltroofing.org/nail-application-of-asphalt-strip-shingles-for-new-and-recover-roofing/'
@@ -45,9 +47,9 @@ Kajian di jurnal RCI *Interface* (IIBEC, 2018) menjelaskan urutannya. Angin haru
 
 Kajian yang sama mencatat bahwa lem bisa lepas tanpa angin, misalnya karena salah pasang, umur, atau panas dan dingin yang bergantian. Lembar yang lemnya lepas tetapi tidak terlipat atau robek belum tentu rusak karena angin.
 
-## Lem perekat pabrik: kenapa atap baru paling rentan
+## Lem genteng aspal dari pabrik, dan kenapa atap baru paling rentan
 
-Asosiasi pabrikan atap aspal AS (ARMA) menulis bahwa lem perekat sudah dioleskan di pabrik, lalu panas dan sinar UV matahari melunakkan dan mengaktifkannya sehingga lembar saling merekat. ARMA juga mengingatkan bahwa genteng aspal bisa rentan terhadap angin sampai lem itu merekat. ARMA tidak menyebut berapa lama prosesnya.
+Asosiasi pabrikan atap aspal AS (ARMA) menulis bahwa lem perekat berbahan aspal sudah dioleskan di pabrik, lalu panas dan sinar UV matahari melunakkan dan mengaktifkannya sehingga lembar saling merekat. ARMA juga mengingatkan bahwa genteng aspal bisa rentan terhadap angin sampai lem itu merekat. ARMA tidak menyebut berapa lama prosesnya. Plastik tipis yang menempel di lembar, menurut ARMA, tidak perlu dikelupas.
 
 Artinya, atap yang dipasang di musim hujan, saat langit mendung berhari-hari, bisa punya masa rawan yang lebih panjang daripada atap yang dipasang di musim kemarau. Untuk daerah berangin kencang, panduan pemasangan CTI menganjurkan sealant tambahan. Bila atap Anda baru selesai dipasang menjelang musim hujan, periksa dari bawah setelah angin kencang pertama.
 

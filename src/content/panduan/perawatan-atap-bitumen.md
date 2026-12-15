@@ -4,7 +4,7 @@ ringkasan: 'Cara merawat atap bitumen (genteng aspal): jadwal cek, membersihkan 
 jawaban: 'Atap bitumen (genteng aspal) cukup dirawat ringan: bersihkan daun dan debu dari lembah atap (pertemuan dua bidang atap tempat air berkumpul) dan talang secara berkala, periksa dari bawah setelah angin kencang dan di awal musim hujan, dan pangkas dahan yang menaungi atap. Jangan semprot dengan air bertekanan tinggi, jangan dicat ulang, dan sebisa mungkin jangan naik ke atap sendiri. Lumut dibersihkan tukang dengan campuran pemutih klorin dan air 1:1.'
 kategori: 'Perawatan'
 terbit: 2026-11-25
-diperbarui: 2026-11-25
+diperbarui: 2026-12-15
 sampul: '../../../assets/gambar/magnific/artikel-perawatan-3x2.jpg'
 sampulAlt: 'Ilustrasi lembah atap genteng aspal yang basah dengan daun gugur dan sedikit lumut, tersinari cahaya pagi'
 faq:
@@ -16,6 +16,8 @@ faq:
     a: 'Tidak. ARMA menegaskan semprotan bertekanan tinggi tidak boleh dipakai untuk membersihkan genteng aspal, karena membuat butiran batu di permukaannya rontok dan atap cepat rusak.'
   - q: 'Bolehkah atap bitumen diinjak?'
     a: 'Sebisa mungkin jangan. ARMA mengingatkan berjalan di atap berbahaya dan bisa merusak genteng. ARMA menyarankan memeriksa dari tanah dengan teropong dan dari ruang bawah atap dengan senter; zoom kamera HP bisa menggantikan teropong.'
+  - q: 'Bolehkah genteng aspal dicat ulang kalau warnanya pudar?'
+    a: 'Tidak disarankan. ARMA dengan tegas tidak menganjurkan cat atau pelapis apa pun di atas genteng aspal yang sudah terpasang: lapisan itu bisa membuat genteng melengkung dan butirannya lepas, menutup celah antarlembar sehingga uap air terjebak, dan mengubah ketahanan api, alga, dan benturan atap. Warna genteng aspal berasal dari butiran batu di permukaannya. Kalau warnanya tampak belang, periksa dari bawah apakah butirannya banyak rontok; itu termasuk tanda atap perlu diganti.'
   - q: 'Kapan atap bitumen harus diganti?'
     a: 'ARMA menyebut atap rumah yang berumur lebih dari 20 tahun mulai layak dipertimbangkan untuk diganti. Tandanya terlihat dari bawah: genteng retak, melengkung, atau hilang, dan butiran batu yang banyak rontok. Dari ruang bawah atap, cari noda atau bagian basah di papan.'
 sumber:
@@ -25,7 +27,7 @@ sumber:
     url: 'https://www.asphaltroofing.org/algae-moss-prevention/'
   - nama: 'ARMA, tanya jawab: periksa dari bawah dengan teropong, jangan naik ke atap, cek papan dari ruang bawah atap dengan senter, atap di atas 20 tahun kandidat diganti'
     url: 'https://www.asphaltroofing.org/frequently-asked-questions/'
-  - nama: 'ARMA, tidak menyarankan pelapisan ulang genteng aspal yang sudah terpasang'
+  - nama: 'ARMA, tidak menyarankan cat atau pelapis di atas genteng aspal yang sudah terpasang: genteng melengkung, butiran lepas, uap air terjebak, ketahanan api/alga/benturan berubah'
     url: 'https://www.asphaltroofing.org/coating-of-asphalt-shingles-after-installation/'
 ---
 
@@ -87,7 +89,7 @@ Pencegahannya: pangkas dahan yang menaungi atap supaya matahari bisa mengeringka
 ## Yang jangan dilakukan
 
 - **Menyemprot dengan air bertekanan tinggi.** Butiran batu di permukaan genteng rontok, dan atap cepat rusak.
-- **Mengecat atau melapis ulang atap.** ARMA tidak menyarankannya, karena lapisan itu bisa membuat genteng melengkung dan butirannya lepas.
+- **Mengecat genteng aspal atau melapis ulang atap.** ARMA tidak menyarankannya, karena lapisan itu bisa membuat genteng melengkung, butirannya lepas, dan uap air terjebak di antara lembar.
 - **Naik ke atap tanpa perlu.** Berbahaya dan bisa merusak genteng.
 - **Membuat lubang baru tanpa flashing**, misalnya untuk antena atau dudukan AC. Lubang seperti ini sering menjadi sumber bocor; penjelasannya ada di [atap bitumen bocor](/panduan/atap-bitumen-bocor).
 

@@ -42,7 +42,7 @@ datang dari **banyak frasa ekor panjang**, jadi "menang mudah" = kumpulkan frasa
 | detail atap bitumen | Scribd, 3D Warehouse, reel, 1 artikel | detail-atap-bitumen (GSC posisi 93; "…dwg" 16,5) | Nanti: berkas unduh DWG/DXF untuk arsitek (magnet tautan) |
 | atap bitumen kanopi | blog toko umum, Pinterest, listing | — | Nanti: artikel kanopi & carport (cek dulu Ops: luas minimum) |
 | atap bitumen datar | translate.google ×2, listing, 1 artikel | kemiringan-atap-bitumen-minimal | Nanti: bagian "bisakah untuk atap datar?" |
-| cat genteng aspal · lem genteng aspal | marketplace + situs asing | — | Nanti: artikel perawatan kecil (rendah prioritas) |
+| cat genteng aspal · lem genteng aspal | marketplace + situs asing | perawatan-atap-bitumen · genteng-aspal-terangkat-angin | FAQ + subjudul ✅ 15 Des (DECISIONS 143) |
 
 ### B. Sedang — ada artikel, tapi tipis/lama
 | Kata kunci | Pemenang | Catatan kita |
@@ -66,4 +66,6 @@ Pengungkitnya bukan isi: GBP, ulasan, tautan masuk (Bing: 0), dan video pendek.
 1. ✅ 14 Des: judul SEO 5 halaman merek, subjudul sinonim di artikel ukuran, artikel "ganti atap tanpa bongkar".
 2. Berikutnya (satu per sesi): warna genteng aspal (judul + tautan ke warna per merek) → atap tidak berisik saat hujan
    (frasa umum) → kanopi & carport → bagian atap datar → berkas detail DWG.
+   ✅ Semua selesai 14–15 Des, plus FAQ cat & lem 15 Des. Sisa peta: atap limas/joglo, harga nok/flashing per buah (Ops belum
+   punya harga satuan aksesoris), dan 14 kata kunci yang belum sempat dicek halaman 1-nya (daftar di bagian Sumber data).
 3. Ulang cek halaman 1 untuk kata kunci kelompok A ±2 minggu setelah tayang (cara: Chrome, ≤ 30 pencarian per sesi).

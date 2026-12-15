@@ -72,6 +72,8 @@
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ✅ Bing API 15 Des 09.48: 17 artikel yang berubah sejak 14 Des terkirim (SubmitUrlBatch, jatah 100/hari). Pengingat 07.07
   tidak jalan (Mac tidur). Artikel `multiplek-vs-grc-alas-atap` terbit 18 Des: IndexNow otomatis lewat workflow terbit-terjadwal; Bing API opsional manual.
+- ✅ FAQ "Bolehkah genteng aspal dicat ulang…" (perawatan) dan "Genteng aspal pakai lem apa?" + subjudul lem (terangkat angin,
+  terbit 22 Des) — 15 Des, DECISIONS 143. Peta keyword DECISIONS 135 kini habis; sisanya tercatat di dokumen riset.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)

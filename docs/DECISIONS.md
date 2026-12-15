@@ -1524,3 +1524,15 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   Kalau ada laporan DWG gagal dibuka, cabut tautan DWG-nya dan arahkan ke DXF (isi sama).
 - Sekalian dirapikan di skrip: baris dimensi paku dipindah (tak menabrak "terlihat 143"), offset dimensi multiplek, garis
   penunjuk berhenti di tepi lingkaran nomor (tak mencoret angkanya).
+
+## 143 · 15 Desember 2026 · "Lem/cat genteng aspal": FAQ & subjudul di artikel yang ada, bukan artikel baru
+- Pemicu: Rama "lanjut artikel berikutnya dari peta keyword". Urutan kerja DECISIONS 135 sudah habis; sisa peta kelompok A =
+  "cat genteng aspal · lem genteng aspal" (halaman 1 marketplace). Keduanya sudah dijawab di artikel kita, jadi frasanya
+  dipasang di subjudul/FAQ (pola DECISIONS 135 poin 2), tanpa artikel baru yang bersaing dengan dirinya sendiri.
+- Cat: FAQ "Bolehkah genteng aspal dicat ulang kalau warnanya pudar?" di `/panduan/perawatan-atap-bitumen`, alasan dari halaman
+  ARMA soal pelapis (melengkung, butiran lepas, uap air terjebak, ketahanan api/alga/benturan berubah).
+- Lem: FAQ "Genteng aspal pakai lem apa?" + subjudul "Lem genteng aspal dari pabrik…" di `/panduan/genteng-aspal-terangkat-angin`
+  (terbit terjadwal 22 Des). ARMA tidak membahas lem tambahan oles tangan (jenis, takaran) → tidak ditulis; hanya anjuran
+  sealant dari panduan CTI yang sudah dikutip.
+- Ditolak: artikel "bocor di pertemuan atap dan dinding" walau muncul di GSC (posisi 76–92). Atapura tidak mengerjakan tambal
+  bocor terpisah (DECISIONS di bagian layanan = Ops `PEKERJAAN`), dan topiknya sudah ada di empat artikel bocor/flashing.
