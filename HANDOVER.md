@@ -71,7 +71,7 @@
   Ubah angka → jalankan ulang skrip DXF, lalu konversi ulang DWG-nya. Ada laporan gagal buka → cabut tautan DWG, sisakan DXF.
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ✅ Bing API 15 Des 09.48: 17 artikel yang berubah sejak 14 Des terkirim (SubmitUrlBatch, jatah 100/hari). Pengingat 07.07
-  tidak jalan (Mac tidur). Artikel `multiplek-vs-grc-alas-atap` terbit 18 Des → kirim IndexNow + Bing saat sudah tayang.
+  tidak jalan (Mac tidur). Artikel `multiplek-vs-grc-alas-atap` terbit 18 Des: IndexNow otomatis lewat workflow terbit-terjadwal; Bing API opsional manual.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)
