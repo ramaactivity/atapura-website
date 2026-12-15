@@ -90,7 +90,7 @@ Buktinya dengan angka. Denah atap 8 × 12 m (sudah termasuk teritis), kemiringan
 - Dua segitiga: 2 × (8 × 4,619 ÷ 2) = 36,95 m².
 - Total: **110,85 m²**. Dengan rumus cepat: 96 × 1,1547 = **110,85 m²**.
 
-Jadi, pada denah dan sudut yang sama, luas limasan sama dengan pelana. Bedanya ada di jurai (garis pertemuan dua bidang miring): limasan butuh lebih banyak potongan genteng dan penutup jurai. Kalau sudut tiap sisi berbeda, hitung bidang demi bidang dari ukuran aslinya.
+Jadi, pada denah dan sudut yang sama, luas limasan sama dengan pelana. Bedanya ada di jurai (garis pertemuan dua bidang miring): limasan butuh lebih banyak potongan genteng dan penutup jurai. Kalau sudut tiap sisi berbeda, hitung bidang demi bidang dari ukuran aslinya. Atap joglo yang bersusun dihitung per susun; contohnya ada di [genteng aspal untuk atap limas dan joglo](/panduan/genteng-aspal-atap-limas-joglo).
 
 ## Teritis: bagian yang paling sering terlupa
 

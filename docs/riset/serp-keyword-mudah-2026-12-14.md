@@ -68,5 +68,5 @@ Pengungkitnya bukan isi: GBP, ulasan, tautan masuk (Bing: 0), dan video pendek.
    (frasa umum) → kanopi & carport → bagian atap datar → berkas detail DWG.
    ✅ Semua selesai 14–15 Des, plus FAQ cat & lem 15 Des. Harga nok & flashing ✅ 15 Des (DECISIONS 144). Halaman 1 "genteng aspal atap limas" &
    "atap joglo genteng aspal" dicek 15 Des: lemah (terjemahan situs AS, IG, YouTube, 1 artikel pesaing) → artikel limas/joglo
-   menunggu jawaban Rama soal rangka kayu lama. Sisa: 14 kata kunci yang belum sempat dicek halaman 1-nya (daftar di bagian Sumber data).
+   ✅ tayang 15 Des (DECISIONS 145). Sisa: 14 kata kunci yang belum sempat dicek halaman 1-nya (daftar di bagian Sumber data).
 3. Ulang cek halaman 1 untuk kata kunci kelompok A ±2 minggu setelah tayang (cara: Chrome, ≤ 30 pencarian per sesi).

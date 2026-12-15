@@ -1548,3 +1548,17 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   lembar, 21 lembar per 3 m² → 0,366 m²/m). Flashing Z tidak ditulis: fungsinya di Ops masih "menunggu jawaban".
 - Angka di artikel tetap (bertanggal) seperti artikel harga lain; ikut diperbarui saat daftar harga Ops berubah.
 - Judul diberi kata "harganya"; 2 FAQ baru (harga nok, harga flashing).
+
+## 145 · 15 Desember 2026 · Artikel "genteng aspal untuk atap limas dan joglo"; rangka kayu lama boleh dipakai
+- Keputusan Rama 15 Des: "rangka kayu lama boleh" — genteng aspal boleh dipasang di atas rangka kayu lama (joglo/limasan)
+  selama lurus, kering, bebas rayap (sejalan dengan artikel rangka & jasa ganti atap yang sudah ada).
+- Pemicu: peta keyword; halaman 1 "genteng aspal atap limas" & "atap joglo genteng aspal" dicek lewat Chrome Rama 15 Des:
+  terjemahan situs AS, kalkulator asing, IG, YouTube, satu artikel pesaing → lemah.
+- Sumber joglo: Dinas Kebudayaan DIY (brunjung paling tajam, penanggap lebih landai, penitih, emper/tratag, rangka balok kayu),
+  Jurnal Pawon 2026 (pemilik joglo Banyumas pindah ke seng karena kemudahan pasang & efisiensi rangka), jurnal UAJY soal
+  empyak raguman/gaplokan (bambu ±40 cm). Tidak ada sumber yang memberi angka derajat atap joglo → artikel menulis terang
+  bahwa sudut diukur saat survey; contoh hitungan luas memakai "sudut contoh".
+- Angka Atapura: cadangan potong 5% pelana / 10% limasan-banyak jurai (Ops angka bisnis), nok 0,37 m²/m (DECISIONS 144).
+- Tautan masuk dari nok-flashing-talang dan rangka kayu; artikel luas atap (terbit 29 Des) menautkan ke sini, tetapi artikel
+  baru tidak menautkan balik sampai artikel itu tayang (cek.mjs menolak tautan ke artikel terjadwal).
+- Empyak: artikel tidak menjanjikan cara pasang di atas empyak; ditentukan setelah survey.

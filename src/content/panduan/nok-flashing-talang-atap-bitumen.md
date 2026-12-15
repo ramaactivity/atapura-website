@@ -79,7 +79,7 @@ Angka di bagian ini dari daftar harga Atapura untuk Jabodetabek yang berlaku sej
 | Victory Standar | Rp200.000 | ±Rp74.000 |
 | Tegola Premium Rectangular | Rp465.500 | ±Rp172.000 |
 
-Contoh: rumah limasan dengan bubungan 6 m dan empat jurai luar masing-masing 5 m punya garis puncak 26 m. Nok-nya butuh sekitar 9,6 m² genteng; dengan CTI, materialnya sekitar Rp1,5 juta.
+Contoh: rumah limasan dengan bubungan 6 m dan empat jurai luar masing-masing 5 m punya garis puncak 26 m. Nok-nya butuh sekitar 9,6 m² genteng; dengan CTI, materialnya sekitar Rp1,5 juta. Hal lain yang khas di atap limasan dan joglo dibahas di [genteng aspal untuk atap limas dan joglo](/panduan/genteng-aspal-atap-limas-joglo).
 
 [Hitung AKAL](/hitung) belum memisahkan nok; estimasinya memakai cadangan potong 10% dari luas atap. Di penawaran setelah survey, nok ditulis sebagai baris sendiri dari panjang garis puncak yang diukur, dan jasa pasangnya dihitung per m² seperti genteng.
 

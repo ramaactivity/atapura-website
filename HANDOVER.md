@@ -76,8 +76,8 @@
   terbit 22 Des) — 15 Des, DECISIONS 143. Peta keyword DECISIONS 135 kini habis; sisanya tercatat di dokumen riset.
 - ✅ Bagian "Harga flashing dan nok genteng aspal" + 2 FAQ di `/panduan/nok-flashing-talang-atap-bitumen` (15 Des, DECISIONS 144):
   angka dari daftar harga Ops 6 Des (flashing U Rp40 rb/1,2 m; nok 0,37 m² genteng per meter puncak). Perbarui saat harga Ops berubah.
-- ⏳ Artikel "genteng aspal untuk atap limas & joglo": halaman 1 lemah (dicek 15 Des). PERTANYAAN Rama/Yusuf: mau pasang di atas
-  rangka kayu lama, atau wajib ganti rangka baja ringan dulu?
+- ✅ Artikel `/panduan/genteng-aspal-atap-limas-joglo` (15 Des, DECISIONS 145; Rama: rangka kayu lama boleh). Saat
+  `cara-menghitung-luas-atap` tayang 29 Des: tambahkan tautan balik di bagian "Menghitung luas atap limas dan joglo".
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)

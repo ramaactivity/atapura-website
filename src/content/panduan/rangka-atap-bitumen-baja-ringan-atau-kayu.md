@@ -56,7 +56,7 @@ Multiplek 12 mm adalah standar alas atap bitumen. Multiplek yang lebih tipis dar
 
 ## Kalau rumah Anda rangka kayu lama
 
-Ganti dari genteng beton ke bitumen mengurangi beban atap beberapa ton untuk atap 120 m². Lihat [hitungan bebannya](/panduan/atap-bitumen-vs-genteng-beton-beban-rangka). Rangka kayu yang selama ini menahan beban berat akan bekerja jauh lebih ringan.
+Ganti dari genteng beton ke bitumen mengurangi beban atap beberapa ton untuk atap 120 m². Lihat [hitungan bebannya](/panduan/atap-bitumen-vs-genteng-beton-beban-rangka). Rangka kayu yang selama ini menahan beban berat akan bekerja jauh lebih ringan. Untuk rumah joglo dan limasan berangka kayu, lihat juga [genteng aspal untuk atap limas dan joglo](/panduan/genteng-aspal-atap-limas-joglo).
 
 Yang tetap kami periksa saat survey:
 
