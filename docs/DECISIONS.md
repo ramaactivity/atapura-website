@@ -1536,3 +1536,15 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   sealant dari panduan CTI yang sudah dikutip.
 - Ditolak: artikel "bocor di pertemuan atap dan dinding" walau muncul di GSC (posisi 76–92). Atapura tidak mengerjakan tambal
   bocor terpisah (DECISIONS di bagian layanan = Ops `PEKERJAAN`), dan topiknya sudah ada di empat artikel bocor/flashing.
+
+## 144 · 15 Desember 2026 · Harga flashing & nok di artikel nok-flashing-talang, dari daftar harga Ops (bukan Tokopedia)
+- Pemicu: peta keyword (klaster "harga nok/flashing per buah"); Rama minta dicek di Tokopedia lalu "kerjain bagian harga
+  flashing dan nok". Tokopedia dibaca lewat Chrome Rama 15 Des: flashing U Rp25–35 rb, wall flashing Z Rp27–37 rb (120 cm),
+  custom Rp136 rb–1,5 jt; nok khusus genteng aspal tidak ada (yang muncul nok metal/flat). Angka Tokopedia TIDAK dikutip
+  (panjang/tebal sering tak tercantum, penjual anonim, harga berubah).
+- Isi memakai daftar harga Ops berlaku 6 Des: flashing U Rp40.000/batang 1,2 m (34 batang untuk 10 × 10 m = hasil
+  `hitungEstimasi`), nok = 0,37 m² genteng per meter bubungan + jurai luar (Ops angka bisnis `nok_m2_per_m`, DECISIONS Ops 111,
+  dari invoice 51,8 m → 19,27 m²) × harga genteng per m² merek. Dicek silang ke geometri CTI (tampak 13 cm, 3 potong per
+  lembar, 21 lembar per 3 m² → 0,366 m²/m). Flashing Z tidak ditulis: fungsinya di Ops masih "menunggu jawaban".
+- Angka di artikel tetap (bertanggal) seperti artikel harga lain; ikut diperbarui saat daftar harga Ops berubah.
+- Judul diberi kata "harganya"; 2 FAQ baru (harga nok, harga flashing).
