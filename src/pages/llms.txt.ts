@@ -42,6 +42,7 @@ ${bisnis.nama} adalah aplikator sekaligus agen atap bitumen (genteng aspal, sira
 ## Produk
 
 ${produk.map((p) => { const r = rentangProduk(p); return `- [${namaLengkap(p)}](${url('/produk/' + p.slug)}) (${LINI[p.lini].nama.toLowerCase()}): ${p.ringkas}${r ? ` Terpasang Rp${r[0] / 1000}–${r[1] / 1000} ribu per m² di Jabodetabek.` : ''}`; }).join('\n')}
+- [Aksesoris atap bitumen](${url('/produk/aksesoris')}): papan alas, lapis kedap, flashing, paku, skrup, dan aluminium foil, lengkap dengan ukuran, fungsi, dan harga per satuan di Jabodetabek.
 
 ## Panduan
 
