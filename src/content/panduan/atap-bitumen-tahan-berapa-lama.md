@@ -1,10 +1,10 @@
 ---
 judul: 'Atap bitumen tahan berapa lama? Garansi, umur, dan perawatannya'
-ringkasan: 'Genteng aspal bergaransi pabrik 25–30 tahun. Umur nyatanya ditentukan pemasangan, papan alas yang tetap kering, dan perawatan ringan tiap musim hujan.'
-jawaban: 'Pabrikan memberi garansi produk 25–30 tahun: Maxxi 25 tahun untuk seri Maxxiroof dan 30 tahun untuk Promaxxi, CTI 30 tahun. Umur nyata atap ditentukan oleh pemasangan yang benar, papan alas yang tetap kering, dan perawatan sederhana seperti membersihkan daun dan memeriksa talang setiap menjelang musim hujan.'
+ringkasan: 'Patokan umur genteng aspal adalah garansi pabriknya, 25–30 tahun. Tercapai atau tidak ditentukan pemasangan, papan alas kering, dan perawatan tiap musim hujan.'
+jawaban: 'Patokan umur atap bitumen (genteng aspal) yang paling bisa dipegang adalah garansi pabriknya, 25–30 tahun: Maxxi 25 tahun untuk seri Maxxiroof dan 30 tahun untuk Promaxxi, CTI 30 tahun. Tercapai atau tidaknya ditentukan oleh pemasangan yang benar, papan alas yang tetap kering, dan perawatan sederhana seperti membersihkan daun dan memeriksa talang setiap menjelang musim hujan.'
 kategori: 'Perawatan'
 terbit: 2026-11-03
-diperbarui: 2026-11-03
+diperbarui: 2026-12-16
 sampul: '../../../assets/gambar/magnific/garansi-cek-atap.jpg'
 sampulAlt: 'Ilustrasi pemeriksaan atap genteng aspal setelah hujan'
 faq:

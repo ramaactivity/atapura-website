@@ -1562,3 +1562,14 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
 - Tautan masuk dari nok-flashing-talang dan rangka kayu; artikel luas atap (terbit 29 Des) menautkan ke sini, tetapi artikel
   baru tidak menautkan balik sampai artikel itu tayang (cek.mjs menolak tautan ke artikel terjadwal).
 - Empyak: artikel tidak menjanjikan cara pasang di atas empyak; ditentukan setelah survey.
+
+## 146 · 16 Desember 2026 · Kotak jawaban "atap bitumen tahan berapa lama" dibuka dengan angka umur
+- Pemicu: Rama cek SERP 16 Des — atapura.com tidak tampil untuk "atap bitumen tahan berapa lama" dan tidak dikutip AI.
+  GSC 17 Nov–15 Des: frasa itu **0 tayangan** untuk atapura.com (peringkat ±4 di laporan sebelumnya = rata-rata halaman
+  untuk pencarian panjang yang disamarkan Google, bukan frasa ini). Bing belum merayapi halaman ini (dikirim API 16 Des).
+- Pesaing halaman 1 (atapomah, ataprumahkita, dokteratap, detik) membuka cuplikan dengan angka umur ("20 tahun", "20–30 tahun").
+  Kotak jawaban kita dibuka dengan garansi tanpa kata "umur" → diubah: "Patokan umur … yang paling bisa dipegang adalah garansi
+  pabriknya, 25–30 tahun". Angka tetap hanya dari sumber yang sudah tercantum (Maxxiroof, CTI); tidak menjanjikan umur di atas garansi.
+- Kalimat "asosiasi inspektur rumah AS: 20/30 tahun" di badan artikel belum punya entri sumber; InterNACHI, This Old House, dan
+  tabel USDA menolak diakses (403) 16 Des → kalimat dibiarkan, sumbernya perlu dicek ulang dari browser sebelum ditambah.
+- Penahan utama tetap sinyal luar (0 tautan masuk menurut Bing), bukan isi.
