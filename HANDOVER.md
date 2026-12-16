@@ -76,6 +76,9 @@
   19 judul 66–77 karakter (terpotong di Google, belum diubah). Request indexing manual butuh login akun atapurakaryalestari
   di Chrome (Chrome sedang login akun pribadi Rama). ✅ Rama request indexing cara-pasang-atap-bitumen, ganti-atap-tanpa-bongkar-plafon, genteng-aspal-atap-limas-joglo 16 Des;
   cek ulang ±23 Des, kalau masih "crawled not indexed" → perkuat isi/tautan masuk, jangan request ulang.
+- ✅ 16 Des (DECISIONS 146): kotak jawaban /panduan/atap-bitumen-tahan-berapa-lama dibuka dengan angka umur (garansi 25–30 th);
+  frasa itu 0 tayangan di GSC sebulan terakhir. Live + IndexNow + Bing API. Rama perlu request indexing di GSC. Sumber kalimat
+  "asosiasi inspektur rumah AS 20/30 tahun" belum tercantum (situsnya 403 dari sini) → cek dari browser.
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ✅ Bing API 15 Des 09.48: 17 artikel yang berubah sejak 14 Des terkirim (SubmitUrlBatch, jatah 100/hari). Pengingat 07.07
   tidak jalan (Mac tidur). Artikel `multiplek-vs-grc-alas-atap` terbit 18 Des: IndexNow otomatis lewat workflow terbit-terjadwal; Bing API opsional manual.
