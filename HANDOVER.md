@@ -69,6 +69,12 @@
 - ✅ DWG (15 Des, DECISIONS 142): dibuat dengan CADCraft CLI v0.21.0 (`cadcraft-cli convert <dxf> <dwg>`, identik dengan DXF
   menurut CADCraft), tayang di `/unduh/detail/detail-atap-bitumen-atapura.dwg` atas keputusan Rama walau belum diuji AutoCAD asli.
   Ubah angka → jalankan ulang skrip DXF, lalu konversi ulang DWG-nya. Ada laporan gagal buka → cabut tautan DWG, sisakan DXF.
+- ✅ Cek SEO/GEO 16 Des: Google 85/88 terindeks (belum: cara-pasang-atap-bitumen "crawled not indexed" sejak 14 Des,
+  ganti-atap-tanpa-bongkar-plafon & genteng-aspal-atap-limas-joglo baru dirayapi 15 Des); GSC 2–15 Des 459 tayang / 11 klik,
+  posisi 20,2 → 13,0. Bing dirayapi 12/88 (indeks 8, tayangan mulai 11 Des, tautan masuk 0). Sitemap dikirim ulang ke Google
+  (204) & Bing (SubmitFeed), 76 URL ke Bing SubmitUrlBatch. llms.txt kini memuat /produk/aksesoris. Teknis 88/88 bersih;
+  19 judul 66–77 karakter (terpotong di Google, belum diubah). Request indexing manual butuh login akun atapurakaryalestari
+  di Chrome (Chrome sedang login akun pribadi Rama).
 - ⏳ Berikutnya: cek ulang SERP kelompok A ±28 Des (≤30 pencarian, tanpa fetch()).
 - ✅ Bing API 15 Des 09.48: 17 artikel yang berubah sejak 14 Des terkirim (SubmitUrlBatch, jatah 100/hari). Pengingat 07.07
   tidak jalan (Mac tidur). Artikel `multiplek-vs-grc-alas-atap` terbit 18 Des: IndexNow otomatis lewat workflow terbit-terjadwal; Bing API opsional manual.
