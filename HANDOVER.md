@@ -52,8 +52,11 @@
   `komposisi-genteng-aspal{,-hp}.jpg`, tabel lapisan & bahan per merek, SBS vs oksidasi; judul jadi "pengertian, bahan, …". Live dicek 17 Des (824dbed); IndexNow 200 + Bing 2 URL.
 - ✅ Artikel baru `/panduan/bocor-bukan-dari-atap` (17 Des, DECISIONS 150): diagnosis dari kapan air muncul; AC, pipa,
   rembes dinding, embun; gambar potongan rumah tanpa kredit. 3 tautan masuk. Live dicek 17 Des (77ccee4); IndexNow 200 + Bing 4 URL.
-- ⏳ Target berikutnya: "pasir genteng aspal rontok" (tahan sampai ada
-  sumber primer; uji daya lekat butiran Tegola EN 12039 "<1,5 g" bisa jadi bahan setelah satuannya dipastikan).
+- ✅ Sumber primer "pasir genteng aspal rontok" ketemu (17 Des): IIBEC *Interface* Sept 2004 (Corbin) — butiran ekstra
+  genteng baru lepas saat kirim/pasang/hujan pertama itu wajar; waspada kalau ada bagian botak atau masih banyak lepas
+  setelah tahun pertama. Dicatat di product-knowledge klaim 8 + riset SERP target 5.
+- ⏳ Target berikutnya: tulis artikel "pasir genteng aspal rontok" (cek SERP dulu; EN 12039 Tegola "<1,5 g" jangan dikutip
+  sebelum satuannya dipastikan; jangan sebut nama pabrikan penulis IIBEC).
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
   dipastikan posisi Atapura sebagai pemasang CTI sebelum ditulis di mana pun.
 - ✅ Rama sudah request indexing (17 Des) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. ⏳ Rama: request indexing `/panduan/bocor-bukan-dari-atap`. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.

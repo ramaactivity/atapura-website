@@ -21,7 +21,7 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
 | cara membedakan atap bitumen asli dan palsu | tegolaindonesia, **dokteratap ×2** (sertifikat, baik-buruk), alderon, reel IG | cara-memilih-atap-bitumen (sebagian) | Celah sedang: perkuat artikel memilih |
 | perbedaan atap bitumen murah dan mahal | **dokteratap #1** dan #3, tegola, onduline, brighton | cara-memilih-atap-bitumen (sebagian) | idem (satu klaster dengan baris di atas) |
 | komposisi atap bitumen | **dokteratap #1**, maxxiroof, onduline, atapomah | atap-bitumen-adalah (sekilas) | Celah: bagian "bahan & komposisi" |
-| pasir genteng aspal rontok | FB grup, TikTok ×2, YouTube, dokteratap, FB | perawatan (sekilas) | Lemah, tapi klaim "rontok normal" BELUM ada sumber primer (ARMA hanya "rontok berlebihan = tanda ganti atap") |
+| pasir genteng aspal rontok | FB grup, TikTok ×2, YouTube, dokteratap, FB | perawatan (sekilas) | Lemah; klaim "rontok normal" kini bersumber IIBEC *Interface* 2004 (lihat target 5) |
 | bocor bukan dari atap | **dokteratap #1**, atapomah #2, hissan, IG | atap-bocor-penyebab (sebagian) | Celah sedang: bagian/artikel "rembes bukan dari atap" |
 | faktor umur atap bitumen | **dokteratap #1**, ataprumahkita, atapomah, situs AS | atap-bitumen-tahan-berapa-lama | Ada; cek ulang posisi setelah DECISIONS 146 |
 | kelebihan dan kekurangan atap bitumen | **dokteratap #1**, detik, gnet, gramedia, YouTube, dekoruma | ada (2 tabel, 5 sumber) | Kalah otoritas, bukan isi |
@@ -56,7 +56,9 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
    (DECISIONS 149): diagram potongan, tabel lapisan-bahan-fungsi, SBS vs oksidasi, tabel bahan per merek.
 4. ✅ **Bocor bukan dari atap** — artikel baru `/panduan/bocor-bukan-dari-atap`, 17 Des (DECISIONS 150): tabel "kapan air
    muncul", AC (LG Indonesia), uji meteran (EPA), 4 jenis lembap (pemerintah Inggris), embun (ARMA), gambar potongan rumah.
-5. **Pasir genteng aspal rontok** — tahan sampai ada sumber primer bahwa sebagian butiran lepas setelah pemasangan itu wajar.
+5. **Pasir genteng aspal rontok** — sumber primer KETEMU 17 Des: IIBEC *Interface* Sept 2004 (Corbin), "Some granule loss can be
+   expected… This is normal… unless… granule voids or missing areas or the loss continues significantly after the first year"
+   (detail di product-knowledge klaim 8). Siap ditulis.
    Yang sudah bersumber: ARMA FAQ "excessive loss of the protective mineral granules" = tanda atap perlu diganti; menggosok
    dan semprotan bertekanan tinggi melepas butiran.
 
