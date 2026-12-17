@@ -41,6 +41,16 @@
 - **Lead otomatis ke Ops** (22 Nov 2026, DECISIONS 068 / Ops 150): kalkulator publik punya isian Nama & No. WA opsional → `api/kirim-lead.mjs` (Vercel Function) → Ops `/api/lead`. Env `LEAD_SECRET` di Vercel proyek `atapura`.
 - **Harga = dari Atapura Ops** (20 Nov 2026, website DECISIONS 055 / Ops 123): `src/data/ops.json` ditarik otomatis tiap jam oleh `sinkron-ops.yml`; ubah harga di Ops, bukan di `harga.ts`. `npm run tarik-ops` untuk tarik manual.
 
+## Terbaru (17 Desember 2026) — saingi artikel andalan pesaing (DECISIONS 147)
+- Riset: `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md` (sitemap 11 pesaing, 19 SERP via Chrome, tanpa captcha).
+  Dokter Atap #1 di 7/19 kata kunci dengan artikel tipis (±600–800 kata, tanpa tabel); atapura.com belum masuk 9 besar.
+- ✅ Artikel baru `/panduan/genteng-aspal-3-tab-vs-laminated` (tayang 17 Des, 3 tautan masuk, sampul & diagram tanpa Magnific).
+- ⏳ Target berikutnya (urut, satu per sesi): perkuat `cara-memilih-atap-bitumen` untuk "bagus vs jelek / murah vs mahal /
+  asli vs palsu" (cari dulu cara cek keaslian dari pabrik) → bagian "komposisi bahan" di `atap-bitumen-adalah` →
+  "bocor bukan dari atap" → "pasir genteng aspal rontok" (tahan sampai ada sumber primer).
+- ⏳ Rama: request indexing URL baru di GSC (akun atapurakaryalestari). Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
+- Catatan: kredit Magnific tinggal 4 (17 Des), bukan ±1.900 seperti catatan 14 Des; terisi ulang 19 Des.
+
 ## Terbaru (14 Desember 2026 malam) — kata kunci minim pesaing (DECISIONS 135)
 - Riset: `docs/riset/serp-keyword-mudah-2026-12-14.md` (38 SERP google.co.id via Chrome, 1.093 frasa autocomplete, Trends, GSC).
 - ✅ Judul/deskripsi 5 halaman merek atap memuat "Harga atap bitumen {merek} per m²" + "genteng aspal" + harga terpasang Ops.

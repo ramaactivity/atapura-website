@@ -129,7 +129,7 @@ Merek apa pun yang Anda pilih, susunan atapnya sama. Genteng dipaku di atas papa
 
 **Anggaran.** Selisih terbesar ada di harga gentengnya. Material pendukung dan jasa pasang relatif sama antar merek, sehingga Maxxi dan Javabitumen menjadi pilihan paling hemat, CTI sedikit di atasnya, lalu Victory dan Tegola.
 
-**Tampilan.** Untuk atap yang rapi dan polos, pilih 3-tab: Maxxiroof, CTI CT3, atau Victory Standar. Untuk kesan berlapis, ada Promaxxi, CTI CT5, atau Tegola Premium Gothik. Untuk bentuk yang menonjol, ada CTI CT6 dan Tegola Premium Mosaik yang bersegi enam. Contoh warna tiap seri bisa dilihat di halaman produk masing-masing merek.
+**Tampilan.** Untuk atap yang rapi dan polos, pilih 3-tab: Maxxiroof, CTI CT3, atau Victory Standar. Untuk kesan berlapis, ada Promaxxi, CTI CT5, atau Tegola Premium Gothik. Untuk bentuk yang menonjol, ada CTI CT6 dan Tegola Premium Mosaik yang bersegi enam. Contoh warna tiap seri bisa dilihat di halaman produk masing-masing merek, dan beda tebal, berat, serta harga 3-tab dan laminated di [genteng aspal 3-tab vs laminated](/panduan/genteng-aspal-3-tab-vs-laminated).
 
 **Kemiringan atap.** Ini yang sering menentukan pilihan sebelum soal selera.
 

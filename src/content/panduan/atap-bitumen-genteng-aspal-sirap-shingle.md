@@ -81,7 +81,7 @@ Sirap aspal, genteng aspal, dan shingle selalu berarti produk yang sama. "Atap b
 | Sisik membulat | Ujung lidah membulat, gaya klasik | Tegola Premium Traditional |
 | Lidah beragam | Lidah persegi berbagai lebar, warna dua nada | Tegola Premium Gothik |
 
-Bentuk potongan juga ikut menentukan berat, garansi, dan sudut pasang. Di Maxxi, seri laminasi Promaxxi tercantum tahan angin 130 km/jam dan bergaransi pabrik 30 tahun, sedangkan seri 3-tab Maxxiroof tercantum 60 mph (sekitar 97 km/jam) dan 25 tahun. Di Tegola, seri satu lapis dipasang dengan paku biasa mulai 14°, sedangkan Master yang dua lapis mulai 19°. Isi bundel juga berbeda per potongan, jadi jumlah bundel untuk luas yang sama ikut berubah; angkanya ada di [harga dan ukuran atap bitumen per lembar](/panduan/ukuran-harga-genteng-aspal-per-lembar).
+Bentuk potongan juga ikut menentukan berat, garansi, dan sudut pasang; perbandingan lengkap per merek, termasuk selisih harganya, ada di [genteng aspal 3-tab vs laminated](/panduan/genteng-aspal-3-tab-vs-laminated). Di Maxxi, seri laminasi Promaxxi tercantum tahan angin 130 km/jam dan bergaransi pabrik 30 tahun, sedangkan seri 3-tab Maxxiroof tercantum 60 mph (sekitar 97 km/jam) dan 25 tahun. Di Tegola, seri satu lapis dipasang dengan paku biasa mulai 14°, sedangkan Master yang dua lapis mulai 19°. Isi bundel juga berbeda per potongan, jadi jumlah bundel untuk luas yang sama ikut berubah; angkanya ada di [harga dan ukuran atap bitumen per lembar](/panduan/ukuran-harga-genteng-aspal-per-lembar).
 
 ## Kekurangan, panas, dan biayanya
 

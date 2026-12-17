@@ -1573,3 +1573,24 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
 - Kalimat "asosiasi inspektur rumah AS: 20/30 tahun" di badan artikel belum punya entri sumber; InterNACHI, This Old House, dan
   tabel USDA menolak diakses (403) 16 Des → kalimat dibiarkan, sumbernya perlu dicek ulang dari browser sebelum ditambah.
 - Penahan utama tetap sinyal luar (0 tautan masuk menurut Bing), bukan isi.
+
+## 147 · 17 Desember 2026 · Artikel "genteng aspal 3-tab vs laminated": menyaingi artikel andalan pesaing di topik yang belum kita punya
+- Pemicu: Rama minta riset artikel pesaing di halaman 1 dan membuat tandingan yang lebih baik. Riset lengkap:
+  `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md` (sitemap 11 situs pesaing, 19 SERP google.co.id lewat Chrome).
+- Keputusan: tidak menggemukkan artikel yang sudah ada (isi kita sudah lebih lengkap; penahannya otoritas/tautan masuk),
+  tetapi mengisi topik yang **belum punya halaman** dan halaman 1-nya tipis. Target pertama "genteng aspal 3 tab vs
+  architectural": Dokter Atap #1 dengan 713 kata tanpa tabel; sisanya situs AS terjemahan Google.
+- `/panduan/genteng-aspal-3-tab-vs-laminated` tayang 17 Des: definisi ARMA (strip/three-tab, laminated = architectural =
+  three-dimensional), tabel Maxxiroof vs Promaxxi dari halaman produk (dicek ulang 17 Des), selisih harga per merek dari
+  Ops 6 Des (Maxxi Rp0, Tegola Master +Rp84,5 rb, Victory Legend +Rp100 rb per m² genteng), contoh 100 m², berat & PPURG,
+  kemiringan Tegola Master 19°/22° vs Rectangular 14°/17°, tampilan berlapis dari seri satu lapis (Two Tone, Gothik).
+- **Ops mencatat Promaxxi = Maxxiroof = Rp145 rb/m²** (GT-MAXXI-PROMAXXI). Artikel menulisnya apa adanya; kalau harga Ops
+  berubah, tabel & FAQ artikel ini ikut diperbarui (angka ditulis manual, bukan ditarik otomatis).
+- Gambar tanpa kredit Magnific (sisa 4 kredit s.d. reset 19 Des): sampul = tekstur seri Maxxiroof & Promaxxi yang sudah ada
+  (`assets/gambar/artikel/3-tab-vs-laminated-3x2.jpg`, disusun dengan PIL), diagram tampak atas + potongan dirender dari HTML
+  (Chrome headless) → `public/gambar/artikel/3-tab-vs-laminated{,-hp}.jpg`. Sumber HTML tidak disimpan; buat ulang bila angka berubah.
+- Tautan masuk: jenis atap bitumen (yang punya FAQ singkat 3-tab vs laminasi → diarahkan ke artikel baru supaya tidak
+  bersaing), ukuran & harga per lembar, perbandingan merek.
+- Judul artikel: kata bertanda hubung tidak lagi dipecah di akhir baris (`.ar-utuh`, Artikel.astro); Inter subset situs
+  tidak punya U+2011.
+- Ditahan: "pasir genteng aspal rontok" (SERP lemah, tetapi klaim "rontok wajar" belum ada sumber primer).

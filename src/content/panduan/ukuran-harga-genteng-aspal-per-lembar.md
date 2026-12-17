@@ -67,7 +67,7 @@ Javabitumen belum kami cantumkan ukurannya karena dokumen resminya belum memuat 
 
 ## Ketebalan genteng aspal per merek
 
-Tebal atap bitumen berbeda per jenis: Maxxiroof 3-tab (lembar dengan tiga potongan lidah di tepi bawah) 2,66 mm, sedangkan Promaxxi laminasi dua lapis 5,2 mm, hampir dua kali lipat. CTI, Victory, dan Javabitumen tidak mencantumkan tebal di halaman produk resmi yang kami periksa. Beda 3-tab dan laminasi dijelaskan di [jenis genteng aspal](/panduan/atap-bitumen-genteng-aspal-sirap-shingle), dan beratnya per seri di [berat atap bitumen per m²](/panduan/berat-atap-bitumen-per-m2).
+Tebal atap bitumen berbeda per jenis: Maxxiroof 3-tab (lembar dengan tiga potongan lidah di tepi bawah) 2,66 mm, sedangkan Promaxxi laminasi dua lapis 5,2 mm, hampir dua kali lipat. CTI, Victory, dan Javabitumen tidak mencantumkan tebal di halaman produk resmi yang kami periksa. Beda 3-tab dan laminasi, termasuk selisih harganya per merek, dijelaskan di [genteng aspal 3-tab vs laminated](/panduan/genteng-aspal-3-tab-vs-laminated), dan beratnya per seri di [berat atap bitumen per m²](/panduan/berat-atap-bitumen-per-m2).
 
 ## Harga atap bitumen per pack (bundel) dan per lembar
 
