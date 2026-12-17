@@ -1652,3 +1652,28 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   (`public/gambar/artikel/sumber-air-bocor{,-hp}.jpg`). Pelajaran: diagram berlabel tidak cocok jadi sampul karena hero
   desktop memudarkan sisi kiri gambar di belakang judul.
 - Tautan masuk: atap bocor saat hujan (penyebab), atap bitumen bocor (paragraf embun), 24 jam pertama (catatan tetesan).
+
+## 151 · 17 Desember 2026 · Artikel "pasir genteng aspal rontok": kapan wajar, kapan tanda rusak
+- Pemicu: target 5 riset `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md`, tertahan sampai ada sumber primer bahwa
+  butiran lepas setelah pemasangan itu wajar. Sumber ketemu 17 Des: IIBEC *Interface* Sept 2004 (butiran "hitch-hiker",
+  "This is normal… unless… granule voids… or the loss continues significantly after the first year"). google.co.id 17 Des:
+  "pasir genteng aspal rontok" dan "genteng aspal rontok" dipenuhi genteng METAL pasir (FB, TikTok, YouTube), terjemahan
+  situs AS, dan satu blog pesaing ±450 kata yang mengklaim "rontok 20% lalu berhenti 2 tahun" tanpa sumber dan menyebut
+  pasir di talang = tanda terkikis.
+- Artikel baru `/panduan/pasir-genteng-aspal-rontok` (kategori Perawatan): kenapa genteng baru melepas pasir, tabel
+  kapan wajar/kapan diperiksa (6 baris menurut waktu), botak vs belang (belang karena pantulan cahaya, tanggal produksi
+  campur, bundel dipasang lurus ke atas, tumpukan tinggi), yang mempercepat rontok (jet cleaner, digosok, diinjak saat
+  panas, dicat, umur), yang bisa diminta ke pemasang (anjuran ARMA cuaca panas + IIBEC), siapa dihubungi.
+- Sumber: IIBEC *Interface* 2004, ARMA Residential Manual 2014, ARMA FAQ/alga/cuaca panas/pelapis, LBNL 2008.
+- Sengaja TIDAK ditulis/dikutip: angka 12–15% butiran ekstra (makalah hujan es dari firma forensik, konteks tak cocok
+  Jabodetabek), EN 12039 Tegola "<1,5 g" (satuan belum pasti), praktik pemasangan Atapura (tidak ada SOP tertulis di Ops),
+  apakah rontok berlebihan ditanggung garansi pabrik tiap merek (belum terverifikasi; hanya "garansi pabrik menanggung
+  cacat produk, syarat beda tiap merek"), nama pabrikan tempat penulis IIBEC bekerja, genteng metal pasir (cuma satu kalimat
+  batas cakupan).
+- Gambar tanpa kredit Magnific: sampul = potongan tepi atap + talang (HTML/SVG), butiran diisi tekstur
+  `assets/gambar/magnific/tekstur-abu.jpg` (tekstur umum, bukan produk bermerek), `sampulFokus: '50% 80%'` supaya talang dan
+  ujung pipa terlihat di hero desktop. Di isi: 3 panel wajar/botak/belang (`public/gambar/artikel/butiran-wajar-botak-belang{,-hp}.jpg`,
+  JPEG q78 via PIL: 180 KB desktop, 100 KB HP). Foto warna produk CTI/Maxxi sengaja tidak dipakai untuk menggambarkan
+  genteng botak (sama saja menggambarkan produk merek itu cacat).
+- Tautan masuk: cara memilih (paragraf butiran saat material datang), perawatan (tanda atap perlu diganti), tahan berapa
+  lama (perawatan ringan).

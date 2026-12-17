@@ -99,7 +99,7 @@ Atapura tidak membuka jasa pembersihan atap. Pekerjaan ini bisa dikerjakan tukan
 
 ## Kapan atap perlu diganti
 
-ARMA menyebut atap rumah yang berumur lebih dari 20 tahun mulai layak dipertimbangkan untuk diganti. Tandanya terlihat dari bawah: genteng retak, melengkung, atau hilang, dan butiran batu yang banyak rontok. Dari ruang bawah atap, cari noda atau bagian basah di papan. Umur dan garansi tiap merek dibahas di [atap bitumen tahan berapa lama](/panduan/atap-bitumen-tahan-berapa-lama).
+ARMA menyebut atap rumah yang berumur lebih dari 20 tahun mulai layak dipertimbangkan untuk diganti. Tandanya terlihat dari bawah: genteng retak, melengkung, atau hilang, dan butiran batu yang banyak rontok. Pasir di talang pada atap yang baru dipasang belum tentu tanda ini; bedanya ada di [pasir genteng aspal rontok](/panduan/pasir-genteng-aspal-rontok). Dari ruang bawah atap, cari noda atau bagian basah di papan. Umur dan garansi tiap merek dibahas di [atap bitumen tahan berapa lama](/panduan/atap-bitumen-tahan-berapa-lama).
 
 **Atap dipasang Atapura.** Kebocoran akibat pemasangan atau genteng yang terlepas bukan karena bencana, dalam masa garansi pemasangan 5 tahun sejak serah terima, cukup dilaporkan lewat WhatsApp dengan foto atau video. Perawatan di artikel ini tetap tanggung jawab pemilik rumah: garansi tidak menanggung talang tersumbat yang tidak dibersihkan, dan tidak berlaku bila atap diubah atau diperbaiki pihak lain, misalnya dilubangi untuk antena. Kalau tukang perlu naik atau melubangi atap, tanyakan ke kami dulu. Rinciannya ada di halaman [garansi](/garansi).
 

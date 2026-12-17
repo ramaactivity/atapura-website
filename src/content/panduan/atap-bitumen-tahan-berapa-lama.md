@@ -52,7 +52,7 @@ Sebagai pembanding, tabel perkiraan umur dari asosiasi inspektur rumah Amerika S
 
 **2. Papan alas dan ventilasi.** Papan harus kering saat dipasang dan sambungannya diberi celah kecil; ARMA mencatat papan basah dan sambungan rapat sebagai penyebab genteng bergelombang. Setelah terpasang, ventilasi di bawah atap membuang panas dan uap air. Penelitian LBNL mencatat panas yang terjebak karena ventilasi kurang mempercepat penuaan genteng aspal. Di lokasi yang lembap, alas GRC bisa dipertimbangkan.
 
-**3. Perawatan ringan.** Genteng aspal tidak perlu dicat atau dilapis ulang. Yang perlu dijaga jalur airnya. Di iklim lembap, noda gelap dari alga bisa muncul; itu soal tampilan dan dibersihkan dengan lembut, tanpa semprotan bertekanan tinggi yang bisa merontokkan butiran.
+**3. Perawatan ringan.** Genteng aspal tidak perlu dicat atau dilapis ulang. Yang perlu dijaga jalur airnya. Di iklim lembap, noda gelap dari alga bisa muncul; itu soal tampilan dan dibersihkan dengan lembut, tanpa semprotan bertekanan tinggi yang bisa merontokkan butiran. Pasir yang terkumpul di talang pada tahun pertama umumnya butiran ekstra dari pabrik; penjelasannya di [pasir genteng aspal rontok](/panduan/pasir-genteng-aspal-rontok).
 
 ## Jadwal perawatan sederhana
 

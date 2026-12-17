@@ -55,11 +55,12 @@
 - ✅ Sumber primer "pasir genteng aspal rontok" ketemu (17 Des): IIBEC *Interface* Sept 2004 (Corbin) — butiran ekstra
   genteng baru lepas saat kirim/pasang/hujan pertama itu wajar; waspada kalau ada bagian botak atau masih banyak lepas
   setelah tahun pertama. Dicatat di product-knowledge klaim 8 + riset SERP target 5.
-- ⏳ Target berikutnya: tulis artikel "pasir genteng aspal rontok" (cek SERP dulu; EN 12039 Tegola "<1,5 g" jangan dikutip
-  sebelum satuannya dipastikan; jangan sebut nama pabrikan penulis IIBEC).
+- ✅ Artikel baru `/panduan/pasir-genteng-aspal-rontok` (17 Des, DECISIONS 151): tabel kapan wajar/kapan diperiksa,
+  botak vs belang (gambar 3 panel dari tekstur butiran), yang mempercepat rontok, anjuran untuk pemasang. 3 tautan masuk.
+  Semua 5 target riset SERP 17 Des selesai.
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
   dipastikan posisi Atapura sebagai pemasang CTI sebelum ditulis di mana pun.
-- ✅ Rama sudah request indexing (17 Des) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. ⏳ Rama: request indexing `/panduan/bocor-bukan-dari-atap`. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
+- ✅ Rama sudah request indexing (17 Des) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. ✅ Rama request indexing `/panduan/bocor-bukan-dari-atap` (17 Des). ⏳ Rama: request indexing `/panduan/pasir-genteng-aspal-rontok`. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
 - Catatan: kredit Magnific tinggal 4 (17 Des), bukan ±1.900 seperti catatan 14 Des; terisi ulang 19 Des.
 
 ## Terbaru (14 Desember 2026 malam) — kata kunci minim pesaing (DECISIONS 135)

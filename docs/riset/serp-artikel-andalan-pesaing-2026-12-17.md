@@ -56,7 +56,7 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
    (DECISIONS 149): diagram potongan, tabel lapisan-bahan-fungsi, SBS vs oksidasi, tabel bahan per merek.
 4. ✅ **Bocor bukan dari atap** — artikel baru `/panduan/bocor-bukan-dari-atap`, 17 Des (DECISIONS 150): tabel "kapan air
    muncul", AC (LG Indonesia), uji meteran (EPA), 4 jenis lembap (pemerintah Inggris), embun (ARMA), gambar potongan rumah.
-5. **Pasir genteng aspal rontok** — sumber primer KETEMU 17 Des: IIBEC *Interface* Sept 2004 (Corbin), "Some granule loss can be
+5. ✅ **Pasir genteng aspal rontok** — artikel baru `/panduan/pasir-genteng-aspal-rontok`, 17 Des (DECISIONS 151). Sumber primer ketemu 17 Des: IIBEC *Interface* Sept 2004 (Corbin), "Some granule loss can be
    expected… This is normal… unless… granule voids or missing areas or the loss continues significantly after the first year"
    (detail di product-knowledge klaim 8). Siap ditulis.
    Yang sudah bersumber: ARMA FAQ "excessive loss of the protective mineral granules" = tanda atap perlu diganti; menggosok

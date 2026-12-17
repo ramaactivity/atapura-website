@@ -140,7 +140,7 @@ Sebelum bundel dibuka dan dinaikkan ke atap, periksa ini:
 
 Sebagian tanda ini akibat penyimpanan, bukan pabrik. Menurut ARMA, bundel yang ditumpuk terlalu tinggi bisa membuat genteng berubah bentuk, terutama saat panas. Tiap lembar diberi film pelepas supaya tidak saling menempel, tetapi panas matahari langsung membuat perekatnya lengket, dan penanganan yang kasar bisa memutus rekatan genteng dua lapis. ARMA menganjurkan genteng disimpan di tempat sejuk dan kering, tidak lama di bawah matahari. Pada Tegola, penyimpanan yang benar ikut menjadi syarat terbitnya garansi terdaftar.
 
-Butiran yang hilang berlebihan, menurut ARMA, adalah salah satu tanda atap perlu diganti. Pada genteng baru, permukaan yang tampak seharusnya tertutup butiran.
+Butiran yang hilang berlebihan, menurut ARMA, adalah salah satu tanda atap perlu diganti. Pada genteng baru, permukaan yang tampak seharusnya tertutup butiran. Sedikit pasir di dalam bundel atau di talang setelah pemasangan umumnya butiran ekstra dari pabrik, bukan tanda cacat; penjelasannya di [pasir genteng aspal rontok](/panduan/pasir-genteng-aspal-rontok).
 
 ## Perbedaan atap bitumen murah dan mahal
 
