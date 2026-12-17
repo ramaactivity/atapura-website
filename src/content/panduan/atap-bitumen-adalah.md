@@ -1,10 +1,10 @@
 ---
-judul: 'Atap bitumen adalah: pengertian, jenis, harga, cara pasang'
-ringkasan: 'Atap bitumen adalah penutup atap berbahan aspal yang diperkuat serat dan dilapisi butiran batu. Jenis, harga per m² 2026, kelebihan, kekurangan, cara pasang.'
+judul: 'Atap bitumen adalah: pengertian, bahan, jenis, harga, cara pasang'
+ringkasan: 'Atap bitumen adalah penutup atap dari aspal, serat kaca, dan butiran batu. Komposisi bahan, jenis, harga per m² 2026, kelebihan, kekurangan, cara pasang.'
 jawaban: 'Atap bitumen adalah penutup atap berbahan aspal (bitumen) yang diperkuat serat dan dilapisi butiran batu atau mineral. Untuk rumah, bentuk yang paling umum adalah genteng aspal (shingle): lembaran tipis berinti serat kaca, 8,7–12,3 kg per m², yang dipaku bersusun di atas papan alas. Di Jabodetabek, harga terpasang Atapura untuk Maxxi, Javabitumen, dan CTI Rp380–450 ribu per m² (6 Desember 2026), belum termasuk rangka baru.'
 kategori: 'Dasar'
 terbit: 2026-11-25
-diperbarui: 2026-12-06
+diperbarui: 2026-12-17
 sampul: '../../../assets/gambar/magnific/artikel-atap-bitumen-adalah-3x2.jpg'
 sampulAlt: 'Ilustrasi foto udara perumahan di Jakarta saat senja: satu rumah dua lantai beratap genteng aspal abu arang di antara atap genteng tanah liat oranye'
 faq:
@@ -12,6 +12,8 @@ faq:
     a: 'Penutup atap berbahan aspal (bitumen) yang diperkuat serat dan dilapisi butiran batu atau mineral. Untuk rumah, bentuk yang paling umum adalah genteng aspal (shingle), lembaran tipis berinti serat kaca yang dipaku bersusun di atas papan alas. Ada juga lembaran bitumen gelombang dari serat selulosa yang disekrup ke reng, dan membran bitumen berupa gulungan untuk dak.'
   - q: 'Apakah genteng bitumen sama dengan genteng aspal?'
     a: 'Ya. Genteng bitumen, genteng aspal, atap aspal, sirap aspal, dan asphalt shingle adalah sebutan untuk produk yang sama: lembaran beraspal berbutir batu yang dipasang bersusun. Istilah "atap bitumen" lebih luas karena juga mencakup lembaran gelombang dan membran.'
+  - q: 'Apa komposisi atap bitumen?'
+    a: 'Genteng aspal tersusun dari inti serat kaca, aspal yang membuatnya kedap air, dan butiran batu berlapis keramik di permukaan untuk warna dan pelindung dari sinar UV. Bahan pendukungnya perekat yang aktif oleh panas matahari dan film pelepas. CTI memakai aspal modifikasi SBS, Tegola memakai aspal oksidasi.'
   - q: 'Berapa harga atap bitumen per m²?'
     a: 'Di Jabodetabek, harga Atapura untuk genteng aspal Maxxi, Javabitumen, dan CTI Rp145–155 ribu per m² untuk gentengnya saja. Terpasang lengkap dengan papan alas, lapis kedap air, flashing, dan jasa pasang Rp380–450 ribu per m², Victory Rp500–550 ribu, dan Tegola Rp770–820 ribu (harga 6 Desember 2026). Rangka baru dihitung terpisah.'
   - q: 'Apa kekurangan atap bitumen?'
@@ -23,8 +25,20 @@ faq:
   - q: 'Apakah atap bitumen bisa dipasang di rangka lama?'
     a: 'Bisa, selama rangkanya lurus, kuat, dan kering, dan kemiringannya memenuhi batas merek. Karena gentengnya jauh lebih ringan dari genteng beton atau keramik, mengganti genteng berat dengan genteng aspal mengurangi beban di rangka lama. Kondisi rangka kami periksa saat survey.'
 sumber:
-  - nama: 'ARMA, tanya jawab: genteng aspal berinti serat kaca, butiran = batu pecah berwarna berlapis keramik'
+  - nama: 'ARMA, tanya jawab: cara genteng aspal dibuat (inti serat kaca, lapisan aspal, butiran mineral; dulu juga inti serat organik), butiran = batu pecah berwarna berlapis keramik, SBS sebagai pemodifikasi aspal'
     url: 'https://www.asphaltroofing.org/frequently-asked-questions/'
+  - nama: 'ARMA: penyimpanan dan pemasangan genteng aspal saat cuaca panas (film pelepas, perekat yang aktif oleh panas matahari)'
+    url: 'https://www.asphaltroofing.org/recommendations-for-storage-and-application-of-asphalt-roofing-shingles-in-hot-weather/'
+  - nama: 'Berdahl, Akbari, Levinson dkk. (2008), Weathering of Roofing Materials – An Overview, LBNL: butiran menyerap UV supaya aspal tidak cepat rusak'
+    url: 'https://escholarship.org/uc/item/48w430tk'
+  - nama: 'CTI, halaman produk CT3: aspal modifikasi SBS elastomer, serat kaca, butiran batu berwarna, perekat dengan film HDPE (dicek 17 Desember 2026)'
+    url: 'https://www.ct-i.co.kr/portfolio-item/ct3-3-tab-asphalt-roofing-shingle-2/'
+  - nama: 'Tegola Canadese, lembar data teknis Premium Rectangular rev. 09 (24/11/2025): oxidized bitumen, aspal per lapis >1.300 g/m², serat kaca, basal berlapis keramik, titik perekat, bebas asbes dan senyawa ter'
+    url: 'https://tegolacanadese.com/wp-content/uploads/2025/12/DRS1P600A_Premium_Rectangular_rev09.pdf'
+  - nama: 'Tegola Canadese, lembar data teknis Master rev. 08 (24/11/2025): aspal per lapis >1.500 g/m²'
+    url: 'https://tegolacanadese.com/wp-content/uploads/2025/12/DRS1P625A_Master_rev08.pdf'
+  - nama: 'Maxxiroof, beranda: thermal sealant yang mengunci lembaran saat terkena panas matahari (dicek 17 Desember 2026)'
+    url: 'https://maxxiroof.com/'
   - nama: 'Maxxiroof dan Promaxxi, halaman produk: 8,7 dan 11,6 kg/m², garansi 25 dan 30 tahun, kemiringan 15–90°'
     url: 'https://maxxiroof.com/promaxxi/'
   - nama: 'Tegola Canadese, lembar data teknis: 9,0 kg/m² (Premium Mosaik) sampai 12,3 kg/m² (Master); garansi terbatas hingga 40 tahun bertahap'
@@ -48,6 +62,44 @@ Atap bitumen adalah penutup atap berbahan aspal (bitumen) yang diperkuat serat d
 Selembar genteng aspal terdiri dari tiga bagian: inti serat kaca (fiberglass) yang membuatnya lentur, lapisan aspal yang membuatnya kedap air, dan butiran batu berlapis keramik di permukaan yang memberi warna dan melindungi aspal dari sinar matahari. Karena lentur, genteng aspal tidak digantung di reng seperti genteng tanah liat, tetapi dipaku di atas papan rata (multiplek atau GRC) yang dilapisi underlayer, yaitu lapis kedap air di bawah genteng.
 
 Produk yang sama dikenal dengan banyak nama: genteng bitumen, genteng aspal, atap aspal, sirap aspal, dan asphalt shingle. Sebutan sirap aslinya untuk kepingan kayu tipis penutup atap; genteng aspal disebut sirap aspal karena dipasang bersusun dengan cara yang mirip. Istilah "atap bitumen" sedikit lebih luas, karena juga dipakai untuk lembaran bitumen gelombang dan membran bitumen.
+
+## Komposisi bahan atap bitumen
+
+Selembar genteng aspal tersusun dari tiga bahan utama, yaitu inti serat kaca, aspal, dan butiran batu berlapis keramik, ditambah dua bahan pendukung: perekat dan film pelepas. Menurut ARMA, asosiasi pabrikan atap aspal Amerika, inti serat kaca dilapisi aspal berformula khusus, lalu permukaannya ditaburi butiran mineral tahan cuaca.
+
+<figure class="detail">
+<picture>
+<source media="(max-width: 47.99rem)" srcset="/gambar/artikel/komposisi-genteng-aspal-hp.jpg" width="760" height="1426" />
+<img src="/gambar/artikel/komposisi-genteng-aspal.jpg" width="1280" height="872" loading="lazy" decoding="async" alt="Potongan selembar genteng aspal yang diurai: butiran batu berlapis keramik di atas, aspal dengan inti anyaman serat kaca di tengah, perekat, dan film pelepas di bawah" />
+</picture>
+<figcaption>Isi selembar genteng aspal, tebal diperbesar. Bahan menurut ARMA serta data pabrik CTI dan Tegola; letak perekat berbeda tiap merek. Foto butiran: tekstur CTI CT3.</figcaption>
+</figure>
+
+| Lapisan | Bahan | Fungsinya |
+|---|---|---|
+| Butiran permukaan | Batu pecah berwarna berlapis keramik; Tegola memakai batu basal | Memberi warna dan menyerap sinar UV supaya aspal di bawahnya tidak cepat rusak |
+| Aspal | Aspal berformula khusus: CTI memakai aspal modifikasi SBS, Tegola aspal oksidasi | Membuat lembaran kedap air dan menjadi tempat butiran menempel |
+| Inti | Anyaman serat kaca (fiberglass) | Memperkuat lembaran dari dalam |
+| Perekat | Perekat aspal: self-adhesive pada CTI, titik perekat pada Tegola, thermal sealant pada Maxxi | Melunak oleh panas matahari dan menyatukan lembaran setelah terpasang |
+| Film pelepas | Plastik tipis; CTI menyebut HDPE | Mencegah lembaran saling menempel di dalam bundel |
+
+Dulu genteng aspal juga dibuat dengan inti serat organik, yaitu kertas daur ulang dan serat kayu yang direndam aspal. Menurut ARMA, genteng aspal di Amerika sekarang sebagian besar berinti serat kaca. Serat selulosa masih dipakai di lembaran bitumen gelombang, yang dibahas di bagian jenis di bawah.
+
+### Aspal SBS dan aspal oksidasi
+
+Jenis aspal paling sering dijadikan pembeda saat genteng aspal ditawarkan. Menurut ARMA, SBS (styrene-butadiene-styrene) membentuk jaringan polimer di dalam aspal, sehingga aspal bersifat seperti karet dan lebih tahan penuaan dan cuaca. CTI memakai aspal modifikasi SBS untuk semua serinya.
+
+Tegola, yang garansi pabriknya paling panjang di antara merek yang kami pasang, memakai aspal oksidasi (oxidized bitumen). Lembar data Tegola mencantumkan jumlah aspalnya: lebih dari 1.300 g/m² per lapis untuk seri Premium dan lebih dari 1.500 g/m² untuk Master. Jenis aspal hanya satu baris di lembar data; cara menilainya bersama berat, penguat, dan garansi ada di [cara memilih atap bitumen](/panduan/cara-memilih-atap-bitumen).
+
+### Bahan tiap merek yang kami pasang
+
+| Merek | Aspal | Penguat dan permukaan |
+|---|---|---|
+| CTI (semua seri) | Modifikasi SBS elastomer | Serat kaca, butiran batu berwarna |
+| Tegola (Premium, Master) | Aspal oksidasi | Serat kaca, butiran basal berlapis keramik |
+| Maxxi | Belum dirinci di halaman pabrik | Belum dirinci; disebut memakai thermal sealant |
+
+Victory dan Javabitumen belum menerbitkan lembar data bahan yang bisa kami rujuk. Lembar data Tegola juga menyatakan produknya bebas asbes, senyawa ter, dan bahan berbahaya lain. Perbandingan merek selengkapnya ada di [perbandingan merek atap bitumen](/panduan/perbandingan-merek-atap-bitumen).
 
 ## Jenis atap bitumen
 

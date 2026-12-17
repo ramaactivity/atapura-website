@@ -1613,3 +1613,20 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   klaim jumlah produk palsu di pasaran, dan catatan CTI bahwa garansi tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan
   (perlu dibahas dengan Rama dulu sebelum masuk konten).
 - Tautan masuk baru: ukuran & harga per lembar (bagian marketplace), perbandingan merek (garansi), 3-tab vs laminated (penutup).
+
+## 149 · 17 Desember 2026 · Bagian "Komposisi bahan atap bitumen" di artikel "atap bitumen adalah"
+- Pemicu: target 3 riset `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md`. "komposisi atap bitumen" di google.co.id
+  17 Des: pesaing #1 (±590 kata termasuk menu, 4 poin, tanpa tabel), artikel blog Maxxiroof #2, Onduline, atapomah.
+  Kita hanya punya satu paragraf. Tidak bikin artikel baru: bagian baru di `/panduan/atap-bitumen-adalah` (halaman induk,
+  6 tautan masuk) supaya tidak bersaing dengan diri sendiri; judul jadi "pengertian, bahan, jenis, harga, cara pasang".
+- Isi: diagram potongan selembar genteng (butiran, aspal dengan inti serat kaca, perekat, film pelepas; tekstur butiran
+  dari foto CTI CT3; dirender dari HTML → `public/gambar/artikel/komposisi-genteng-aspal{,-hp}.jpg`, sumber HTML tidak
+  disimpan), tabel lapisan-bahan-fungsi, inti organik vs serat kaca (ARMA), SBS menurut ARMA vs aspal oksidasi Tegola
+  (lembar data: >1.300 g/m² per lapis Premium, >1.500 g/m² Master), tabel bahan per merek, Tegola bebas asbes dan senyawa ter.
+- Blog Maxxiroof "Komposisi Material Atap Bitumen" TIDAK dipakai sebagai sumber bahan Maxxi: ditulis umum ("oxidized
+  bitumen atau SBS"), tidak menyebut bahan Maxxi sendiri, dan memuat klaim yang tak bersumber (butiran meredam suara hujan,
+  "100% waterproof"). Bahan Maxxi tetap "belum dirinci di halaman pabrik", sama dengan artikel perbandingan merek.
+- Sengaja TIDAK ditulis: pasir kuarsa di sisi bawah (hanya dari blog umum), letak perekat per merek (caption: "letak
+  perekat berbeda tiap merek"), arti angka uji daya lekat butiran Tegola EN 12039 "<1,5 g" (simpan untuk topik "pasir
+  rontok" setelah satuannya dipastikan).
+- Tautan masuk baru dengan teks "komposisi bahan atap bitumen" dari perbandingan merek (jangkar `#komposisi-bahan-atap-bitumen`).

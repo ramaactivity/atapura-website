@@ -62,7 +62,7 @@ Rinciannya ada di tabel-tabel berikut.
 | [Victory](/produk/victory) | Asal Amerika Serikat | Menunggu dokumen resmi |
 | [Javabitumen](/produk/javabitumen) | Asal Tiongkok | Dokumen resmi belum tersedia |
 
-Semua merek di atas adalah genteng aspal jenis shingle, yaitu lembaran kecil yang dipaku bertumpuk di atas papan alas.
+Semua merek di atas adalah genteng aspal jenis shingle, yaitu lembaran kecil yang dipaku bertumpuk di atas papan alas. Fungsi tiap lapis bahannya dijelaskan di [komposisi bahan atap bitumen](/panduan/atap-bitumen-adalah#komposisi-bahan-atap-bitumen).
 
 ## Ukuran lembar dan isi per bundel
 

@@ -52,8 +52,8 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
 2. ✅ **Membedakan atap bitumen bagus vs jelek / murah vs mahal / asli vs palsu** — `cara-memilih-atap-bitumen` diperkuat
    17 Des (DECISIONS 148): judul/jawaban/FAQ memuat frasa klaster, tabel label bundel vs data pabrik, jalur garansi resmi,
    cek sertifikat ke penerbit, cek fisik saat barang datang (ARMA). Nomor batch tidak ditulis (tanpa sumber pabrik).
-3. **Komposisi/bahan atap bitumen** — bagian baru di `atap-bitumen-adalah` (ARMA FAQ: serat kaca + aspal + butiran mineral;
-   CTI: aspal SBS; Tegola: aspal oksidasi, basal berlapis keramik). Sumber sudah ada di product-knowledge.
+3. ✅ **Komposisi/bahan atap bitumen** — bagian baru "Komposisi bahan atap bitumen" di `atap-bitumen-adalah`, 17 Des
+   (DECISIONS 149): diagram potongan, tabel lapisan-bahan-fungsi, SBS vs oksidasi, tabel bahan per merek.
 4. **Bocor bukan dari atap** — bagian atau artikel baru (rembes dinding, AC, pipa, embun). Perlu sumber primer.
 5. **Pasir genteng aspal rontok** — tahan sampai ada sumber primer bahwa sebagian butiran lepas setelah pemasangan itu wajar.
    Yang sudah bersumber: ARMA FAQ "excessive loss of the protective mineral granules" = tanda atap perlu diganti; menggosok
