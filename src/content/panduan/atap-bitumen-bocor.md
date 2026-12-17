@@ -74,7 +74,7 @@ Titik-titik rawan ini dijelaskan satu per satu di [nok, flashing, dan talang](/p
 
 **Papan alas yang basah saat dipasang.** Asosiasi produsen atap aspal Amerika (ARMA) mencatat genteng bergelombang paling sering disebabkan underlayer yang berkerut atau papan yang bergerak setelah menyerap air, misalnya karena kehujanan atau terkena embun sebelum ditutup. Bila gelombangnya mengikuti garis sambungan papan, sumbernya papan yang bergerak; bila acak, underlayer yang berkerut. Gelombang belum tentu bocor, tetapi menandakan lapisan di bawah genteng pernah basah.
 
-**Embun dari dalam rumah.** Uap air dari mandi, memasak, dan bernapas naik ke ruang bawah atap. ARMA mencatat satu keluarga berempat menghasilkan sekitar 7,5–15 liter uap air per hari. Bila uap itu tertahan di ruang bawah atap yang lebih dingin dari udaranya, ia bisa mengembun dan merusak papan, sehingga ventilasi ruang bawah atap tetap perlu. Gejalanya mirip bocor, tetapi muncul tanpa hujan.
+**Embun dari dalam rumah.** Uap air dari mandi, memasak, dan bernapas naik ke ruang bawah atap. ARMA mencatat satu keluarga berempat menghasilkan sekitar 7,5–15 liter uap air per hari. Bila uap itu tertahan di ruang bawah atap yang lebih dingin dari udaranya, ia bisa mengembun dan merusak papan, sehingga ventilasi ruang bawah atap tetap perlu. Gejalanya mirip bocor, tetapi muncul tanpa hujan. Cara membedakannya dari air AC dan pipa ada di [bocor bukan dari atap](/panduan/bocor-bukan-dari-atap).
 
 **Lubang baru.** Pemasangan antena, dudukan AC outdoor (bracket), atau panel surya sering membuat lubang di atap. Tanpa flashing di sekeliling lubang, air masuk di sana. ARMA memasukkan pemasangan flashing di lubang baru sebagai salah satu perbaikan yang bisa dikerjakan cepat.
 

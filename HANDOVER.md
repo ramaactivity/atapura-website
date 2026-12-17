@@ -50,11 +50,13 @@
   fisik saat genteng datang (ARMA). 3 tautan masuk baru. Live dicek 17 Des (deploy 41477c2); IndexNow 200 + Bing 4 URL.
 - ✅ Bagian "Komposisi bahan atap bitumen" di `/panduan/atap-bitumen-adalah` (17 Des, DECISIONS 149): diagram potongan
   `komposisi-genteng-aspal{,-hp}.jpg`, tabel lapisan & bahan per merek, SBS vs oksidasi; judul jadi "pengertian, bahan, …". Live dicek 17 Des (824dbed); IndexNow 200 + Bing 2 URL.
-- ⏳ Target berikutnya (urut, satu per sesi): "bocor bukan dari atap" → "pasir genteng aspal rontok" (tahan sampai ada
+- ✅ Artikel baru `/panduan/bocor-bukan-dari-atap` (17 Des, DECISIONS 150): diagnosis dari kapan air muncul; AC, pipa,
+  rembes dinding, embun; gambar potongan rumah tanpa kredit. 3 tautan masuk.
+- ⏳ Target berikutnya: "pasir genteng aspal rontok" (tahan sampai ada
   sumber primer; uji daya lekat butiran Tegola EN 12039 "<1,5 g" bisa jadi bahan setelah satuannya dipastikan).
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
   dipastikan posisi Atapura sebagai pemasang CTI sebelum ditulis di mana pun.
-- ⏳ Rama: request indexing di GSC (akun atapurakaryalestari) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
+- ✅ Rama sudah request indexing (17 Des) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. ⏳ Rama: request indexing `/panduan/bocor-bukan-dari-atap`. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
 - Catatan: kredit Magnific tinggal 4 (17 Des), bukan ±1.900 seperti catatan 14 Des; terisi ulang 19 Des.
 
 ## Terbaru (14 Desember 2026 malam) — kata kunci minim pesaing (DECISIONS 135)

@@ -39,6 +39,8 @@ Hujan pertama setelah kemarau, lalu ada tetesan di sudut kamar. Sebelum naik ke 
 
 Atap yang terlalu landai juga sering bocor saat hujan deras disertai angin, karena air terdorong naik ke celah sambungan. Untuk atap bitumen, cek [kemiringan minimalnya](/panduan/kemiringan-atap-bitumen-minimal).
 
+Kalau plafon atau dinding juga basah saat tidak hujan, sumbernya mungkin AC, pipa, atau lembap dari tanah. Cara membedakannya ada di [bocor bukan dari atap](/panduan/bocor-bukan-dari-atap).
+
 ## Cara menemukan titik bocornya
 
 1. **Tandai noda di plafon** dan foto saat hujan, supaya terlihat arah alirannya.

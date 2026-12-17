@@ -49,7 +49,7 @@ Taruh ember atau baskom di bawah tetesan. Kain di dasar ember meredam cipratan, 
 
 ### 4. Foto dan catat
 
-Rekam video titik tetesan dan foto noda di plafon. Tandai batas noda dengan pensil supaya besok terlihat apakah noda melebar. Catat jam mulai menetes dan apakah hujannya disertai angin. Catatan ini membantu tukang mempersempit bagian atap yang perlu diperiksa, sehingga pemeriksaan lebih cepat.
+Rekam video titik tetesan dan foto noda di plafon. Tandai batas noda dengan pensil supaya besok terlihat apakah noda melebar. Catat jam mulai menetes dan apakah hujannya disertai angin. Catatan ini membantu tukang mempersempit bagian atap yang perlu diperiksa, sehingga pemeriksaan lebih cepat. Kalau tetesan masih berlanjut lama setelah hujan berhenti, cek juga sumber lain di [bocor bukan dari atap](/panduan/bocor-bukan-dari-atap).
 
 ### 5. Kirim buktinya ke tukang
 

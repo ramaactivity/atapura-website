@@ -1630,3 +1630,25 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   perekat berbeda tiap merek"), arti angka uji daya lekat butiran Tegola EN 12039 "<1,5 g" (simpan untuk topik "pasir
   rontok" setelah satuannya dipastikan).
 - Tautan masuk baru dengan teks "komposisi bahan atap bitumen" dari perbandingan merek (jangkar `#komposisi-bahan-atap-bitumen`).
+
+## 150 · 17 Desember 2026 · Artikel "bocor bukan dari atap": membedakan sumber air dari waktu munculnya
+- Pemicu: target 4 riset `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md`. google.co.id 17 Des: "bocor bukan dari
+  atap" dipegang pesaing #1 (±560 kata termasuk menu, tanpa tabel; poinnya justru bagian atap: skylight, ventilasi,
+  talang, cerobong), lalu blog toko/IG/Parapuan dan situs AS terjemahan; "plafon bocor padahal tidak hujan" juga lemah
+  (skala8, blog aspal, Reddit, situs AS). Artikel baru `/panduan/bocor-bukan-dari-atap` (bukan bagian di artikel penyebab
+  bocor) karena niat pencarinya berbeda: ia mencurigai sumber selain atap.
+- Sudut: diagnosis dari KAPAN air muncul (tabel 6 pola), lalu AC, pipa, rembes dinding, embun, tanda bocor memang dari
+  atap, dan siapa yang dihubungi (teknisi AC, tukang ledeng, tukang bangunan; Atapura hanya atap, tanpa tambal bocor
+  terpisah untuk atap pemasang lain, sama dengan artikel penyebab bocor).
+- Sumber: panduan pemerintah Inggris "Damp and mould" (4 jenis lembap; embun = jenis paling umum; lembap naik dari tanah
+  sering salah didiagnosis, dipastikan dengan uji kimia), EPA WaterSense (uji meteran 2 jam), pusat bantuan LG Indonesia
+  (5 sebab AC menetes, filter dibersihkan minimal 2× sebulan), ARMA ventilasi (7,5–15 liter uap/hari).
+- Sengaja TIDAK ditulis: lapisan kedap air lantai kamar mandi sebagai penyebab (belum ada sumber primer), pompa air yang
+  menyala sendiri sebagai tanda bocor (sumber hanya blog/Scribd), istilah "trasram", persentase keluhan bocor yang ternyata
+  bukan dari atap (tidak ada data Atapura).
+- Gambar tanpa kredit (Magnific 4 kredit; foto stok juga berbayar 40–150 kredit): potongan rumah dua lantai dirender dari
+  HTML/SVG. Sampul = gambar tanpa tulisan, rumah di 62% kanan supaya tidak tertimpa judul di hero desktop
+  (`assets/gambar/artikel/bocor-bukan-dari-atap-3x2.jpg`); di isi = gambar + keterangan 4 nomor
+  (`public/gambar/artikel/sumber-air-bocor{,-hp}.jpg`). Pelajaran: diagram berlabel tidak cocok jadi sampul karena hero
+  desktop memudarkan sisi kiri gambar di belakang judul.
+- Tautan masuk: atap bocor saat hujan (penyebab), atap bitumen bocor (paragraf embun), 24 jam pertama (catatan tetesan).

@@ -54,7 +54,8 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
    cek sertifikat ke penerbit, cek fisik saat barang datang (ARMA). Nomor batch tidak ditulis (tanpa sumber pabrik).
 3. ✅ **Komposisi/bahan atap bitumen** — bagian baru "Komposisi bahan atap bitumen" di `atap-bitumen-adalah`, 17 Des
    (DECISIONS 149): diagram potongan, tabel lapisan-bahan-fungsi, SBS vs oksidasi, tabel bahan per merek.
-4. **Bocor bukan dari atap** — bagian atau artikel baru (rembes dinding, AC, pipa, embun). Perlu sumber primer.
+4. ✅ **Bocor bukan dari atap** — artikel baru `/panduan/bocor-bukan-dari-atap`, 17 Des (DECISIONS 150): tabel "kapan air
+   muncul", AC (LG Indonesia), uji meteran (EPA), 4 jenis lembap (pemerintah Inggris), embun (ARMA), gambar potongan rumah.
 5. **Pasir genteng aspal rontok** — tahan sampai ada sumber primer bahwa sebagian butiran lepas setelah pemasangan itu wajar.
    Yang sudah bersumber: ARMA FAQ "excessive loss of the protective mineral granules" = tanda atap perlu diganti; menggosok
    dan semprotan bertekanan tinggi melepas butiran.
