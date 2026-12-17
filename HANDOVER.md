@@ -49,7 +49,7 @@
   dan asli", bagian asli vs palsu (label bundel vs data pabrik, garansi jalur resmi, sertifikat dicek ke penerbit) dan cek
   fisik saat genteng datang (ARMA). 3 tautan masuk baru. Live dicek 17 Des (deploy 41477c2); IndexNow 200 + Bing 4 URL.
 - ✅ Bagian "Komposisi bahan atap bitumen" di `/panduan/atap-bitumen-adalah` (17 Des, DECISIONS 149): diagram potongan
-  `komposisi-genteng-aspal{,-hp}.jpg`, tabel lapisan & bahan per merek, SBS vs oksidasi; judul jadi "pengertian, bahan, …".
+  `komposisi-genteng-aspal{,-hp}.jpg`, tabel lapisan & bahan per merek, SBS vs oksidasi; judul jadi "pengertian, bahan, …". Live dicek 17 Des (824dbed); IndexNow 200 + Bing 2 URL.
 - ⏳ Target berikutnya (urut, satu per sesi): "bocor bukan dari atap" → "pasir genteng aspal rontok" (tahan sampai ada
   sumber primer; uji daya lekat butiran Tegola EN 12039 "<1,5 g" bisa jadi bahan setelah satuannya dipastikan).
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
