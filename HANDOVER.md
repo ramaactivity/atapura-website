@@ -44,7 +44,7 @@
 ## Terbaru (17 Desember 2026) — saingi artikel andalan pesaing (DECISIONS 147)
 - Riset: `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md` (sitemap 11 pesaing, 19 SERP via Chrome, tanpa captcha).
   Dokter Atap #1 di 7/19 kata kunci dengan artikel tipis (±600–800 kata, tanpa tabel); atapura.com belum masuk 9 besar.
-- ✅ Artikel baru `/panduan/genteng-aspal-3-tab-vs-laminated` (tayang 17 Des, 3 tautan masuk, sampul & diagram tanpa Magnific).
+- ✅ Artikel baru `/panduan/genteng-aspal-3-tab-vs-laminated` (tayang 17 Des, 3 tautan masuk, sampul & diagram tanpa Magnific). Live dicek 17 Des (200, sitemap, llms.txt); IndexNow 200 + Bing API 4 URL terkirim.
 - ⏳ Target berikutnya (urut, satu per sesi): perkuat `cara-memilih-atap-bitumen` untuk "bagus vs jelek / murah vs mahal /
   asli vs palsu" (cari dulu cara cek keaslian dari pabrik) → bagian "komposisi bahan" di `atap-bitumen-adalah` →
   "bocor bukan dari atap" → "pasir genteng aspal rontok" (tahan sampai ada sumber primer).
