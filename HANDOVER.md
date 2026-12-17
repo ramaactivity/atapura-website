@@ -57,7 +57,7 @@
   setelah tahun pertama. Dicatat di product-knowledge klaim 8 + riset SERP target 5.
 - ✅ Artikel baru `/panduan/pasir-genteng-aspal-rontok` (17 Des, DECISIONS 151): tabel kapan wajar/kapan diperiksa,
   botak vs belang (gambar 3 panel dari tekstur butiran), yang mempercepat rontok, anjuran untuk pemasang. 3 tautan masuk.
-  Semua 5 target riset SERP 17 Des selesai.
+  Semua 5 target riset SERP 17 Des selesai. Live dicek 17 Des (c148af1); IndexNow 200 + Bing 4 URL.
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
   dipastikan posisi Atapura sebagai pemasang CTI sebelum ditulis di mana pun.
 - ✅ Rama sudah request indexing (17 Des) untuk 3-tab-vs-laminated, cara-memilih-atap-bitumen, dan atap-bitumen-adalah. ✅ Rama request indexing `/panduan/bocor-bukan-dari-atap` (17 Des). ⏳ Rama: request indexing `/panduan/pasir-genteng-aspal-rontok`. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
