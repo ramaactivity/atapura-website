@@ -51,7 +51,7 @@
 - ✅ Bagian "Komposisi bahan atap bitumen" di `/panduan/atap-bitumen-adalah` (17 Des, DECISIONS 149): diagram potongan
   `komposisi-genteng-aspal{,-hp}.jpg`, tabel lapisan & bahan per merek, SBS vs oksidasi; judul jadi "pengertian, bahan, …". Live dicek 17 Des (824dbed); IndexNow 200 + Bing 2 URL.
 - ✅ Artikel baru `/panduan/bocor-bukan-dari-atap` (17 Des, DECISIONS 150): diagnosis dari kapan air muncul; AC, pipa,
-  rembes dinding, embun; gambar potongan rumah tanpa kredit. 3 tautan masuk.
+  rembes dinding, embun; gambar potongan rumah tanpa kredit. 3 tautan masuk. Live dicek 17 Des (77ccee4); IndexNow 200 + Bing 4 URL.
 - ⏳ Target berikutnya: "pasir genteng aspal rontok" (tahan sampai ada
   sumber primer; uji daya lekat butiran Tegola EN 12039 "<1,5 g" bisa jadi bahan setelah satuannya dipastikan).
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
