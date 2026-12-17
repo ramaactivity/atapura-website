@@ -47,7 +47,7 @@
 - ✅ Artikel baru `/panduan/genteng-aspal-3-tab-vs-laminated` (tayang 17 Des, 3 tautan masuk, sampul & diagram tanpa Magnific). Live dicek 17 Des (200, sitemap, llms.txt); IndexNow 200 + Bing API 4 URL terkirim.
 - ✅ `/panduan/cara-memilih-atap-bitumen` diperkuat 17 Des (DECISIONS 148): judul baru "cara membedakan yang bagus, murah,
   dan asli", bagian asli vs palsu (label bundel vs data pabrik, garansi jalur resmi, sertifikat dicek ke penerbit) dan cek
-  fisik saat genteng datang (ARMA). 3 tautan masuk baru.
+  fisik saat genteng datang (ARMA). 3 tautan masuk baru. Live dicek 17 Des (deploy 41477c2); IndexNow 200 + Bing 4 URL.
 - ⏳ Target berikutnya (urut, satu per sesi): bagian "komposisi bahan" di `atap-bitumen-adalah` → "bocor bukan dari atap" →
   "pasir genteng aspal rontok" (tahan sampai ada sumber primer).
 - ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
