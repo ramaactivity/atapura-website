@@ -45,10 +45,14 @@
 - Riset: `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md` (sitemap 11 pesaing, 19 SERP via Chrome, tanpa captcha).
   Dokter Atap #1 di 7/19 kata kunci dengan artikel tipis (±600–800 kata, tanpa tabel); atapura.com belum masuk 9 besar.
 - ✅ Artikel baru `/panduan/genteng-aspal-3-tab-vs-laminated` (tayang 17 Des, 3 tautan masuk, sampul & diagram tanpa Magnific). Live dicek 17 Des (200, sitemap, llms.txt); IndexNow 200 + Bing API 4 URL terkirim.
-- ⏳ Target berikutnya (urut, satu per sesi): perkuat `cara-memilih-atap-bitumen` untuk "bagus vs jelek / murah vs mahal /
-  asli vs palsu" (cari dulu cara cek keaslian dari pabrik) → bagian "komposisi bahan" di `atap-bitumen-adalah` →
-  "bocor bukan dari atap" → "pasir genteng aspal rontok" (tahan sampai ada sumber primer).
-- ⏳ Rama: request indexing URL baru di GSC (akun atapurakaryalestari). Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
+- ✅ `/panduan/cara-memilih-atap-bitumen` diperkuat 17 Des (DECISIONS 148): judul baru "cara membedakan yang bagus, murah,
+  dan asli", bagian asli vs palsu (label bundel vs data pabrik, garansi jalur resmi, sertifikat dicek ke penerbit) dan cek
+  fisik saat genteng datang (ARMA). 3 tautan masuk baru.
+- ⏳ Target berikutnya (urut, satu per sesi): bagian "komposisi bahan" di `atap-bitumen-adalah` → "bocor bukan dari atap" →
+  "pasir genteng aspal rontok" (tahan sampai ada sumber primer).
+- ❓ Untuk Rama: CTI menulis garansinya tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan. Belum masuk konten; perlu
+  dipastikan posisi Atapura sebagai pemasang CTI sebelum ditulis di mana pun.
+- ⏳ Rama: request indexing di GSC (akun atapurakaryalestari) untuk 3-tab-vs-laminated dan cara-memilih-atap-bitumen. Cek ulang SERP "genteng aspal 3 tab vs architectural" ±31 Des.
 - Catatan: kredit Magnific tinggal 4 (17 Des), bukan ±1.900 seperti catatan 14 Des; terisi ulang 19 Des.
 
 ## Terbaru (14 Desember 2026 malam) — kata kunci minim pesaing (DECISIONS 135)

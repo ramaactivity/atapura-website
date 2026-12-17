@@ -100,7 +100,7 @@ Ketebalan juga membedakan tampilan. Maxxiroof satu lapis setebal 2,66 mm dengan 
 
 "Bertahap" pada Tegola berarti perlindungannya berubah seiring waktu. Pada 5–10 tahun pertama, pabrik mengganti lembar cacat dan membantu biaya pasang. Setelah itu, bentuknya potongan harga untuk material baru. Syaratnya pemasangan sesuai manual pabrik dengan aksesori asli.
 
-Garansi pabrik menanggung cacat produk dan diklaim ke pabrik masing-masing merek. Kebocoran akibat pemasangan masuk garansi pemasangan tertulis 5 tahun dari Atapura, apa pun mereknya.
+Garansi pabrik menanggung cacat produk dan diklaim ke pabrik masing-masing merek. Kebocoran akibat pemasangan masuk garansi pemasangan tertulis 5 tahun dari Atapura, apa pun mereknya. Cara membaca syarat garansi pabrik dan mengecek sertifikat ke penerbitnya ada di [cara memilih atap bitumen](/panduan/cara-memilih-atap-bitumen).
 
 ## Harga per m² di Jabodetabek
 

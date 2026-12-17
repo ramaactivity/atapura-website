@@ -49,9 +49,9 @@ atapura.com tidak masuk 9 besar di satu pun dari 19 kata kunci.
 1. ✅ **3-tab vs laminated (architectural)** — `/panduan/genteng-aspal-3-tab-vs-laminated`, tayang 17 Des (DECISIONS 147).
    Pembeda: tabel data pabrik Maxxiroof vs Promaxxi, selisih harga per merek dari Ops (Maxxi Rp0, Tegola +Rp84,5 rb,
    Victory +Rp100 rb per m²), contoh atap 100 m², berat & rangka, kemiringan Tegola Master 19°, diagram potongan.
-2. **Membedakan atap bitumen bagus vs jelek / murah vs mahal / asli vs palsu** — perkuat `cara-memilih-atap-bitumen`
-   (judul/subjudul memuat frasa itu + cara cek label, nomor batch, sertifikat pabrik). Butuh sumber: cara cek keaslian dari
-   pabrik merek kita (Maxxi/CTI/Tegola) — belum dicari.
+2. ✅ **Membedakan atap bitumen bagus vs jelek / murah vs mahal / asli vs palsu** — `cara-memilih-atap-bitumen` diperkuat
+   17 Des (DECISIONS 148): judul/jawaban/FAQ memuat frasa klaster, tabel label bundel vs data pabrik, jalur garansi resmi,
+   cek sertifikat ke penerbit, cek fisik saat barang datang (ARMA). Nomor batch tidak ditulis (tanpa sumber pabrik).
 3. **Komposisi/bahan atap bitumen** — bagian baru di `atap-bitumen-adalah` (ARMA FAQ: serat kaca + aspal + butiran mineral;
    CTI: aspal SBS; Tegola: aspal oksidasi, basal berlapis keramik). Sumber sudah ada di product-knowledge.
 4. **Bocor bukan dari atap** — bagian atau artikel baru (rembes dinding, AC, pipa, embun). Perlu sumber primer.

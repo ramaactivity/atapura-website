@@ -144,4 +144,4 @@ Kalau yang Anda cari kesan berlapisnya, ada seri satu lapis yang meniru efek itu
 | Kesan berbayang tanpa harga laminated | Victory Two Tone (3-tab dua nada) |
 | Tekstur paling dalam | Tegola Master, Victory Legend |
 
-Kalau Anda memilih Maxxi, selisihnya tinggal soal warna dan bobot, karena harga per m² sama. Di merek lain, laminated menambah Rp84,5–100 rb per m² genteng. Perbandingan semua merek, termasuk garansi dan batas kemiringan, ada di [perbandingan merek atap bitumen](/panduan/perbandingan-merek-atap-bitumen).
+Kalau Anda memilih Maxxi, selisihnya tinggal soal warna dan bobot, karena harga per m² sama. Di merek lain, laminated menambah Rp84,5–100 rb per m² genteng. Perbandingan semua merek, termasuk garansi dan batas kemiringan, ada di [perbandingan merek atap bitumen](/panduan/perbandingan-merek-atap-bitumen), dan cara memastikan genteng yang datang sesuai pesanan di [cara memilih atap bitumen](/panduan/cara-memilih-atap-bitumen).

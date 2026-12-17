@@ -1594,3 +1594,22 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
 - Judul artikel: kata bertanda hubung tidak lagi dipecah di akhir baris (`.ar-utuh`, Artikel.astro); Inter subset situs
   tidak punya U+2011.
 - Ditahan: "pasir genteng aspal rontok" (SERP lemah, tetapi klaim "rontok wajar" belum ada sumber primer).
+
+## 148 · 17 Desember 2026 · "Cara memilih atap bitumen" diperkuat untuk klaster bagus/jelek, murah/mahal, asli/palsu
+- Pemicu: target 2 riset `docs/riset/serp-artikel-andalan-pesaing-2026-12-17.md`. Klaster "cara membedakan atap bitumen
+  baik dan buruk / murah dan mahal / asli dan palsu" dipegang pesaing dengan 3 slot halaman 1 + Tegola Indonesia 1 slot;
+  artikel kita hanya menjawab sebagian. URL tetap `/panduan/cara-memilih-atap-bitumen` (tidak bikin artikel baru supaya
+  tidak bersaing dengan diri sendiri).
+- Judul baru "Memilih atap bitumen: cara membedakan yang bagus, murah, dan asli"; ringkasan, kotak jawaban, dan 2 FAQ
+  pertama memuat frasa klaster itu.
+- Bagian baru "Cara membedakan atap bitumen asli dan palsu": (1) label bundel dicocokkan dengan isi/berat dari halaman produk
+  pabrik (tabel Maxxiroof, Promaxxi, CTI CT3/CT6, Tegola Premium Rectangular/Master); (2) bukti garansi dari jalur resmi
+  (Maxxi: kartu garansi tertulis dari distributor resmi + daftar cabang; Tegola: garansi terdaftar dengan syarat penyimpanan &
+  pemasangan; CTI: garansi produk 30 tahun); (3) sertifikat dicek ke penerbit (IAF CertSearch; ISO 9001 = sistem manajemen,
+  bukan uji produk; klaim uji produk → minta laporan lab; DoP Tegola).
+- Bagian baru "Cek fisik saat genteng datang" dari panduan penyimpanan ARMA (bundel bertumpuk & panas → berubah bentuk,
+  film pelepas, perekat lengket di panas, rekatan dua lapis) + butiran hilang berlebihan sebagai tanda menurut ARMA.
+- Sengaja TIDAK ditulis: "nomor batch/kode produksi" (tidak ada sumber pabrik merek kita yang menjelaskan cara membacanya),
+  klaim jumlah produk palsu di pasaran, dan catatan CTI bahwa garansi tidak menanggung kesalahan pemasangan di luar CTI atau pemasangan oleh perorangan
+  (perlu dibahas dengan Rama dulu sebelum masuk konten).
+- Tautan masuk baru: ukuran & harga per lembar (bagian marketplace), perbandingan merek (garansi), 3-tab vs laminated (penutup).

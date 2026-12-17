@@ -111,7 +111,7 @@ Starter (lajur dasar di tepi bawah atap) dan nok (penutup puncak atap, dibuat da
  Rumus dan jumlah papan alas, underlayer, flashing, dan paku untuk atap 100 m² ada di [cara menghitung kebutuhan atap bitumen](/hitung#kebutuhan).
 ## Membandingkan dengan harga di marketplace
 
-Sebelum membandingkan, tanyakan empat hal ke penjual: seri apa, isi berapa lembar per bundel atau pack, menutup berapa m², dan apakah sudah termasuk ongkos kirim. Bagi harganya dengan luas tutup untuk mendapat harga per m². Harga per lembar yang lebih rendah bisa berarti lembarnya lebih sempit atau isinya lebih sedikit. Penawaran kontraktor per m² biasanya sudah memuat papan alas, underlayer, dan jasa pasang, jadi bandingkan dengan harga terpasang, bukan harga genteng saja.
+Sebelum membandingkan, tanyakan empat hal ke penjual: seri apa, isi berapa lembar per bundel atau pack, menutup berapa m², dan apakah sudah termasuk ongkos kirim. Bagi harganya dengan luas tutup untuk mendapat harga per m². Harga per lembar yang lebih rendah bisa berarti lembarnya lebih sempit atau isinya lebih sedikit. Cara mencocokkan label bundel dengan data pabrik, sekaligus memastikan barangnya asli, ada di [cara memilih atap bitumen](/panduan/cara-memilih-atap-bitumen). Penawaran kontraktor per m² biasanya sudah memuat papan alas, underlayer, dan jasa pasang, jadi bandingkan dengan harga terpasang, bukan harga genteng saja.
 
 ## Harga genteng saja vs harga terpasang
 
