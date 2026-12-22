@@ -1,7 +1,7 @@
 # Handover
 
 - **22 Des 2026 — cek halaman belum diindeks (DECISIONS 154)**: 90/93 diindeks. Artikel angin (terbit hari ini) sudah diindeks tapi
-  yatim → 4 tautan masuk; artikel plafon ditolak indeks → 2 tautan masuk. ⏳ ±5 Jan cek ulang plafon; masih ditolak = gabung ke
+  yatim → 4 tautan masuk; artikel plafon ditolak indeks → 2 tautan masuk. ✅ Rama request indexing plafon (22 Des). ⏳ ±5 Jan cek ulang plafon; masih ditolak = gabung ke
   ganti-atap-rumah-izin-lama-tanpa-pindah.
 
 - **22 Des 2026 — pilar atap-bitumen-adalah digabung ke artikel jenis (DECISIONS 153)**: Google menolak pilar (rangkuman, kembar dengan
