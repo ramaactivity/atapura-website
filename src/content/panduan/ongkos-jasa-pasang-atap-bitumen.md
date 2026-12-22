@@ -84,7 +84,7 @@ Angka final di rentang Rp70–120 ribu kami tulis setelah survey, karena faktor-
 ## Yang tidak termasuk dalam harga jasa
 
 - **Rangka baru.** Bila rangka lama lapuk atau melendut, rangka baja ringan dihitung per m² terpasang. Pilihan mereknya ada di [rangka baja ringan](/produk/rangka-baja-ringan).
-- **Bongkar atap lama.** Dihitung saat survey, karena bahan dan kondisi atap lama berbeda-beda. Seluruh tahapan renovasi atap, dari bongkar sampai serah terima, ada di [jasa ganti atap rumah](/panduan/jasa-ganti-atap-rumah).
+- **Bongkar atap lama.** Dihitung saat survey, karena bahan dan kondisi atap lama berbeda-beda. Seluruh tahapan renovasi atap, dari bongkar sampai serah terima, ada di [jasa ganti atap rumah](/panduan/jasa-ganti-atap-rumah). Plafon tetap terpasang; yang dibongkar dan yang dipakai lagi dirinci di [ganti atap tanpa bongkar plafon](/panduan/ganti-atap-tanpa-bongkar-plafon).
 - **Scaffolding.**
 - **Talang, plafon, dan perbaikan dinding.** Di luar pekerjaan atap.
 - **Lokasi di luar Jabodetabek.** Transport tukang, tempat tinggal tukang bila tidak bisa menginap di proyek, dan ongkos kirim material dihitung bersama admin.

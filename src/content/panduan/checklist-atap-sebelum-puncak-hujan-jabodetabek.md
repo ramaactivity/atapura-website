@@ -67,7 +67,7 @@ Foto setiap temuan dari posisi yang sama, lalu bandingkan setelah hujan berikutn
 
 Atap bitumen (genteng aspal) punya beberapa titik periksa yang berbeda dari genteng beton.
 
-**Lembar yang baru dipasang.** Genteng aspal merekat ke lembar di bawahnya lewat lem dari pabrik yang aktif oleh panas matahari. Asosiasi pabrikan atap aspal AS (ARMA) menyebut genteng rentan terhadap angin sampai lem itu merekat. Atap yang dipasang di akhir musim kemarau biasanya sudah merekat. Atap yang dipasang saat mendung berhari-hari layak dicek setelah angin kencang pertama.
+**Lembar yang baru dipasang.** Genteng aspal merekat ke lembar di bawahnya lewat lem dari pabrik yang aktif oleh panas matahari. Asosiasi pabrikan atap aspal AS (ARMA) menyebut genteng [rentan terhadap angin](/panduan/genteng-aspal-terangkat-angin) sampai lem itu merekat. Atap yang dipasang di akhir musim kemarau biasanya sudah merekat. Atap yang dipasang saat mendung berhari-hari layak dicek setelah angin kencang pertama.
 
 **Paku dan flashing keliling.** Panduan pemasangan CTI memakai 4 paku per lembar untuk kondisi umum dan 6 paku atau lebih untuk daerah berangin kencang, serta flashing di sekeliling tepi atap. Lembar yang bergeser atau flashing tepi yang lepas biasanya terlihat dari bawah sebagai garis yang tidak rata.
 

@@ -1713,3 +1713,13 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
   Ops tidak menampilkan pilar sebagai "rencana" (Ops menghapus sendiri slug yang hilang dari kiriman, route `/api/publik/artikel`).
 - Pelajaran: jangan bikin halaman "induk" yang hanya merangkum artikel yang sudah ada selama domain belum punya otoritas; perkuat
   halaman yang sudah dipilih Google.
+
+## 154 · 22 Desember 2026 · Cek halaman yang belum diindeks: 2 artikel diberi tautan masuk (Rama: "cek lagi halaman lain yang belum diindeks")
+- Cek indeks harian 22 Des (93 URL sitemap): 90 diindeks. Belum: pilar atap-bitumen-adalah (sudah digabung, DECISIONS 153),
+  `genteng-aspal-terangkat-angin` (terbit 22 Des; inspeksi langsung siang itu sudah "Submitted and indexed", tapi 0 tautan masuk dari
+  artikel lain), dan `ganti-atap-tanpa-bongkar-plafon` (terbit 14 Des, "Crawled – currently not indexed", 3 tautan masuk).
+- Tindakan: tautan kontekstual dari kalimat yang memang membahasnya. Angin ← atap-bitumen-bocor, kesalahan-pemasangan, checklist puncak
+  hujan, perawatan. Plafon ← ongkos-jasa-pasang (butir bongkar atap lama), tahan-berapa-lama (bagian tanda perlu diganti).
+- Plafon TIDAK digabung dulu: baru 8 hari, tidak ada artikel lain yang dipilih Google untuk kata "plafon" (beda dengan pilar), dan
+  sudutnya (apa yang dibongkar/tidak, kenapa tidak ditumpuk) belum ada di artikel lain. Cek lagi ±5 Januari; bila masih ditolak,
+  kandidat gabung ke `ganti-atap-rumah-izin-lama-tanpa-pindah`.

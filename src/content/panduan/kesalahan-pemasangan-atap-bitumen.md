@@ -63,7 +63,7 @@ Air masuk lewat titik tempat bidang atap terputus, bukan lewat permukaan genteng
 1. **Flashing di pertemuan dinding.** Celah antara atap dan dinding yang lebih tinggi tidak bisa ditutup genteng saja. Detailnya di [nok, flashing, dan talang](/panduan/nok-flashing-talang-atap-bitumen).
 2. **Sambungan underlayer.** Underlayer adalah lapis cadangan yang menahan air yang lolos dari genteng; sambungan yang kurang menumpuk membuatnya tidak bekerja. Jenis dan tebalnya di [underlayer atap bitumen](/panduan/underlayer-atap-bitumen).
 3. **Jurai dalam** (lembah tempat dua bidang atap bertemu). Lembah ini menampung air dari dua bidang atap sekaligus, dan CTI memakai paku minimal 200 mm dari garis jurai pada cara anyam.
-4. **Paku.** Paku di luar posisinya atau yang miring membuka jalan air dan membuat genteng mudah terangkat angin, terutama sebelum lem perekat bawaan pabrik aktif oleh panas matahari.
+4. **Paku.** Paku di luar posisinya atau yang miring membuka jalan air dan membuat genteng [mudah terangkat angin](/panduan/genteng-aspal-terangkat-angin), terutama sebelum lem perekat bawaan pabrik aktif oleh panas matahari.
 
 ## Cara mengenali kesalahan pasang dari halaman, saat atap masih baru
 

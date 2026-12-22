@@ -73,7 +73,7 @@ Titik rawan di sekitar talang dan flashing (lembar penutup sambungan di pertemua
 
 ## Cara membersihkan lumut dan noda gelap
 
-Noda dan garis-garis kehitaman di atap biasanya alga. Menurut ARMA, tidak ada bukti ilmiah bahwa alga merusak genteng aspal; dampaknya pada tampilan. Lumut berbeda: lumut bisa mengangkat tepi bawah genteng sehingga lebih mudah terangkat angin, membuat air mengalir ke samping di bawah genteng, dan bahkan menyebabkan bocor.
+Noda dan garis-garis kehitaman di atap biasanya alga. Menurut ARMA, tidak ada bukti ilmiah bahwa alga merusak genteng aspal; dampaknya pada tampilan. Lumut berbeda: lumut bisa mengangkat tepi bawah genteng sehingga lebih [mudah terangkat angin](/panduan/genteng-aspal-terangkat-angin), membuat air mengalir ke samping di bawah genteng, dan bahkan menyebabkan bocor.
 
 Cara membersihkan yang disarankan ARMA:
 

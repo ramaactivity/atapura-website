@@ -71,7 +71,7 @@ Asosiasi pabrikan atap aspal AS (ARMA) memberi dua patokan:
 | Atap berumur lebih dari 20 tahun | Sudah layak dipertimbangkan untuk diganti, terutama bila mulai sering diperbaiki |
 | Butiran batu banyak rontok dan permukaan aspal mulai terlihat | Lapisan pelindung dari sinar matahari sudah menipis |
 
-Jangan buru-buru menyimpulkan dari pasir di talang. Pada tahun pertama, butiran yang lepas umumnya kelebihan dari pabrik, bukan tanda rusak ([cara membedakannya](/panduan/pasir-genteng-aspal-rontok)). Rembesan di plafon juga belum tentu dari genteng: periksa dulu [penyebab atap bocor](/panduan/atap-bocor-penyebab-dan-cara-mengatasi) sebelum memutuskan ganti atap.
+Jangan buru-buru menyimpulkan dari pasir di talang. Pada tahun pertama, butiran yang lepas umumnya kelebihan dari pabrik, bukan tanda rusak ([cara membedakannya](/panduan/pasir-genteng-aspal-rontok)). Rembesan di plafon juga belum tentu dari genteng: periksa dulu [penyebab atap bocor](/panduan/atap-bocor-penyebab-dan-cara-mengatasi) sebelum memutuskan ganti atap. Kalau memang harus diganti, plafon tidak ikut dibongkar: [ganti atap tanpa bongkar plafon](/panduan/ganti-atap-tanpa-bongkar-plafon).
 
 ## Jadwal perawatan sederhana
 

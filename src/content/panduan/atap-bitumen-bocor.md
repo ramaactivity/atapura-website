@@ -70,7 +70,7 @@ Titik-titik rawan ini dijelaskan satu per satu di [nok, flashing, dan talang](/p
 
 **Jurai dalam.** Air dari dua bidang atap berkumpul di lembah ini. Panduan CTI memasang lembar di jurai secara anyam atau dipotong 50 mm dari garis jurai, dengan paku minimal 200 mm dari garis jurai.
 
-**Lem perekat yang belum bekerja.** Setiap baris genteng merekat ke baris di bawahnya lewat lem bawaan pabrik yang aktif oleh panas dan sinar matahari. Menurut ARMA, sebelum lem itu merekat, genteng masih rentan terangkat angin. Untuk daerah berangin kencang, panduan CTI meminta 6 paku per lembar atau lebih (normalnya 4) dan menyarankan sealant tambahan.
+**Lem perekat yang belum bekerja.** Setiap baris genteng merekat ke baris di bawahnya lewat lem bawaan pabrik yang aktif oleh panas dan sinar matahari. Menurut ARMA, sebelum lem itu merekat, genteng masih [rentan terangkat angin](/panduan/genteng-aspal-terangkat-angin). Untuk daerah berangin kencang, panduan CTI meminta 6 paku per lembar atau lebih (normalnya 4) dan menyarankan sealant tambahan.
 
 **Papan alas yang basah saat dipasang.** Asosiasi produsen atap aspal Amerika (ARMA) mencatat genteng bergelombang paling sering disebabkan underlayer yang berkerut atau papan yang bergerak setelah menyerap air, misalnya karena kehujanan atau terkena embun sebelum ditutup. Bila gelombangnya mengikuti garis sambungan papan, sumbernya papan yang bergerak; bila acak, underlayer yang berkerut. Gelombang belum tentu bocor, tetapi menandakan lapisan di bawah genteng pernah basah.
 
