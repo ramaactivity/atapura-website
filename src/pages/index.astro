@@ -84,7 +84,7 @@ const tanya: { q: string; p: string[]; kelompok?: { judul: string; baris: Baris[
       ] },
       { judul: 'Rangka baja ringan baru, bila perlu (material, aksesoris, dan jasa)', baris: [['K-Steel, Hi-Steel, atau Taso', rb(rentangRangka)]] },
     ],
-    p2: ['<b>Harga final</b> kami tulis setelah survey dan pengukuran luas.'],
+    p2: ['<b>Harga final</b> kami tulis setelah survey dan pengukuran luas. Rincian isinya ada di <a href="/panduan/harga-atap-bitumen-per-m2">harga atap bitumen per m²</a>.'],
   },
   {
     q: 'Bisa beli material saja atau jasa pasang saja?',
@@ -97,7 +97,7 @@ const tanya: { q: string; p: string[]; kelompok?: { judul: string; baris: Baris[
     q: 'Apakah atap bitumen cocok untuk bangunan saya?',
     p: ['Atap bitumen cocok untuk <b>atap miring</b> dengan rangka kayu atau baja ringan, karena bobotnya jauh lebih ringan dari genteng beton atau keramik. Batas kemiringan minimalnya mengikuti pabrik:'],
     visual: 'sudut',
-    p2: ['Kalau atap Anda lebih landai dari itu, kami sarankan material lain dan kami jelaskan alasannya saat survey.'],
+    p2: ['Kalau atap Anda lebih landai dari itu, kami sarankan material lain dan kami jelaskan alasannya saat survey. Batas per merek dan cara mengukurnya ada di <a href="/panduan/kemiringan-atap-bitumen-minimal">kemiringan atap bitumen</a>.'],
     skema: 'Atap bitumen cocok untuk atap miring dengan rangka kayu atau baja ringan, karena bobotnya jauh lebih ringan dari genteng beton atau keramik. Batas kemiringannya mengikuti pabrik: Maxxi mulai 15 derajat, Tegola 14 derajat untuk pemasangan paku biasa, dan CTI mulai 10 derajat dengan cara pasang khusus. Kalau atap Anda lebih landai dari itu, kami sarankan material lain dan kami jelaskan alasannya saat survey.',
   },
   {
@@ -111,7 +111,7 @@ const tanya: { q: string; p: string[]; kelompok?: { judul: string; baris: Baris[
     q: 'Garansinya seperti apa?',
     p: ['Ada dua garansi terpisah:'],
     visual: 'garansi',
-    p2: ['Klaim cukup lewat WhatsApp dengan foto; tim memeriksa paling lambat <b>3 hari kerja</b>.'],
+    p2: ['Klaim cukup lewat WhatsApp dengan foto; tim memeriksa paling lambat <b>3 hari kerja</b>.', 'Umur atap dan cara merawatnya ada di <a href="/panduan/atap-bitumen-tahan-berapa-lama">atap bitumen tahan berapa lama</a>.'],
     skema: `Ada dua garansi terpisah. Garansi pabrik menanggung material genteng sesuai dokumen resmi tiap merek. Garansi pemasangan dari Atapura berlaku ${bisnis.garansiPemasanganTahun} tahun sejak serah terima, menanggung kebocoran dan kesalahan pasang, termasuk material dan jasa perbaikannya. Klaim cukup lewat WhatsApp dengan foto; tim memeriksa paling lambat 3 hari kerja.`,
   },
   {
@@ -133,6 +133,7 @@ const tanya: { q: string; p: string[]; kelompok?: { judul: string; baris: Baris[
     p: [
       'Keempatnya sebutan untuk <b>produk yang sama</b>: lembaran fiberglass berlapis aspal dengan butiran batu di permukaannya.',
       `Shingle adalah istilah Inggrisnya, sirap aspal sebutan lama, dan di toko bangunan lebih sering disebut genteng aspal. Atapura memasang ${bisnis.merek.length} merek: ${bisnis.merek.slice(0, -1).join(', ')}, dan ${bisnis.merek.at(-1)}.`,
+      'Bahan, jenis, dan cara pasangnya dijelaskan di <a href="/panduan/atap-bitumen-adalah">apa itu atap bitumen</a>.',
     ],
   },
 ];
@@ -861,6 +862,7 @@ const faqSchema = {
   /* Jawaban FAQ: body-md Notion 16/1.5, warna hampir hitam, rata kiri; jarak antarblok 12 px (skala 8 px Notion). */
   .tanya-a { display: grid; gap: 0.75rem; max-width: 64ch; padding-bottom: 1.5rem; font-size: var(--fs-16); line-height: 1.5; color: #24302b; }
   .tanya-a b { font-weight: 600; color: var(--color-tinta); }
+.tanya-a :global(a) { color: var(--color-pinus); text-decoration: underline; text-underline-offset: 2px; }
   /* Visual di jawaban (acuan DESIGN.md Notion): permukaan level 0 = putih + garis tipis 1px, sudut 12px, label kecil
      kapital renggang, angka tabular. Isi lengkapnya tetap ada di FAQPage schema (teksJawab). */
   .tanya-kelompok, .vt-garansi > div, .vt-sudut li { background: var(--color-putih); border: 1px solid var(--color-garis); border-radius: 12px; }

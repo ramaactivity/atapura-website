@@ -1677,3 +1677,23 @@ label "Ilustrasi, bukan proyek Atapura" seragam dari satu komponen. Chip lompat 
   genteng botak (sama saja menggambarkan produk merek itu cacat).
 - Tautan masuk: cara memilih (paragraf butiran saat material datang), perawatan (tanda atap perlu diganti), tahan berapa
   lama (perawatan ringan).
+
+## 152 · 22 Desember 2026 · Perkuat empat kata kunci yang paling dekat halaman 1 (data Search Console)
+
+Rama: "lanjut perkuat halaman yang udah dekat halaman 1". Data Search Console 20 Nov–21 Des (kueri × halaman), dipakai
+sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
+- **tahan berapa lama** (posisi 8–9, halaman yang benar): klaim InterNACHI 20/30 tahun kini bersumber (Port of Seattle,
+  sama dengan artikel lain); bagian baru "Tanda atap bitumen sudah perlu diganti" hanya memakai dua patokan ARMA FAQ (atap
+  > 20 tahun kandidat ganti; butiran banyak rontok), dibedakan dari butiran ekstra tahun pertama; FAQ umur di Indonesia
+  (tidak ada data tropis, ditulis terang) dan tanda ganti; judul menyebut "Garansi 25–30 tahun".
+- **kemiringan** (posisi 10, tapi yang tampil artikel *berat*; artikel kemiringan terakhir di-crawl 23 Nov): tabel batas
+  per merek termasuk Tegola — Premium 14° (panduan pasang Rectangular REV.11), Eco Roof/Top Shingles 19° (manual distributor
+  Ceko, sama dengan produk.ts), Master 19° (panduan Master REV.08); di bawahnya membran khusus, tanpa janji pasang paku biasa.
+- **harga per m²** (artikel posisi 61, /produk/cti posisi 12): judul halaman produk sengaja "Harga atap bitumen {merek} per
+  m²" tetapi tidak menaut ke perbandingan semua merek. Kini tiap halaman produk atap menaut "harga atap bitumen per m² semua
+  merek"; artikel dapat bagian & FAQ harga toko online (per bal ±3 m² dari isi kemasan Ops, genteng ±1/3 harga terpasang)
+  dan tautan ke biaya per ukuran rumah. Harga dicek sama dengan Ops (JABODETABEK-20261206).
+- **atap bitumen** (posisi 21; pilar `/panduan/atap-bitumen-adalah` berstatus "Di-crawl, tidak diindeks", 7 tautan masuk):
+  beranda (halaman terkuat) kini menaut dari jawaban tanya jawab yang relevan ke pilar ("apa itu atap bitumen"), harga per
+  m², kemiringan, dan tahan berapa lama. Tautan di FAQ beranda ikut gaya garis bawah pinus; JSON-LD FAQ tetap teks polos.
+- ⏳ Rama: Request indexing ulang di Search Console untuk empat halaman itu (Google belum membaca versi baru).
