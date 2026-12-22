@@ -3,10 +3,11 @@
 
 /**
  * Tampilkan lini plafon (Shunda, Javafon) di situs, kalkulator, dan pricelist? (DECISIONS 052)
- * Sementara false: harga plafon belum final dan belum ada vendor rekanan resmi (Rama, 19 Nov 2026).
- * Data plafon di produk.ts & harga.ts TIDAK dihapus — ganti ke true untuk menampilkannya lagi.
+ * false 19 Nov–22 Des 2026 (harga belum final, belum ada vendor rekanan). true sejak 22 Des 2026 (Rama, DECISIONS 155):
+ * harga terpasang plafon sudah ada di Ops; harga "barang saja" plafon tidak ditampilkan karena di Ops masih draf.
+ * Data plafon di produk.ts & harga.ts tetap ada saat false; ganti ke false untuk menyembunyikannya lagi.
  */
-export const TAMPIL_PLAFON = false as boolean;
+export const TAMPIL_PLAFON = true as boolean;
 // Janji "foto tiap lapis / foto progres tiap termin / Rapor Proyek" disembunyikan (Rama 24 Nov 2026, DECISIONS 093) sampai
 // benar-benar dijalankan di lapangan dan tercatat di Ops. true = tampil lagi di /garansi, /cara-kerja, /perusahaan, /tentang,
 // llms.txt, dan langkah klaim "Laporan". Kalimat di artikel diubah langsung (versi lama di git, commit sebelum 093).

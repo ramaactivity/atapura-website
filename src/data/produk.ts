@@ -89,7 +89,6 @@ export interface Produk {
 }
 
 /** "Rp150–230 ribu per m²" dari rentang rupiah. */
-const rbPerM2 = ([a, b]: readonly [number, number]) => `Rp${a / 1000}–${b / 1000} ribu per m²`;
 
 /** "Genteng saja" langsung dari harga Ops per seri (Bang Yusuf koreksi di Ops → situs ikut saat tarik-ops). */
 const rb = (n: number) => (n / 1000).toLocaleString('id-ID');
@@ -510,14 +509,13 @@ const semuaProduk: Produk[] = [
       { label: 'Lebar panel', nilai: '20, 25, 30 cm' },
       { label: 'Motif', nilai: '40 motif' },
       { label: 'Terpasang, Jabodetabek', nilai: `Rp${harga.plafon.merek.Shunda.terpasang[0] / 1000}–${harga.plafon.merek.Shunda.terpasang[1] / 1000} ribu per m²` },
-      { label: 'Barang saja', nilai: rbPerM2(harga.plafon.merek.Shunda.barang) },
     ],
     seri: [
       {
         nama: 'Lebar 20 cm',
         foto: seriFoto('plafon-shunda-20'),
         ringkas: 'Pilihan motif terbanyak, termasuk putih polos glossy dan doff serta motif kayu.',
-        spek: [{ label: 'Lebar', nilai: '200 mm' }, { label: 'Tebal', nilai: '8 mm (putih polos juga 10 mm)' }, { label: 'Panjang', nilai: '3–6 m' }, { label: 'Barang saja', nilai: '±Rp150–170 ribu per m²' }],
+        spek: [{ label: 'Lebar', nilai: '200 mm' }, { label: 'Tebal', nilai: '8 mm (putih polos juga 10 mm)' }, { label: 'Panjang', nilai: '3–6 m' }],
       },
       {
         nama: 'Lebar 25 cm',
@@ -529,7 +527,7 @@ const semuaProduk: Produk[] = [
         nama: 'Lebar 30 cm',
         foto: seriFoto('plafon-shunda-30'),
         ringkas: 'Satu motif paling lebar: Special Brazilian Walnut Wood.',
-        spek: [{ label: 'Lebar', nilai: '300 mm' }, { label: 'Tebal', nilai: '9 mm' }, { label: 'Panjang', nilai: '3–6 m' }, { label: 'Barang saja', nilai: '±Rp225 ribu per m²' }],
+        spek: [{ label: 'Lebar', nilai: '300 mm' }, { label: 'Tebal', nilai: '9 mm' }, { label: 'Panjang', nilai: '3–6 m' }],
       },
     ],
     warna: [
@@ -572,26 +570,25 @@ const semuaProduk: Produk[] = [
       { label: 'Lebar panel', nilai: '20 cm (Ultra juga 12 cm)' },
       { label: 'Motif', nilai: '75 motif' },
       { label: 'Terpasang, Jabodetabek', nilai: `Rp${harga.plafon.merek.Javafon.terpasang[0] / 1000}–${harga.plafon.merek.Javafon.terpasang[1] / 1000} ribu per m²` },
-      { label: 'Barang saja', nilai: rbPerM2(harga.plafon.merek.Javafon.barang) },
     ],
     seri: [
       {
         nama: 'Ultra',
         foto: seriFoto('plafon-javafon-ultra'),
         ringkas: 'Delapan motif serat kayu, tersedia lebar 20 cm dan versi Compact 12 cm.',
-        spek: [{ label: 'Lebar', nilai: '20 cm dan 12 cm' }, { label: 'Tebal', nilai: '8 dan 9 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }, { label: 'Barang saja', nilai: '±Rp215 ribu per m²' }],
+        spek: [{ label: 'Lebar', nilai: '20 cm dan 12 cm' }, { label: 'Tebal', nilai: '8 dan 9 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }],
       },
       {
         nama: 'Laminated',
         foto: seriFoto('plafon-javafon-laminated'),
         ringkas: 'Dua belas motif, dari serat kayu gelap sampai putih.',
-        spek: [{ label: 'Lebar', nilai: '20 cm' }, { label: 'Tebal', nilai: '8 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }, { label: 'Barang saja', nilai: '±Rp170 ribu per m²' }],
+        spek: [{ label: 'Lebar', nilai: '20 cm' }, { label: 'Tebal', nilai: '8 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }],
       },
       {
         nama: 'Glossy & Matte',
         foto: seriFoto('plafon-javafon-glossy-matte'),
         ringkas: 'Pilihan terbanyak: 55 motif polos, serat kayu, marmer, dan pola.',
-        spek: [{ label: 'Lebar', nilai: '20 cm' }, { label: 'Tebal', nilai: '8 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }, { label: 'Barang saja', nilai: '±Rp165 ribu per m²' }],
+        spek: [{ label: 'Lebar', nilai: '20 cm' }, { label: 'Tebal', nilai: '8 mm' }, { label: 'Panjang', nilai: '3, 4, 5, 6 m' }],
       },
     ],
     warna: [
@@ -735,7 +732,7 @@ const semuaLayanan = [
   { nama: 'Pasang atap baru', ikon: 'atap-baru', isi: 'Untuk rumah yang sedang dibangun, di atas rangka baja ringan maupun kayu.', href: '/panduan/lima-lapis-pemasangan-atap-bitumen' },
   { nama: 'Ganti atap lama', ikon: 'ganti-atap', isi: 'Genteng beton, keramik, atau asbes diganti genteng aspal yang jauh lebih ringan.', href: '/panduan/ganti-atap-rumah-izin-lama-tanpa-pindah' },
   { nama: 'Rangka baja ringan', ikon: 'rangka', isi: 'Taso, Hi-Steel, atau K-Steel, sudah dengan jasa pasang.', href: '/produk/rangka-baja-ringan' },
-  { nama: 'Pasang plafon', ikon: 'plafon', isi: 'Plafon PVC Shunda atau Javafon, sudah dengan pasang.', href: '/produk#judul-plafon' },
+  { nama: 'Pasang plafon', ikon: 'plafon', isi: 'Plafon PVC Shunda atau Javafon, sudah dengan jasa pasang.', href: '/produk#judul-plafon' },
   { nama: 'Beli material saja', ikon: 'material', isi: 'Genteng aspal, alas, underlayment, dan aksesoris lengkap untuk dipasang tukang Anda.', href: '/produk#judul-atap' },
   { nama: 'Jasa pasang saja', ikon: 'jasa', isi: 'Material sudah Anda siapkan, tim kami yang memasang.', href: waLink('Halo Atapura, material atap saya sudah ada. Saya mau tanya jasa pasang saja.') },
 ] as const;

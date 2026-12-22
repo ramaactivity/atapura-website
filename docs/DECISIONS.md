@@ -1723,3 +1723,16 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
 - Plafon TIDAK digabung dulu: baru 8 hari, tidak ada artikel lain yang dipilih Google untuk kata "plafon" (beda dengan pilar), dan
   sudutnya (apa yang dibongkar/tidak, kenapa tidak ditumpuk) belum ada di artikel lain. Cek lagi ±5 Januari; bila masih ditolak,
   kandidat gabung ke `ganti-atap-rumah-izin-lama-tanpa-pindah`.
+
+## 155 · 22 Desember 2026 · Lini plafon PVC tampil lagi + borongan artikel plafon/renovasi (Rama: "Tampilkan + tulis artikel")
+- Riset kata kunci 22 Des (`docs/riset/keyword-plafon-rangka-renovasi-2026-12-22.md`): ceruk atap bitumen sudah jenuh oleh 54 artikel
+  sendiri; celah terbesar tanpa halaman = plafon PVC (harga per m², vs gypsum, per ruangan), rangka baja ringan, renovasi atap.
+  Halaman 1 Google untuk kata plafon dikuasai marketplace & toko bangunan, semua dengan AI Overview.
+- `TAMPIL_PLAFON = true` (sebelumnya false sejak 19 Nov, DECISIONS 052). Harga terpasang plafon sudah ada di Ops
+  (PL-SHUNDA Rp300–370 rb, PL-JAVAFON Rp200–260 rb per m²). Harga "barang saja" plafon TIDAK ditampilkan (fakta & spek seri dihapus
+  dari `produk.ts`) karena di Ops masih draf — situs tidak boleh lebih dulu dari Ops.
+- Kartu layanan berfoto (`LayananFoto.astro`) mendapat foto "Pasang plafon" (ilustrasi Shunda ruang keluarga yang sudah ada);
+  laptop kini satu baris berapa pun jumlah kartunya (4 bila plafon disembunyikan, 5 bila tampil).
+- Artikel: 3 plafon (harga per m² · PVC vs gypsum · renovasi atap + plafon) dijadwalkan bertahap. Artikel rangka baja ringan DITAHAN:
+  Katalog Baja Ringan PUPR 2018 menyarankan lapis AS100 minimum, sedangkan spek Hi-Steel di situs distributor AZ70 dan spek
+  Taso/K-Steel hanya dari penjual — perlu foto emboss/label batang yang benar-benar dipasang tim sebelum menulis angka.

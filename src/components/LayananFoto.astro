@@ -8,6 +8,7 @@ import { layanan as daftarLayanan } from '../data/produk';
 import fotoPasangBaru from '../../assets/gambar/magnific/artikel-tukang-pasang-3x2.jpg';
 import fotoGantiAtap from '../../assets/gambar/magnific/ganti-atap-per-bagian-3x2.jpg';
 import fotoRangka from '../../assets/gambar/magnific/penerapan-rangka-rumah-baru-3x2.jpg';
+import fotoPlafon from '../../assets/gambar/magnific/penerapan-plafon-shunda-ruang-keluarga-3x2.jpg';
 import fotoMaterial from '../../assets/gambar/magnific/pricelist-material-lengkap.jpg';
 
 interface Props { asal: string }
@@ -16,6 +17,7 @@ const fotoLayanan: Partial<Record<string, { src: ImageMetadata; alt: string }>> 
   'atap-baru': { src: fotoPasangBaru, alt: 'Ilustrasi tukang memasang genteng aspal di atap rumah baru' },
   'ganti-atap': { src: fotoGantiAtap, alt: 'Ilustrasi tukang mengganti atap rumah dua lantai dengan genteng aspal' },
   rangka: { src: fotoRangka, alt: 'Ilustrasi rumah baru dengan rangka atap baja ringan' },
+  plafon: { src: fotoPlafon, alt: 'Ilustrasi ruang keluarga dengan plafon PVC motif kayu' },
   material: { src: fotoMaterial, alt: 'Ilustrasi material atap lengkap: genteng aspal, alas, underlayment, dan aksesoris' },
 };
 const layanan = daftarLayanan.flatMap((l) => { const f = fotoLayanan[l.ikon]; return f ? [{ judul: l.nama, teks: l.isi, href: l.href, foto: f.src, alt: f.alt }] : []; });
@@ -64,7 +66,7 @@ const jasaSaja = daftarLayanan.find((l) => l.ikon === 'jasa');
   .lyn-wa { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: var(--color-pinus); text-decoration: underline; text-decoration-color: rgb(16 35 30 / 0.35); text-underline-offset: 0.25em; }
   .lyn-catatan { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; margin-top: 0.75rem; font-size: var(--fs-15); color: var(--color-lumut); }
   @media (min-width: 48rem) { .lyn-daftar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 64rem) { .lyn-daftar { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .lyn-daftar { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
   @media (max-width: 47.99rem) {
     .lyn-daftar {
       grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; gap: 10px;
