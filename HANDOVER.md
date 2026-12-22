@@ -2,8 +2,13 @@
 
 - **22 Des 2026 — plafon PVC tampil lagi + riset artikel (DECISIONS 155)**: `/produk/shunda`, `/produk/javafon`, pilihan Plafon di
   /hitung, kartu "Pasang plafon" di beranda & /produk. Harga barang-saja plafon tidak tampil (Ops masih draf). Riset kata kunci di
-  `docs/riset/keyword-plafon-rangka-renovasi-2026-12-22.md`. ⏳ Artikel plafon #1–#2 dan renovasi #4 menyusul. ❌ Artikel rangka
-  ditahan: tunggu foto emboss/label batang Taso, Hi-Steel, K-Steel dari Bang Yusuf (cek lapis AS100 vs AZ70).
+  `docs/riset/keyword-plafon-rangka-renovasi-2026-12-22.md`. Artikel terjadwal: `harga-plafon-pvc-per-m2` (25 Des),
+  `plafon-pvc-vs-gypsum` (8 Jan), `biaya-renovasi-atap-dan-plafon` (12 Jan). ⏳ Tautan masuk dari artikel lama hanya boleh setelah
+  tujuannya tayang (cek.mjs): ≥25 Des tautkan harga-plafon dari bocor-bukan-dari-atap, ganti-atap-tanpa-bongkar-plafon,
+  biaya-ganti-atap-rumah-baja-ringan (baris "plafon" di tabel belum termasuk); ≥8 Jan tautkan vs-gypsum dari harga-plafon;
+  ≥12 Jan tautkan renovasi dari harga-plafon dan ganti-atap-rumah-izin-lama-tanpa-pindah. ❌ Artikel rangka ditahan: tunggu
+  foto emboss/label batang Taso, Hi-Steel, K-Steel dari Bang Yusuf (cek lapis AS100 vs AZ70). Klaim kinerja plafon (tahan air,
+  anti rayap, api) TIDAK ada di situs resmi Shunda/Javafon (dicek 22 Des) — jangan tulis sebagai klaim pabrik.
 
 - **22 Des 2026 — cek halaman belum diindeks (DECISIONS 154)**: 90/93 diindeks. Artikel angin (terbit hari ini) sudah diindeks tapi
   yatim → 4 tautan masuk; artikel plafon ditolak indeks → 2 tautan masuk. ✅ Rama request indexing plafon (22 Des). ⏳ ±5 Jan cek ulang plafon; masih ditolak = gabung ke
