@@ -1,5 +1,10 @@
 # Handover
 
+- **22 Des 2026 — perkuat 4 kata kunci dekat halaman 1 (DECISIONS 152)**: tahan berapa lama, kemiringan (+Tegola), harga per m²
+  (halaman produk kini menaut), pilar atap-bitumen-adalah (ditolak indeks) ditaut dari tanya jawab beranda. Live; IndexNow &
+  Bing terkirim 10 URL. ⏳ Rama: Request indexing di Search Console untuk 4 artikel itu. Pantau posisinya di Ops SEO & GEO
+  (kolom "Hal." diperbarui harian dari Search Console).
+
 - **14 Des 2026 — hero foto sinematik di semua halaman dalam (DECISIONS 136)**: komponen `HeroFoto.astro` + `<Header gelap />`
   di /cara-kerja /garansi /tentang /kontak /perusahaan /produk /panduan /en/guides /area. 2 foto baru Magnific (tentang, produk).
   Foto produk diulang (rangka rapi). Kredit Magnific sisa ±2.189 s.d. reset 19 Des.
