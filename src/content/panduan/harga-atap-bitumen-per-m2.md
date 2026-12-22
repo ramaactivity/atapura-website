@@ -1,15 +1,17 @@
 ---
-judul: 'Harga atap bitumen per m² 2026: genteng saja vs terpasang'
+judul: 'Harga atap bitumen per m² 2026: genteng saja vs terpasang, Jabodetabek'
 ringkasan: 'Genteng aspal Rp145–155 ribu/m², terpasang Rp380–450 ribu/m² untuk Maxxi, Javabitumen, CTI; Victory dan Tegola lebih tinggi. Isi angkanya di Jabodetabek.'
 jawaban: 'Di Jabodetabek, genteng aspal Maxxi, Javabitumen, dan CTI berkisar Rp145–155 ribu per m². Terpasang lengkap dengan alas multiplek, lapis kedap air, flashing, dan jasa pasang, kisarannya Rp380–450 ribu per m². Victory terpasang Rp500–550 ribu dan Tegola Rp770–820 ribu per m². Rangka baru dihitung terpisah.'
 kategori: 'Biaya'
 terbit: 2026-11-03
-diperbarui: 2026-12-06
+diperbarui: 2026-12-22
 sampul: '../../../assets/gambar/magnific/rumah-cluster.jpg'
 sampulAlt: 'Ilustrasi deretan rumah cluster beratap genteng aspal'
 faq:
   - q: 'Kenapa harga terpasang jauh lebih mahal dari harga gentengnya?'
     a: 'Genteng aspal tidak bisa dipasang langsung di reng. Ia butuh alas papan rata (multiplek atau GRC), lapis kedap air, flashing di tepi dan sambungan, paku, skrup, dan tukang. Dari harga Atapura, genteng hanya sekitar sepertiga dari harga terpasang; sisanya komponen di bawahnya dan jasa pasang.'
+  - q: 'Kenapa harga atap bitumen di toko online lebih murah?'
+    a: 'Harga di toko online umumnya per lembar atau per bal dan hanya untuk gentengnya. Satu bal menutup sekitar 3 m², jadi bagi dulu harganya dengan luas tutupnya. Setelah itu tambahkan alas papan, underlayer, flashing, dan jasa pasang: di daftar harga Atapura, genteng hanya sekitar sepertiga dari harga terpasang.'
   - q: 'Apakah atap bitumen mahal?'
     a: 'Atap bitumen punya komponen tambahan berupa papan alas dan lapis kedap air, jadi jangan bandingkan dari harga per lembar. Di sisi lain, bebannya ringan, sehingga pada renovasi sering bisa dipasang di atas rangka lama. Bandingkan total biaya proyek.'
   - q: 'Apakah harga sudah termasuk rangka?'
@@ -36,7 +38,13 @@ Kalau Anda membandingkan dengan harga per lembar atau per pack di toko, konversi
 
 *Spek standar: alas multiplek 12 mm, underlayer self-adhesive, flashing, paku dan skrup, jasa pasang. Di atas rangka yang sudah ada. Victory: Rp200 ribu seri Standar, Rp220 ribu seri Two Tone. Tegola: harga seri Premium (terpasang mengacu ke Premium Rectangular); seri lain berbeda, tanyakan lewat WhatsApp.
 
-Contoh: atap rumah 100 m² dengan CTI berarti sekitar **Rp40–45 juta** terpasang. Dengan Maxxi atau Javabitumen, sekitar **Rp38–43 juta**. Victory sekitar **Rp50–55 juta**, Tegola sekitar **Rp77–82 juta**.
+Contoh: atap rumah 100 m² dengan CTI berarti sekitar **Rp40–45 juta** terpasang. Dengan Maxxi atau Javabitumen, sekitar **Rp38–43 juta**. Victory sekitar **Rp50–55 juta**, Tegola sekitar **Rp77–82 juta**. Perkiraan untuk rumah tipe 36, 6x9, sampai 10x10 meter ada di [biaya atap rumah per ukuran](/panduan/biaya-atap-rumah-per-ukuran).
+
+## Kenapa harga di toko online terlihat lebih murah?
+
+Harga di marketplace biasanya ditulis per lembar atau per bal, dan hanya untuk gentengnya. Satu bal genteng aspal umumnya menutup sekitar 3 m², jadi bagi dulu harga per bal dengan luas tutupnya sebelum membandingkan dengan tabel di atas. Isi per bal tiap seri ada di [harga & ukuran per lembar](/panduan/ukuran-harga-genteng-aspal-per-lembar).
+
+Angka itu baru lapis paling atas. Genteng aspal tidak bisa dipaku langsung ke reng: ia butuh alas papan, underlayer, flashing, dan tukang yang terbiasa. Di daftar harga Atapura, genteng hanya sekitar sepertiga dari harga terpasang.
 
 ## Apa saja yang ada di harga terpasang?
 
