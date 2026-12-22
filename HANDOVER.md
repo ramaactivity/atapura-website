@@ -2,7 +2,8 @@
 
 - **22 Des 2026 — pilar atap-bitumen-adalah digabung ke artikel jenis (DECISIONS 153)**: Google menolak pilar (rangkuman, kembar dengan
   artikel jenis yang sudah berperingkat). Isi disatukan di `/panduan/atap-bitumen-genteng-aspal-sirap-shingle`, alamat lama 301 ke sana,
-  semua tautan internal dipindah. ⏳ Rama: Request indexing alamat baru itu sekali; jangan request alamat lama lagi.
+  semua tautan internal dipindah. ✅ Rama sudah Request indexing alamat baru (22 Des). Alamat baru
+  sudah diindeks (versi lama, crawl 19 Des); tunggu Google membaca versi gabungan. Jangan request alamat lama lagi.
 
 - **22 Des 2026 — perkuat 4 kata kunci dekat halaman 1 (DECISIONS 152)**: tahan berapa lama, kemiringan (+Tegola), harga per m²
   (halaman produk kini menaut), pilar atap-bitumen-adalah (ditolak indeks) ditaut dari tanya jawab beranda. Live; IndexNow &
