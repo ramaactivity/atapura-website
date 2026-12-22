@@ -1736,3 +1736,11 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
 - Artikel: 3 plafon (harga per m² · PVC vs gypsum · renovasi atap + plafon) dijadwalkan bertahap. Artikel rangka baja ringan DITAHAN:
   Katalog Baja Ringan PUPR 2018 menyarankan lapis AS100 minimum, sedangkan spek Hi-Steel di situs distributor AZ70 dan spek
   Taso/K-Steel hanya dari penjual — perlu foto emboss/label batang yang benar-benar dipasang tim sebelum menulis angka.
+
+## 156 · 22 Desember 2026 · Tebal rangka ditulis sebagai paket yang dipasang, bukan spesifikasi merek (Rama: "lanjutkan sesuai rekomendasi lu")
+- Angka kanal C 0,75 mm dan reng 0,40/0,45 mm berasal dari paket partner Bang Yusuf (DECISIONS 044) — data Atapura, sah ditulis.
+  Yang belum jelas: tebal total (TCT) atau baja inti (BMT), dan lapisan anti karat (distributor menulis AZ70 untuk Hi-Steel dan
+  K-Steel, sedangkan Katalog Baja Ringan PUPR 2018 menyarankan minimal AS100 untuk rangka atap).
+- Dua artikel (biaya-ganti-atap-rumah-baja-ringan, FAQ rangka-atap-bitumen-baja-ringan-atau-kayu) kini menulis "paket yang kami
+  pasang memakai …" supaya tidak terbaca sebagai spesifikasi resmi pabrik. Halaman produk rangka tidak diubah (sudah berlabel paket,
+  sumber merek tercantum). Keputusan memakai lapisan AZ70 vs AS100 = keputusan bisnis Rama + Bang Yusuf, menunggu foto emboss.

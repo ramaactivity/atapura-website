@@ -4,7 +4,7 @@ ringkasan: 'Atap bitumen bisa di atas baja ringan maupun kayu, asal rangkanya lu
 jawaban: 'Atap bitumen bisa dipasang di atas rangka baja ringan maupun kayu, karena gentengnya ringan: Maxxi sekitar 9–12 kg per m² menurut data pabrik. Yang menentukan adalah rangkanya lurus, kuat, dan kering, lalu ditutup papan rata (multiplek atau GRC). Pabrikan CTI menyarankan baja ringan atau baja kanal C, dengan jarak reng 60,5 cm untuk multiplek 12 mm.'
 kategori: 'Pemasangan'
 terbit: 2026-11-03
-diperbarui: 2026-11-03
+diperbarui: 2026-12-22
 sampul: '../../../assets/gambar/magnific/rangka-baja-ringan-papan-3x2.jpg'
 sampulAlt: 'Ilustrasi papan multiplek disekrup ke rangka atap baja ringan'
 faq:
@@ -13,7 +13,7 @@ faq:
   - q: 'Apakah rangka kayu lama harus diganti?'
     a: 'Tidak selalu. Saat survey kami cek kayu yang lapuk, dimakan rayap, atau melendut. Bagian yang rusak diperbaiki; kalau kerusakannya menyebar, rangka baru lebih aman dan sering lebih murah dari tambal sulam.'
   - q: 'Berapa biaya rangka baja ringan baru?'
-    a: 'Di Atapura Rp195–230 ribu per m² terpasang, termasuk aksesori dan jasa pasang: K-Steel Rp195 ribu, Hi-Steel Rp200 ribu, dan Taso Rp230 ribu. Semuanya kanal C 0,75 mm. Biaya ini terpisah dari harga atap terpasang.'
+    a: 'Di Atapura Rp195–230 ribu per m² terpasang, termasuk aksesori dan jasa pasang: K-Steel Rp195 ribu, Hi-Steel Rp200 ribu, dan Taso Rp230 ribu. Paket yang kami pasang memakai kanal C 0,75 mm. Biaya ini terpisah dari harga atap terpasang.'
 sumber:
   - nama: 'CTI, halaman tanya jawab (rangka dan jarak reng), dicek 3 November 2026'
     url: 'https://www.ct-i.co.kr/tanya-jawab/'

@@ -1,5 +1,8 @@
 # Handover
 
+- **22 Des 2026 — tebal rangka di 2 artikel ditulis sebagai paket yang dipasang (DECISIONS 156)**. ⏳ Foto emboss batang dari Bang Yusuf
+  menentukan artikel rangka & apakah AZ70 Hi-Steel/K-Steel perlu dibahas (PUPR menyarankan AS100).
+
 - **22 Des 2026 — plafon PVC tampil lagi + riset artikel (DECISIONS 155)**: `/produk/shunda`, `/produk/javafon`, pilihan Plafon di
   /hitung, kartu "Pasang plafon" di beranda & /produk. Harga barang-saja plafon tidak tampil (Ops masih draf). Riset kata kunci di
   `docs/riset/keyword-plafon-rangka-renovasi-2026-12-22.md`. Artikel terjadwal: `harga-plafon-pvc-per-m2` (25 Des),

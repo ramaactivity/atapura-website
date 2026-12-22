@@ -4,7 +4,7 @@ ringkasan: 'Contoh biaya ganti atap rumah tipe 36, 45, dan 60 dengan rangka baja
 jawaban: 'Biaya ganti atap rumah dengan baja ringan baru dan atap bitumen CTI di Jabodetabek sekitar Rp595–645 ribu per m² atap. Rumah tipe 36 dengan atap ±47 m² sekitar Rp28–30 juta, tipe 45 sekitar Rp35–38 juta, dan tipe 60 sekitar Rp46–50 juta. Bongkar atap lama dihitung saat survey, scaffolding belum termasuk.'
 kategori: 'Biaya'
 terbit: 2026-12-15
-diperbarui: 2026-12-15
+diperbarui: 2026-12-22
 sampul: '../../../assets/gambar/magnific/penerapan-rangka-rumah-baru-3x2.jpg'
 sampulAlt: 'Ilustrasi rumah satu lantai di permukiman dengan rangka atap baja ringan terpasang sebelum ditutup atap'
 faq:
@@ -70,7 +70,7 @@ Harga per m² atap untuk tiap kombinasi, berlaku untuk luas berapa pun:
 | Hi-Steel | Rp580–630 rb | Rp600–650 rb |
 | Taso | Rp610–660 rb | Rp630–680 rb |
 
-Rangka terpasang sendiri Rp195 ribu per m² untuk K-Steel, Rp200 ribu untuk Hi-Steel, dan Rp230 ribu untuk Taso. Ketiganya memakai kanal C 0,75 mm; reng Taso 0,45 mm, Hi-Steel dan K-Steel 0,40 mm. Taso bergaransi tahan karat 10 tahun dari pabriknya, Tatalogam, dengan syarat antara lain screw dan aksesori sama-sama Taso serta lokasi bukan di tepi pantai atau kawasan industri. Rincian tiap merek ada di [rangka baja ringan](/produk/rangka-baja-ringan).
+Rangka terpasang sendiri Rp195 ribu per m² untuk K-Steel, Rp200 ribu untuk Hi-Steel, dan Rp230 ribu untuk Taso. Paket yang kami pasang memakai kanal C 0,75 mm untuk ketiganya, dengan reng 0,45 mm untuk Taso dan 0,40 mm untuk Hi-Steel dan K-Steel. Taso bergaransi tahan karat 10 tahun dari pabriknya, Tatalogam, dengan syarat antara lain screw dan aksesori sama-sama Taso serta lokasi bukan di tepi pantai atau kawasan industri. Rincian tiap merek ada di [rangka baja ringan](/produk/rangka-baja-ringan).
 
 Rentang di setiap angka berasal dari kisaran harga terpasang atap (Maxxi Rp380–430 ribu, CTI Rp400–450 ribu per m²). Posisinya ditentukan saat survey menurut bentuk atap, akses, dan kondisi di lokasi. Isi pekerjaannya dijelaskan di [ongkos jasa pasang atap bitumen](/panduan/ongkos-jasa-pasang-atap-bitumen).
 
