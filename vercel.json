@@ -4,6 +4,7 @@
   "redirects": [
     { "source": "/artikel", "destination": "/panduan", "permanent": true },
     { "source": "/blog", "destination": "/panduan", "permanent": true },
+    { "source": "/panduan/atap-bitumen-adalah", "destination": "/panduan/atap-bitumen-genteng-aspal-sirap-shingle", "permanent": true },
     { "source": "/beranda", "destination": "/", "permanent": true },
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/harga", "destination": "/hitung", "permanent": true },

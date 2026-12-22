@@ -26,7 +26,7 @@ const kelompok = Object.entries(Object.groupBy(artikel, (a) => a.data.kategori))
   .map(([k, isi]) => ({ k, id: `kategori-${k.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, isi: isi! }));
 // "Mulai dari sini": titik awal untuk pembaca baru alih-alih 44 judul setara. Urut perjalanan keputusan (apa itu → pilih merek →
 // biaya); dua terakhir juga yang paling sering tampil di Google 20 Nov–5 Des (GSC). Ganti manual bila data GSC berubah.
-const MULAI = ['atap-bitumen-adalah', 'perbandingan-merek-atap-bitumen', 'biaya-atap-rumah-per-ukuran'];
+const MULAI = ['atap-bitumen-genteng-aspal-sirap-shingle', 'perbandingan-merek-atap-bitumen', 'biaya-atap-rumah-per-ukuran'];
 const mulai = MULAI.flatMap((s) => artikel.filter((a) => a.id === s));
 const grup = [...(mulai.length ? [{ k: 'Mulai dari sini', id: 'mulai', isi: mulai }] : []), ...kelompok];
 const tgl = (d: Date) => d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });

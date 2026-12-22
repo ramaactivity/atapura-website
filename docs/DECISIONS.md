@@ -1697,3 +1697,19 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
   beranda (halaman terkuat) kini menaut dari jawaban tanya jawab yang relevan ke pilar ("apa itu atap bitumen"), harga per
   m², kemiringan, dan tahan berapa lama. Tautan di FAQ beranda ikut gaya garis bawah pinus; JSON-LD FAQ tetap teks polos.
 - ⏳ Rama: Request indexing ulang di Search Console untuk empat halaman itu (Google belum membaca versi baru).
+
+## 153 · 22 Desember 2026 · Pilar "atap bitumen adalah" digabung ke "Jenis atap bitumen" + pengalihan 301 (Rama: "oke gabungin aja sesuai saran lu")
+- Masalah: `/panduan/atap-bitumen-adalah` (DECISIONS 116) tetap "Crawled – currently not indexed" walau Rama berkali-kali Request
+  indexing; Google membaca ulang 22 Des 13.21 WIB (setelah tautan beranda, DECISIONS 152) dan keputusannya sama. Isinya rangkuman
+  artikel lain (jenis, harga, kelebihan, cara pasang), dan untuk kata umum Google sudah memilih
+  `/panduan/atap-bitumen-genteng-aspal-sirap-shingle` (Search Console 20 Nov–21 Des: "jenis genteng aspal" posisi 2,2; "gambar atap
+  bitumen" 1; "bitumen roof" 1; "atap bitumen" 30,5). Domain muda tanpa tautan luar = Google menolak halaman yang tidak membawa hal baru.
+- Keputusan: satu halaman kuat di alamat yang SUDAH disukai Google. Isi pilar (apa itu + tabel sebutan, komposisi bahan + diagram,
+  jenis + potongan, harga 2026, kelebihan/kekurangan, panas/berisik/awet, pemasangan, mana yang cocok) disatukan di artikel jenis.
+  Judul baru "Atap bitumen adalah: bahan, jenis genteng aspal (shingle), dan harga" (kata "jenis" dan "genteng aspal" dipertahankan
+  karena sudah berperingkat). Sampul tetap susunan tekstur brosur asli (bukan sampul Magnific pilar). FAQ 11, sumber digabung tanpa kembar.
+- Pengalihan permanen di `vercel.json`: `/panduan/atap-bitumen-adalah` → artikel jenis. Semua tautan internal (6 artikel, beranda,
+  "Mulai dari sini" di /panduan) diarahkan langsung ke alamat baru; baris kalender `data/kalender-artikel.csv` ikut berganti slug supaya
+  Ops tidak menampilkan pilar sebagai "rencana" (Ops menghapus sendiri slug yang hilang dari kiriman, route `/api/publik/artikel`).
+- Pelajaran: jangan bikin halaman "induk" yang hanya merangkum artikel yang sudah ada selama domain belum punya otoritas; perkuat
+  halaman yang sudah dipilih Google.

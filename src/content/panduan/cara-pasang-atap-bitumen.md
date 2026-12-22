@@ -31,7 +31,7 @@ sumber:
     url: 'https://www.asphaltroofing.org/nail-application-of-asphalt-strip-shingles-for-new-and-recover-roofing/'
 ---
 
-Genteng aspal ([atap bitumen](/panduan/atap-bitumen-adalah) yang paling umum di rumah) dipasang dari bawah ke atas, dan sebagian besar langkahnya nanti tertutup genteng, jadi kesalahannya baru terlihat saat bocor. Angka di bawah diambil dari Petunjuk Pemasangan CTI revisi September 2024 dan halaman tanya jawab CTI. Merek lain memakai angka yang mirip, tetapi selalu ikuti panduan merek yang dipasang.
+Genteng aspal ([atap bitumen](/panduan/atap-bitumen-genteng-aspal-sirap-shingle) yang paling umum di rumah) dipasang dari bawah ke atas, dan sebagian besar langkahnya nanti tertutup genteng, jadi kesalahannya baru terlihat saat bocor. Angka di bawah diambil dari Petunjuk Pemasangan CTI revisi September 2024 dan halaman tanya jawab CTI. Merek lain memakai angka yang mirip, tetapi selalu ikuti panduan merek yang dipasang.
 
 Video demo memperlihatkan gerakan tangan; di sini angkanya dicatat satu per satu supaya bisa dicocokkan di lapangan. Kalau Anda pemilik rumah dan tidak akan naik ke atap, langsung saja ke [daftar yang perlu dicek](#yang-perlu-dicek-pemilik-rumah).
 

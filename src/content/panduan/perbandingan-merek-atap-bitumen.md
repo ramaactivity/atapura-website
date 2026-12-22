@@ -35,7 +35,7 @@ sumber:
 ---
 <!-- cek-izinkan: terbaik -->
 
-Mencari merek atap bitumen terbaik biasanya berujung di daftar toko online: harga per bundel, beberapa foto, dan sedikit penjelasan. Di sini data dari dokumen pabrik tiap merek yang dipasang Atapura disusun berdampingan, supaya Anda bisa memilih dari kebutuhan rumah Anda sendiri. Kalau Anda baru mengenal atap ini, mulai dari [atap bitumen adalah](/panduan/atap-bitumen-adalah).
+Mencari merek atap bitumen terbaik biasanya berujung di daftar toko online: harga per bundel, beberapa foto, dan sedikit penjelasan. Di sini data dari dokumen pabrik tiap merek yang dipasang Atapura disusun berdampingan, supaya Anda bisa memilih dari kebutuhan rumah Anda sendiri. Kalau Anda baru mengenal atap ini, mulai dari [atap bitumen adalah](/panduan/atap-bitumen-genteng-aspal-sirap-shingle).
 
 ## Jadi, merek atap bitumen mana yang terbaik?
 
@@ -62,7 +62,7 @@ Rinciannya ada di tabel-tabel berikut.
 | [Victory](/produk/victory) | Asal Amerika Serikat | Menunggu dokumen resmi |
 | [Javabitumen](/produk/javabitumen) | Asal Tiongkok | Dokumen resmi belum tersedia |
 
-Semua merek di atas adalah genteng aspal jenis shingle, yaitu lembaran kecil yang dipaku bertumpuk di atas papan alas. Fungsi tiap lapis bahannya dijelaskan di [komposisi bahan atap bitumen](/panduan/atap-bitumen-adalah#komposisi-bahan-atap-bitumen).
+Semua merek di atas adalah genteng aspal jenis shingle, yaitu lembaran kecil yang dipaku bertumpuk di atas papan alas. Fungsi tiap lapis bahannya dijelaskan di [komposisi bahan atap bitumen](/panduan/atap-bitumen-genteng-aspal-sirap-shingle#komposisi-bahan-atap-bitumen).
 
 ## Ukuran lembar dan isi per bundel
 

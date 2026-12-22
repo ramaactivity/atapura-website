@@ -38,7 +38,7 @@ sumber:
 
 Sebulan setelah atap baru selesai, talang penuh pasir berwarna dan ada gundukan kecil di bawah pipa talang. Wajar kalau Anda langsung mengira gentengnya jelek. Pada genteng aspal baru, pasir di talang justru hal yang biasa. Yang perlu dikenali adalah kapan pasir itu berhenti menjadi hal biasa.
 
-"Pasir" itu sebenarnya butiran batu pecah berwarna yang dilapisi keramik, menurut asosiasi pabrikan atap aspal Amerika (ARMA). Butiran ini memberi warna pada genteng dan melindungi lapisan aspal di bawahnya dari sinar UV matahari. Lapisan aspal itulah yang kedap air. Susunan lengkapnya ada di [komposisi bahan atap bitumen](/panduan/atap-bitumen-adalah#komposisi-bahan-atap-bitumen).
+"Pasir" itu sebenarnya butiran batu pecah berwarna yang dilapisi keramik, menurut asosiasi pabrikan atap aspal Amerika (ARMA). Butiran ini memberi warna pada genteng dan melindungi lapisan aspal di bawahnya dari sinar UV matahari. Lapisan aspal itulah yang kedap air. Susunan lengkapnya ada di [komposisi bahan atap bitumen](/panduan/atap-bitumen-genteng-aspal-sirap-shingle#komposisi-bahan-atap-bitumen).
 
 Artikel ini membahas genteng aspal (atap bitumen). Genteng metal pasir memakai bahan dasar yang berbeda, jadi penyebab dan penanganannya tidak dibahas di sini.
 

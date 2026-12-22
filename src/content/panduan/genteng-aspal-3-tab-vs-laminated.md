@@ -37,7 +37,7 @@ sumber:
   - nama: 'Daftar harga Atapura untuk Jabodetabek, berlaku sejak 6 Desember 2026'
 ---
 
-Di toko online, genteng aspal sering dijual dengan dua sebutan: 3-tab dan laminated, kadang ditulis single layer dan double layer, atau architectural shingle. Fotonya sekilas mirip, harganya bisa sama atau berbeda jauh. Halaman ini menyandingkan keduanya dari lembar data pabrik merek yang dipasang Atapura, lengkap dengan selisih harga per merek di Jabodetabek. Kalau Anda baru mengenal atap ini, mulai dari [atap bitumen adalah](/panduan/atap-bitumen-adalah).
+Di toko online, genteng aspal sering dijual dengan dua sebutan: 3-tab dan laminated, kadang ditulis single layer dan double layer, atau architectural shingle. Fotonya sekilas mirip, harganya bisa sama atau berbeda jauh. Halaman ini menyandingkan keduanya dari lembar data pabrik merek yang dipasang Atapura, lengkap dengan selisih harga per merek di Jabodetabek. Kalau Anda baru mengenal atap ini, mulai dari [atap bitumen adalah](/panduan/atap-bitumen-genteng-aspal-sirap-shingle).
 
 ## Apa beda genteng aspal 3-tab dan laminated?
 
