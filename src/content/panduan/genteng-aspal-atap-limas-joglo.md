@@ -62,7 +62,7 @@ Sumber resmi tentang joglo hanya menyebut brunjung paling tajam dan penanggap le
 
 ## Menghitung luas atap limas dan joglo
 
-Luas atap miring sama dengan luas denahnya (termasuk teritis) dikali faktor kemiringan, yaitu 1 dibagi cosinus sudutnya. Untuk limasan yang keempat bidangnya sama miring, rumus ini langsung berlaku untuk seluruh atap.
+Luas atap miring sama dengan luas denahnya (termasuk teritis) dikali faktor kemiringan, yaitu 1 dibagi cosinus sudutnya. Untuk limasan yang keempat bidangnya sama miring, rumus ini langsung berlaku untuk seluruh atap. Contoh hitungan pelana dan limasan, termasuk cara mengukur sudutnya tanpa naik ke atap, ada di [cara menghitung luas atap](/panduan/cara-menghitung-luas-atap).
 
 Joglo dihitung per susun, karena sudutnya berbeda. Faktor untuk sudut curam naik cepat:
 

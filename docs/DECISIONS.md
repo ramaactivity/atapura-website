@@ -1744,3 +1744,14 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
 - Dua artikel (biaya-ganti-atap-rumah-baja-ringan, FAQ rangka-atap-bitumen-baja-ringan-atau-kayu) kini menulis "paket yang kami
   pasang memakai …" supaya tidak terbaca sebagai spesifikasi resmi pabrik. Halaman produk rangka tidak diubah (sudah berlabel paket,
   sumber merek tercantum). Keputusan memakai lapisan AZ70 vs AS100 = keputusan bisnis Rama + Bang Yusuf, menunggu foto emboss.
+
+## 157 · 29 Desember 2026 · Artikel gabungan 153 dikembalikan ke fokus "jenis atap bitumen" (Rama: "gas, perbaiki artikel gabungannya")
+- Masalah: setelah digabung (DECISIONS 153), `/panduan/atap-bitumen-genteng-aspal-sirap-shingle` keluar dari indeks: dibaca ulang Google
+  28 Des → "Crawled – currently not indexed", tayangan 0 sejak 23 Des (sebelumnya ±10/hari). Versi 25 Nov & 17 Des diindeks.
+- Dugaan (belum terbukti): penggabungan membawa rangkuman harga, kelebihan/kekurangan, panas/berisik/awet, dan pemasangan yang masing-masing
+  sudah punya artikel sendiri, yaitu isi yang membuat pilar ditolak. Panjang naik 1.494 → 3.325 kata dan judul bergeser dari "jenis".
+- Keputusan: judul, ringkasan, dan jawaban kembali ke versi yang pernah diindeks. Bagian komposisi bahan (diagram, SBS vs oksidasi, bahan per
+  merek) dipertahankan karena hanya ada di sini dan jangkar `#komposisi-bahan-atap-bitumen` ditaut artikel lain. Bagian rangkuman dibuang,
+  tinggal satu paragraf bertautan. Baru: tabel "Cara mengenali jenisnya dari penawaran" (satuan jual → jenis → yang ditanyakan). 2.358 kata.
+- Pengalihan 301 dari `atap-bitumen-adalah` tetap. `cara-menghitung-luas-atap` (tayang hari ini) diberi 3 tautan masuk dari artikel.
+- Ukur: status indeks ±5 Jan dan ±12 Jan. Kalau masih ditolak, isi bukan penyebab utamanya; jangan rombak ulang tanpa bukti baru.

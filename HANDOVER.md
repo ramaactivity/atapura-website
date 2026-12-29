@@ -1,5 +1,10 @@
 # Handover
 
+- **29 Des 2026 — cek indeks + artikel gabungan diperbaiki (DECISIONS 157)**: Google 93/96 diindeks; belum: artikel jenis atap bitumen
+  (keluar indeks setelah digabung, kini difokuskan lagi), `cara-menghitung-luas-atap` (baru tayang), `cara-pasang-atap-bitumen` (laporan
+  "belum", tapi tayang 8–24/hari di posisi ±5, biarkan). Bing 31/96 (naik dari 18 pada 21 Des), 0 tautan masuk.
+  ⏳ Cek indeks artikel jenis ±5 Jan & ±12 Jan.
+
 - **22 Des 2026 — tebal rangka di 2 artikel ditulis sebagai paket yang dipasang (DECISIONS 156)**. ⏳ Foto emboss batang dari Bang Yusuf
   menentukan artikel rangka & apakah AZ70 Hi-Steel/K-Steel perlu dibahas (PUPR menyarankan AS100).
 
@@ -136,7 +141,7 @@
 - ✅ Bagian "Harga flashing dan nok genteng aspal" + 2 FAQ di `/panduan/nok-flashing-talang-atap-bitumen` (15 Des, DECISIONS 144):
   angka dari daftar harga Ops 6 Des (flashing U Rp40 rb/1,2 m; nok 0,37 m² genteng per meter puncak). Perbarui saat harga Ops berubah.
 - ✅ Artikel `/panduan/genteng-aspal-atap-limas-joglo` (15 Des, DECISIONS 145; Rama: rangka kayu lama boleh). Saat
-  `cara-menghitung-luas-atap` tayang 29 Des: tambahkan tautan balik di bagian "Menghitung luas atap limas dan joglo".
+  `cara-menghitung-luas-atap` tayang 29 Des: ✅ tautan balik ditambahkan 29 Des.
 - ⏳ Cek ulang SERP kelompok A ±28 Des (≤30 pencarian per sesi supaya tidak kena captcha; jangan pakai fetch() di latar).
 
 ## Terbaru (14 Desember 2026) — audit SEO & GEO (DECISIONS 132, Ops 300)

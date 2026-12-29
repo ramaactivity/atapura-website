@@ -95,7 +95,7 @@ Untuk 1 m² atap, sekitar 7 lembar. CTI CT3 21 lembar per 3 m², Maxxiroof 21 le
 
 ## Cara menghitung kebutuhan bundel
 
-1. Hitung luas bidang atap, bukan luas lantai. Atap miring selalu lebih luas dari denahnya.
+1. Hitung luas bidang atap, bukan luas lantai. Atap miring selalu lebih luas dari denahnya; rumusnya ada di [cara menghitung luas atap](/panduan/cara-menghitung-luas-atap).
 2. Tambahkan 10% untuk potongan di tepi, jurai (garis tempat dua bidang atap bertemu), dan sambungan.
 3. Bagi dengan luas tutup satu bundel, lalu bulatkan ke atas.
 

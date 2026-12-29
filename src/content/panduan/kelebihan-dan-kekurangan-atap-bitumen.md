@@ -29,7 +29,7 @@ sumber:
     url: 'https://www.ct-i.co.kr/tanya-jawab/'
 ---
 
-Sebelum memutuskan, Anda layak mendengar kekurangannya dari orang yang menjual atap bitumen. Kalau masih baru dengan atap ini, baca dulu [atap bitumen adalah](/panduan/atap-bitumen-genteng-aspal-sirap-shingle) untuk pengertian, bahan, jenis, dan harganya.
+Sebelum memutuskan, Anda layak mendengar kekurangannya dari orang yang menjual atap bitumen. Kalau masih baru dengan atap ini, baca dulu [jenis atap bitumen](/panduan/atap-bitumen-genteng-aspal-sirap-shingle) untuk pengertian, bentuk, dan bahannya.
 
 ## Kelebihan
 
