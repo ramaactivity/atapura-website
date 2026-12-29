@@ -3,6 +3,8 @@
 - **29 Des 2026 — cek indeks + artikel gabungan diperbaiki (DECISIONS 157)**: Google 93/96 diindeks; belum: artikel jenis atap bitumen
   (keluar indeks setelah digabung, kini difokuskan lagi), `cara-menghitung-luas-atap` (baru tayang), `cara-pasang-atap-bitumen` (laporan
   "belum", tapi tayang 8–24/hari di posisi ±5, biarkan). Bing 31/96 (naik dari 18 pada 21 Des), 0 tautan masuk.
+  ✅ Live (42c9d9f). ✅ Request indexing lewat Chrome profil Atapura: artikel jenis & luas atap (jangan diulang). ✅ Bing API: 51 URL
+  (7 berubah + 44 belum dirayapi; status 22 URL lain tidak terbaca karena dibatasi Bing), IndexNow 7 URL.
   ⏳ Cek indeks artikel jenis ±5 Jan & ±12 Jan.
 
 - **22 Des 2026 — tebal rangka di 2 artikel ditulis sebagai paket yang dipasang (DECISIONS 156)**. ⏳ Foto emboss batang dari Bang Yusuf
