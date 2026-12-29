@@ -1755,3 +1755,12 @@ sebagai arah, bukan angka pasti (kata kunci ini baru 1–12 tayang):
   tinggal satu paragraf bertautan. Baru: tabel "Cara mengenali jenisnya dari penawaran" (satuan jual → jenis → yang ditanyakan). 2.358 kata.
 - Pengalihan 301 dari `atap-bitumen-adalah` tetap. `cara-menghitung-luas-atap` (tayang hari ini) diberi 3 tautan masuk dari artikel.
 - Ukur: status indeks ±5 Jan dan ±12 Jan. Kalau masih ditolak, isi bukan penyebab utamanya; jangan rombak ulang tanpa bukti baru.
+
+## 158 · 29 Desember 2026 · 10 artikel terjadwal 1 Januari–9 Februari 2027 (Rama: "bikin 10 artikel baru, riset mendalam dulu")
+- Dasar pilihan: tren musiman (jamur & plafon naik Januari–Februari), kalender (Lebaran 10–11 Maret, puncak hujan akhir Januari),
+  kueri Search Console yang belum punya halaman, dan aturan 153 (jangan ulangi artikel sendiri). Rincian:
+  `docs/riset/keyword-borongan-2026-12-29.md`.
+- Jadwal Selasa/Jumat, melewati 8 & 12 Januari yang sudah terisi, supaya tidak keluar sekaligus.
+- Layanan yang tidak dijual (tambal bocor, talang, peredam panas, bersihkan jamur, exhaust) ditulis terang sebagai bukan pekerjaan Atapura.
+- Gambar baru tanpa Magnific: 5 gambar penjelas + 1 sampul digambar sendiri, 3 sampul potongan ilustrasi yang sudah ada.
+- Kalender: tiga rencana lama digabung (talang, limasan vs pelana, plafon basah), enam rencana digeser ke tanggal kosong berikutnya.

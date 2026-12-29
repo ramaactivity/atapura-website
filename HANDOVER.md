@@ -1,5 +1,16 @@
 # Handover
 
+- **29 Des 2026 — 10 artikel baru terjadwal 1 Jan–9 Feb 2027 (DECISIONS 158)**: ganti-atap-sebelum-lebaran-2027 (1 Jan),
+  bocor-pertemuan-atap-dan-dinding (5 Jan), plafon-bekas-bocor (15), jamur-di-plafon (19), plafon-kamar-mandi (22),
+  renovasi-atap-rumah-subsidi (26), cti-ct3-ct5-ct6 (29), ukuran-talang-air-atap (2 Feb), peredam-panas-atap (5 Feb),
+  model-atap-rumah-minimalis (9 Feb). Terbit otomatis lewat terbit-terjadwal.yml. Riset: `docs/riset/keyword-borongan-2026-12-29.md`.
+  ⏳ Tautan masuk dari artikel lama hanya setelah tujuannya tayang: ≥1 Jan Lebaran dari ganti-atap-rumah-izin-lama-tanpa-pindah;
+  ≥5 Jan pertemuan dinding dari nok-flashing-talang & atap-bocor-penyebab; ≥15/19 Jan plafon bekas bocor & jamur dari
+  bocor-bukan-dari-atap; ≥22 Jan kamar mandi dari harga-plafon & plafon-pvc-vs-gypsum; ≥26 Jan subsidi dari biaya-atap-rumah-per-ukuran;
+  ≥29 Jan CTI dari perbandingan-merek & /produk/cti; ≥2 Feb talang dari nok-flashing-talang; ≥5 Feb peredam dari
+  apakah-atap-bitumen-panas; ≥9 Feb model atap dari cara-menghitung-luas-atap.
+  ⏳ Setelah 8 Feb: cek hasil sidang isbat, sesuaikan tanggal Ramadan/Lebaran di artikel Lebaran bila berbeda.
+
 - **29 Des 2026 — cek indeks + artikel gabungan diperbaiki (DECISIONS 157)**: Google 93/96 diindeks; belum: artikel jenis atap bitumen
   (keluar indeks setelah digabung, kini difokuskan lagi), `cara-menghitung-luas-atap` (baru tayang), `cara-pasang-atap-bitumen` (laporan
   "belum", tapi tayang 8–24/hari di posisi ±5, biarkan). Bing 31/96 (naik dari 18 pada 21 Des), 0 tautan masuk.
